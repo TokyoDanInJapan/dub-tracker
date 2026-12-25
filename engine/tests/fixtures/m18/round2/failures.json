@@ -1,0 +1,1100 @@
+[
+  {
+    "label": "m16/busy/A32/kick/0/0/percussive",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01270",
+    "load": "7.36\u201333.76"
+  },
+  {
+    "label": "m16/busy/A32/kick/0/0/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 874.72; worst 1131.90; 1/5 misses",
+    "load": "7.36\u201333.76"
+  },
+  {
+    "label": "m16/busy/A32/kick/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 976.63; worst 1113.30; 3/5 misses",
+    "load": "7.36\u201333.76"
+  },
+  {
+    "label": "m16/busy/A32/kick/0/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 856.62; worst 1106.37; 2/5 misses",
+    "load": "7.09\u201333.76"
+  },
+  {
+    "label": "m16/busy/A32/kick/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1002.13; worst 1246.20; 4/5 misses",
+    "load": "7.09\u201334.52"
+  },
+  {
+    "label": "m16/busy/A32/kick/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01046",
+    "load": "6.76\u201335.52"
+  },
+  {
+    "label": "m16/busy/A32/kick/2/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 929.26; worst 1116.88; 2/5 misses",
+    "load": "6.76\u201335.52"
+  },
+  {
+    "label": "m16/busy/A32/kick/2/1/percussive",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01207",
+    "load": "6.46\u201335.52"
+  },
+  {
+    "label": "m16/busy/A32/kick/2/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 953.43; worst 1101.22; 3/5 misses",
+    "load": "6.46\u201335.52"
+  },
+  {
+    "label": "m16/busy/A32/kick/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1009.75; worst 1303.41; 4/5 misses",
+    "load": "6.26\u201333.96"
+  },
+  {
+    "label": "m16/busy/A32/sub/0/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01326",
+    "load": "6.26\u201333.56"
+  },
+  {
+    "label": "m16/busy/A32/sub/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 826.44; worst 996.15; 1/5 misses",
+    "load": "6.26\u201333.56"
+  },
+  {
+    "label": "m16/busy/A32/sub/0/1/steady",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 714.49; worst 966.70; 1/5 misses",
+    "load": "6.26\u201331.11"
+  },
+  {
+    "label": "m16/busy/A32/sub/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 977.46; worst 1228.83; 3/5 misses",
+    "load": "6.35\u201331.11"
+  },
+  {
+    "label": "m16/busy/A32/sub/2/0/steady",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01604",
+    "load": "6.35\u201328.86"
+  },
+  {
+    "label": "m16/busy/A32/sub/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01103",
+    "load": "6.16\u201328.86"
+  },
+  {
+    "label": "m16/busy/A32/sub/2/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 852.84; worst 1167.67; 2/5 misses",
+    "load": "6.16\u201328.86"
+  },
+  {
+    "label": "m16/busy/A32/sub/2/1/steady",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 820.14; worst 981.91; 1/5 misses",
+    "load": "6.16\u201326.79"
+  },
+  {
+    "label": "m16/busy/A32/sub/2/1/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01205",
+    "load": "5.83\u201324.89"
+  },
+  {
+    "label": "m16/busy/A32/sub/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 961.44; worst 1351.71; 4/5 misses",
+    "load": "5.83\u201324.89"
+  },
+  {
+    "label": "m16/busy/A32/stab/0/0/steady",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02043",
+    "load": "5.83\u201324.89"
+  },
+  {
+    "label": "m16/busy/A32/stab/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 689.58; worst 1029.28; 1/5 misses",
+    "load": "5.83\u201325.34"
+  },
+  {
+    "label": "m16/busy/A32/stab/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 850.24; worst 994.76; 1/5 misses",
+    "load": "5.68\u201325.87"
+  },
+  {
+    "label": "m16/busy/A32/stab/2/0/steady",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01850",
+    "load": "5.47\u201325.87"
+  },
+  {
+    "label": "m16/busy/A32/stab/2/1/steady",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01440",
+    "load": "5.27\u201324.28"
+  },
+  {
+    "label": "m16/busy/A32/stab/2/1/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01549",
+    "load": "5.27\u201324.28"
+  },
+  {
+    "label": "m16/busy/A32/stab/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 837.82; worst 1057.36; 1/5 misses",
+    "load": "5.27\u201324.28"
+  },
+  {
+    "label": "m16/busy/A32/membrane/2/0/percussive",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02277",
+    "load": "5.38\u201321.01"
+  },
+  {
+    "label": "m16/busy/A32/membrane/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01601",
+    "load": "5.38\u201319.57"
+  },
+  {
+    "label": "m16/busy/A32/membrane/2/1/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01481",
+    "load": "5.27\u201319.57"
+  },
+  {
+    "label": "m16/busy/A32/mixed/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01548",
+    "load": "6.28\u201318.48"
+  },
+  {
+    "label": "m16/busy/A32/mixed/2/1/percussive",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02083",
+    "load": "7.22\u201318.48"
+  },
+  {
+    "label": "m16/busy/B32/kick/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 905.91; worst 1140.20; 2/5 misses",
+    "load": "7.29\u201316.11"
+  },
+  {
+    "label": "m16/busy/B32/kick/0/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 833.16; worst 993.50; 1/5 misses",
+    "load": "7.22\u201316.90"
+  },
+  {
+    "label": "m16/busy/B32/kick/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1046.69; worst 1116.24; 4/5 misses",
+    "load": "7.22\u201316.90"
+  },
+  {
+    "label": "m16/busy/B32/kick/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01284",
+    "load": "7.61\u201325.63"
+  },
+  {
+    "label": "m16/busy/B32/kick/2/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 947.91; worst 1362.99; 2/5 misses",
+    "load": "7.61\u201325.63"
+  },
+  {
+    "label": "m16/busy/B32/kick/2/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 906.15; worst 1052.51; 2/5 misses",
+    "load": "7.88\u201327.42"
+  },
+  {
+    "label": "m16/busy/B32/kick/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1095.12; worst 2236.24; 5/5 misses",
+    "load": "8.93\u201328.83"
+  },
+  {
+    "label": "m16/busy/B32/sub/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 858.79; worst 1035.26; 1/5 misses",
+    "load": "9.09\u201328.83"
+  },
+  {
+    "label": "m16/busy/B32/sub/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 947.25; worst 1024.81; 2/5 misses",
+    "load": "9.07\u201327.00"
+  },
+  {
+    "label": "m16/busy/B32/sub/2/0/steady",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 629.27; worst 1288.61; 1/5 misses",
+    "load": "9.07\u201325.78"
+  },
+  {
+    "label": "m16/busy/B32/sub/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01264",
+    "load": "8.66\u201325.78"
+  },
+  {
+    "label": "m16/busy/B32/sub/2/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 815.87; worst 2145.40; 1/5 misses",
+    "load": "8.66\u201325.78"
+  },
+  {
+    "label": "m16/busy/B32/sub/2/1/steady",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 739.28; worst 1311.70; 1/5 misses",
+    "load": "8.66\u201325.63"
+  },
+  {
+    "label": "m16/busy/B32/sub/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 940.53; worst 1483.10; 2/5 misses",
+    "load": "8.37\u201325.86"
+  },
+  {
+    "label": "m16/busy/B32/stab/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 719.12; worst 1136.88; 1/5 misses",
+    "load": "7.94\u201326.43"
+  },
+  {
+    "label": "m16/busy/B32/stab/0/1/steady",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 678.48; worst 1070.14; 1/5 misses",
+    "load": "7.94\u201325.99"
+  },
+  {
+    "label": "m16/busy/B32/stab/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 803.78; worst 1511.83; 1/5 misses",
+    "load": "7.54\u201326.71"
+  },
+  {
+    "label": "m16/busy/B32/stab/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01258",
+    "load": "7.54\u201327.30"
+  },
+  {
+    "label": "m16/busy/B32/stab/2/1/steady",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01286",
+    "load": "7.42\u201325.51"
+  },
+  {
+    "label": "m16/busy/B32/stab/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 832.46; worst 1028.07; 1/5 misses",
+    "load": "7.42\u201326.35"
+  },
+  {
+    "label": "m16/busy/B32/membrane/0/0/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 458.44; worst 1270.27; 1/5 misses",
+    "load": "7.30\u201326.35"
+  },
+  {
+    "label": "m16/busy/B32/membrane/0/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 598.78; worst 1191.48; 1/5 misses",
+    "load": "7.30\u201327.98"
+  },
+  {
+    "label": "m16/busy/B32/membrane/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 683.02; worst 1076.20; 2/5 misses",
+    "load": "7.04\u201327.98"
+  },
+  {
+    "label": "m16/busy/B32/membrane/2/0/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 479.18; worst 1106.76; 1/5 misses",
+    "load": "7.04\u201328.62"
+  },
+  {
+    "label": "m16/busy/B32/membrane/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02217",
+    "load": "7.04\u201328.97"
+  },
+  {
+    "label": "m16/busy/B32/membrane/2/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 634.24; worst 1465.01; 1/5 misses",
+    "load": "7.04\u201328.97"
+  },
+  {
+    "label": "m16/busy/B32/membrane/2/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 697.88; worst 1610.16; 2/5 misses",
+    "load": "7.84\u201329.45"
+  },
+  {
+    "label": "m16/busy/B32/membrane/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 820.17; worst 1611.54; 2/5 misses",
+    "load": "7.84\u201332.37"
+  },
+  {
+    "label": "m16/busy/B32/mixed/0/0/percussive",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01318",
+    "load": "7.53\u201332.37"
+  },
+  {
+    "label": "m16/busy/B32/mixed/0/0/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 718.90; worst 1221.53; 2/5 misses",
+    "load": "7.53\u201332.37"
+  },
+  {
+    "label": "m16/busy/B32/mixed/0/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 907.68; worst 1242.03; 2/5 misses",
+    "load": "7.53\u201335.23"
+  },
+  {
+    "label": "m16/busy/B32/mixed/0/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 691.38; worst 1173.71; 2/5 misses",
+    "load": "7.25\u201335.23"
+  },
+  {
+    "label": "m16/busy/B32/mixed/0/1/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01313",
+    "load": "7.25\u201333.53"
+  },
+  {
+    "label": "m16/busy/B32/mixed/0/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 951.42; worst 1761.00; 3/5 misses",
+    "load": "7.25\u201333.53"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/0/percussive",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02359",
+    "load": "7.15\u201333.10"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/0/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 645.56; worst 1028.73; 1/5 misses",
+    "load": "7.15\u201333.10"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/0/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01857",
+    "load": "7.15\u201333.10"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/0/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 811.69; worst 1163.92; 1/5 misses",
+    "load": "7.15\u201333.10"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/1/percussive",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 772.09; worst 1022.70; 1/5 misses",
+    "load": "7.14\u201333.41"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/1/steals",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01489",
+    "load": "7.14\u201333.41"
+  },
+  {
+    "label": "m16/busy/B32/mixed/2/1/steals",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1188.23; worst 1425.31; 3/5 misses",
+    "load": "7.14\u201333.41"
+  },
+  {
+    "label": "m16/empty/stopped/64",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.08644",
+    "load": "18.89\u201323.04"
+  },
+  {
+    "label": "m16/empty/steady/1",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.04471",
+    "load": "19.38\u201323.04"
+  },
+  {
+    "label": "m16/empty/tails/64",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01122",
+    "load": "18.89\u201322.64"
+  },
+  {
+    "label": "m16/lanes/A16/0/0/0/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01167",
+    "load": "4.12\u20137.14"
+  },
+  {
+    "label": "m16/lanes/A16/0/64/64/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 814.94; worst 1009.21; 1/5 misses",
+    "load": "4.03\u20136.43"
+  },
+  {
+    "label": "m16/lanes/A16/0/64/64/identical",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01650",
+    "load": "3.94\u20136.43"
+  },
+  {
+    "label": "m16/lanes/A16/0/64/64/constant",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01160",
+    "load": "3.94\u20136.24"
+  },
+  {
+    "label": "m16/lanes/A16/0/64/64/step",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01840",
+    "load": "3.87\u20136.24"
+  },
+  {
+    "label": "m16/lanes/A16/2/0/0/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02253",
+    "load": "3.87\u20135.98"
+  },
+  {
+    "label": "m16/lanes/A16/2/8/8/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02066",
+    "load": "3.87\u20135.98"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/0/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01806",
+    "load": "3.88\u20135.98"
+  },
+  {
+    "label": "m16/lanes/A16/2/0/64/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01957",
+    "load": "3.88\u20135.74"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/64/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01073",
+    "load": "3.88\u20136.31"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/64/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 842.38; worst 1049.52; 1/5 misses",
+    "load": "3.88\u20136.31"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/64/identical",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02530",
+    "load": "3.89\u20136.31"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/64/constant",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02239",
+    "load": "3.74\u20136.31"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/64/step",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02870",
+    "load": "3.74\u20136.31"
+  },
+  {
+    "label": "m16/lanes/A16/2/64/64/masked",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01984",
+    "load": "3.68\u20136.28"
+  },
+  {
+    "label": "m16/lanes/A32/0/64/0/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 840.15; worst 995.63; 1/5 misses",
+    "load": "3.70\u20136.02"
+  },
+  {
+    "label": "m16/lanes/A32/0/0/64/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 930.71; worst 1114.26; 2/5 misses",
+    "load": "3.70\u20135.78"
+  },
+  {
+    "label": "m16/lanes/A32/0/64/64/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1039.42; worst 1069.23; 5/5 misses",
+    "load": "3.73\u20135.64"
+  },
+  {
+    "label": "m16/lanes/A32/0/64/64/identical",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01072",
+    "load": "3.59\u20135.64"
+  },
+  {
+    "label": "m16/lanes/A32/0/64/64/step",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01260",
+    "load": "3.46\u20135.58"
+  },
+  {
+    "label": "m16/lanes/A32/0/64/64/masked",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 872.48; worst 996.56; 1/5 misses",
+    "load": "3.46\u20135.67"
+  },
+  {
+    "label": "m16/lanes/A32/2/0/0/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01619",
+    "load": "3.59\u20135.67"
+  },
+  {
+    "label": "m16/lanes/A32/2/8/8/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01591",
+    "load": "3.59\u20135.67"
+  },
+  {
+    "label": "m16/lanes/A32/2/8/8/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 733.73; worst 955.96; 1/5 misses",
+    "load": "3.59\u20135.67"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/0/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01375",
+    "load": "3.55\u20135.46"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/0/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 857.72; worst 1026.41; 1/5 misses",
+    "load": "3.55\u20135.46"
+  },
+  {
+    "label": "m16/lanes/A32/2/0/64/distinct",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01934",
+    "load": "3.55\u20135.73"
+  },
+  {
+    "label": "m16/lanes/A32/2/0/64/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 967.01; worst 1129.54; 5/5 misses",
+    "load": "3.55\u20135.73"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/distinct",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1099.18; worst 1261.15; 5/5 misses",
+    "load": "3.90\u20135.73"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/identical",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01839",
+    "load": "3.90\u20135.63"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/identical",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 929.43; worst 1092.14; 2/5 misses",
+    "load": "3.90\u20135.63"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/constant",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01735",
+    "load": "4.23\u20135.94"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/step",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02281",
+    "load": "4.21\u20135.94"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/step",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 898.01; worst 993.26; 1/5 misses",
+    "load": "4.21\u20135.94"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/masked",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01328",
+    "load": "4.12\u20135.94"
+  },
+  {
+    "label": "m16/lanes/A32/2/64/64/masked",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 880.40; worst 1027.38; 1/5 misses",
+    "load": "4.12\u20135.94"
+  },
+  {
+    "label": "m16/padding/true/64/B16",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 887.71; worst 1026.80; 1/5 misses",
+    "load": "14.43\u201317.02"
+  },
+  {
+    "label": "m16/tails/0",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02440",
+    "load": "4.35\u20135.76"
+  },
+  {
+    "label": "m16/tails/1",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02543",
+    "load": "5.34\u20135.76"
+  },
+  {
+    "label": "m13-wasm/5",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 739.24; worst 972.76; 1/5 misses",
+    "load": "3.52\u20135.76"
+  },
+  {
+    "label": "m13-wasm/9",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01164",
+    "load": "3.36\u20135.86"
+  },
+  {
+    "label": "m15-sub-wasm/1",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01935",
+    "load": "3.25\u20135.79"
+  },
+  {
+    "label": "m14-wasm/1",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01563",
+    "load": "3.66\u20135.21"
+  },
+  {
+    "label": "m14-wasm/3",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01124",
+    "load": "3.52\u20136.95"
+  },
+  {
+    "label": "m14-wasm/4",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 729.08; worst 998.10; 1/5 misses",
+    "load": "3.52\u20136.95"
+  },
+  {
+    "label": "m14-wasm/5",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01184",
+    "load": "3.64\u20136.95"
+  },
+  {
+    "label": "m14-wasm/6",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01616",
+    "load": "3.64\u20136.56"
+  },
+  {
+    "label": "m14-wasm/7",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.09426",
+    "load": "3.83\u20136.56"
+  },
+  {
+    "label": "m14-wasm/17",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02402",
+    "load": "3.49\u20136.60"
+  },
+  {
+    "label": "m14-wasm/18",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01375",
+    "load": "3.49\u20136.55"
+  },
+  {
+    "label": "m14-wasm/22",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.01196",
+    "load": "3.42\u20136.82"
+  },
+  {
+    "label": "m14-wasm/22",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 954.94; worst 1036.99; 4/5 misses",
+    "load": "3.42\u20136.82"
+  },
+  {
+    "label": "m14-wasm/24",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.07805",
+    "load": "3.50\u20136.59"
+  },
+  {
+    "label": "m14-wasm/24",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1048.06; worst 1165.15; 3/5 misses",
+    "load": "3.50\u20136.59"
+  },
+  {
+    "label": "m14-wasm/26",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1116.28; worst 1281.40; 5/5 misses",
+    "load": "3.62\u20136.74"
+  },
+  {
+    "label": "m14-wasm/29",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.04118",
+    "load": "3.73\u20136.44"
+  },
+  {
+    "label": "m17/eqQ-default",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.04940",
+    "load": "5.90\u20136.88"
+  },
+  {
+    "label": "m17/eqQ-default",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1001.45; worst 1026.93; 5/5 misses",
+    "load": "5.98\u20136.88"
+  },
+  {
+    "label": "m17/eqQ-4",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02466",
+    "load": "5.90\u20136.57"
+  },
+  {
+    "label": "m17/eqQ-4",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 964.87; worst 1008.26; 5/5 misses",
+    "load": "5.90\u20136.57"
+  },
+  {
+    "label": "m17/eqQ-ramp",
+    "gate": "paired R2/M17 \u22641.01",
+    "measured": "1.02887",
+    "load": "5.90\u20136.57"
+  },
+  {
+    "label": "m17/eqQ-ramp",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median 1002.01; worst 1023.26; 5/5 misses",
+    "load": "5.90\u20136.55"
+  },
+  {
+    "label": "empty/stopped/64",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta 2.678, budget 3.281; median excess -0.603; 2/5 misses",
+    "load": "18.89\u201323.04"
+  },
+  {
+    "label": "empty/steady/64",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta -9.178, budget 3.218; median excess -12.396; 1/5 misses",
+    "load": "18.89\u201323.04"
+  },
+  {
+    "label": "empty/tails/64",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta 4.579, budget 3.072; median excess 0.724; 4/5 misses",
+    "load": "18.79\u201322.64"
+  },
+  {
+    "label": "padding/false/A16",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta 4.759, budget 25.000; median excess -20.241; 1/5 misses",
+    "load": "14.88\u201319.39"
+  },
+  {
+    "label": "padding/false/B16",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta 20.432, budget 25.000; median excess -4.568; 2/5 misses",
+    "load": "14.88\u201319.39"
+  },
+  {
+    "label": "padding/true/A16",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta 26.410, budget 25.000; median excess 1.410; 3/5 misses",
+    "load": "14.80\u201318.15"
+  },
+  {
+    "label": "padding/true/B16",
+    "gate": "padding \u2264min(25 \u00b5s, 5% N16)",
+    "measured": "median delta 117.340, budget 25.000; median excess 92.340; 5/5 misses",
+    "load": "14.43\u201318.15"
+  },
+  {
+    "label": "lanes/16/A16/hz-q",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 844.44; worst meanUs 957.19; 1/3 misses",
+    "load": "6.05\u20137.47"
+  },
+  {
+    "label": "eq/64/A32/4/3",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1084.66; worst meanUs 1087.19; 3/3 misses",
+    "load": "6.42\u20138.21"
+  },
+  {
+    "label": "eq/64/A32/4/4",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1006.08; worst meanUs 1062.75; 3/3 misses",
+    "load": "6.42\u20138.21"
+  },
+  {
+    "label": "lanes/64/A32/hz-q",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1145.93; worst meanUs 1221.63; 3/3 misses",
+    "load": "6.25\u20137.79"
+  },
+  {
+    "label": "lanes/64/A32/mix-db",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1077.60; worst meanUs 1084.76; 3/3 misses",
+    "load": "6.25\u20137.79"
+  },
+  {
+    "label": "transitions/64/A32",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1632.57; worst meanUs 1719.60; 3/3 misses",
+    "load": "5.33\u20137.19"
+  },
+  {
+    "label": "eq/64/B32/4/0",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 837.59; worst meanUs 962.31; 1/3 misses",
+    "load": "6.59\u20137.48"
+  },
+  {
+    "label": "eq/64/B32/4/3",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1057.70; worst meanUs 1082.02; 3/3 misses",
+    "load": "6.59\u20137.63"
+  },
+  {
+    "label": "eq/64/B32/4/4",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1046.87; worst meanUs 1058.00; 3/3 misses",
+    "load": "6.30\u20137.63"
+  },
+  {
+    "label": "lanes/64/B32/hz-q",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1198.21; worst meanUs 1221.89; 3/3 misses",
+    "load": "6.30\u20137.26"
+  },
+  {
+    "label": "lanes/64/B32/mix-db",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1043.02; worst meanUs 1072.71; 3/3 misses",
+    "load": "6.12\u20137.26"
+  },
+  {
+    "label": "transitions/64/B32",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1616.09; worst meanUs 1633.43; 3/3 misses",
+    "load": "5.82\u20137.42"
+  },
+  {
+    "label": "tails/all64/1",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 1047.45; worst meanUs 1071.49; 3/3 misses",
+    "load": "5.75\u20138.51"
+  },
+  {
+    "label": "eq/64/A32/0/0/96k",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "median mean 790.79; worst peakUs 11658.59; 1/3 misses",
+    "load": "5.57\u20137.24"
+  },
+  {
+    "label": "eq/64/A32/4/3/os0",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 951.42; worst meanUs 974.11; 2/3 misses",
+    "load": "4.90\u20137.03"
+  },
+  {
+    "label": "eq/64/A32/4/4/96k",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "median mean 1029.85; worst peakUs 1353.50; 1/3 misses",
+    "load": "5.95\u20136.79"
+  },
+  {
+    "label": "eq/64/A32/4/4/os0",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 932.32; worst meanUs 985.69; 1/3 misses",
+    "load": "5.95\u20136.79"
+  },
+  {
+    "label": "width/64/A32/1/96k",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "median mean 788.03; worst peakUs 6604.20; 1/3 misses",
+    "load": "6.25\u20136.75"
+  },
+  {
+    "label": "transitions/64/A32/96k",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "median mean 1591.95; worst peakUs 2275.96; 3/3 misses",
+    "load": "5.89\u20136.18"
+  },
+  {
+    "label": "eq/64/B32/4/3/os0",
+    "gate": "mean <950 \u00b5s",
+    "measured": "median mean 952.96; worst meanUs 960.00; 2/3 misses",
+    "load": "5.45\u20137.19"
+  },
+  {
+    "label": "service/96000/64/same-type",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "peak 2111.55",
+    "load": "6.73\u20136.79"
+  },
+  {
+    "label": "service/96000/64/type-edit",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "peak 2314.22",
+    "load": "6.73\u20136.73"
+  },
+  {
+    "label": "service/96000/64/invalid-final",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "peak 1762.38",
+    "load": "6.73\u20136.73"
+  },
+  {
+    "label": "service/96000/64/maximum-small-maximum",
+    "gate": "peak <1333.333 \u00b5s",
+    "measured": "peak 1965.70",
+    "load": "6.73\u20137.79"
+  },
+  {
+    "label": "prefix/32/64/512/0",
+    "gate": "peak <900.000 \u00b5s and total <100 ms",
+    "measured": "peak 1067.55; total 16.55 ms",
+    "load": "7.05\u20137.05"
+  },
+  {
+    "label": "prefix/32/64/512/1",
+    "gate": "peak <900.000 \u00b5s and total <100 ms",
+    "measured": "peak 1095.72; total 20.89 ms",
+    "load": "8.01\u20138.01"
+  },
+  {
+    "label": "prefix/32/8/4096/0",
+    "gate": "peak <900.000 \u00b5s and total <100 ms",
+    "measured": "peak 1083.38; total 11.62 ms",
+    "load": "8.01\u20138.01"
+  },
+  {
+    "label": "prefix/32/8/4096/1",
+    "gate": "peak <900.000 \u00b5s and total <100 ms",
+    "measured": "peak 1133.39; total 15.91 ms",
+    "load": "7.93\u20138.01"
+  },
+  {
+    "label": "prefix/32/64/0/0",
+    "gate": "peak <900.000 \u00b5s and total <100 ms",
+    "measured": "peak 1237.38; total 19.02 ms",
+    "load": "7.93\u20137.93"
+  },
+  {
+    "label": "prefix/32/64/0/1",
+    "gate": "peak <900.000 \u00b5s and total <100 ms",
+    "measured": "peak 1155.49; total 16.94 ms",
+    "load": "7.62\u20137.93"
+  },
+  {
+    "label": "preroll/16/48000/16",
+    "gate": "peak <2000.000 \u00b5s",
+    "measured": "peak 3695.75",
+    "load": "6.54\u20138.65"
+  },
+  {
+    "label": "preroll/16/48000/32",
+    "gate": "peak <2000.000 \u00b5s",
+    "measured": "peak 27200.33",
+    "load": "7.68\u201310.40"
+  },
+  {
+    "label": "preroll/16/96000/16",
+    "gate": "peak <1000.000 \u00b5s",
+    "measured": "peak 1817.14",
+    "load": "5.51\u20137.28"
+  },
+  {
+    "label": "preroll/16/96000/32",
+    "gate": "peak <1000.000 \u00b5s",
+    "measured": "peak 2395.43",
+    "load": "3.83\u20139.59"
+  },
+  {
+    "label": "preroll/32/48000/16",
+    "gate": "peak <2000.000 \u00b5s",
+    "measured": "peak 70504.78",
+    "load": "6.15\u201310.85"
+  },
+  {
+    "label": "preroll/32/48000/32",
+    "gate": "peak <2000.000 \u00b5s",
+    "measured": "peak 5731.72",
+    "load": "8.70\u201310.86"
+  },
+  {
+    "label": "preroll/32/96000/16",
+    "gate": "peak <1000.000 \u00b5s",
+    "measured": "peak 16541.75",
+    "load": "3.98\u201312.02"
+  },
+  {
+    "label": "preroll/32/96000/32",
+    "gate": "peak <1000.000 \u00b5s",
+    "measured": "peak 17974.84",
+    "load": "3.58\u20137.76"
+  }
+]

@@ -1,0 +1,620 @@
+M12 sample/restart follow-up — 24 November 2026 (Asia/Tokyo)
+===========================================================
+
+Outcome: the repeatable first sample/restart spike is fixed. Full timing
+acceptance is NOT established: this host remained loaded, and both unchanged
+and changed binaries failed other existing CPU/deadline gates. No limits,
+fixtures, warm-up counts, callback counts, or render budgets were changed.
+The existing uncommitted 950 us audio-mean gates and report note were retained.
+Host: AMD Ryzen 7 9800X3D, 16 logical CPUs; Rust 1.99.1; Node 26.12.0.
+All comparison timing commands use taskset -c 7 node --no-liftoff.
+
+Cause and change
+----------------
+--no-liftoff still leaves wasm lazy compilation enabled in Node 26.12.0.
+The first sample allocation/write/commit compiled code on the timed callback.
+The sample/restart dt_process replays the 112-row control prefix and returns;
+it does not initialize or render DSP in this callback. The edit immediately
+before it had already discarded hidden audio; alloc and commit both restart
+the prefix. Later rates/windows reuse the compiled sample-upload code.
+
+Initial diagnostic (uptime 23:26:05, load 11.62 / 8.98 / 7.84): alloc 1756.42,
+upload 6.95, write 599.39, commit 99.05, process 44.53, ack 0.35 us.
+An eager-compilation diagnostic reduced alloc/write/commit to 4.11/1.71/1.56 us.
+V8 compilation tracing confirmed Engine::sample_alloc, Voices::detach,
+Samples::reserve, and Samples::write compiled during the original callback.
+The trace is diagnostic evidence, not an acceptance timing run.
+
+Engine construction now exercises allocation/write/commit/free using one zero
+already in a nonempty sample pool, then restores the pristine slot generation
+and status. Zero-capacity pools skip this. Indirect black_box function pointers
+prevent V8 from warming only inlined copies and leaving entry points cold;
+inline(never) keeps the Rust paths shared. There is no new allocation, import,
+or export. Compilation moves to initialization, outside the audio deadline.
+The actual timed tests still use only --no-liftoff, with their original gates.
+
+No DSP or chase scheduling changed. Preparation stays silent, the latency
+bound still starts at the last restart, and launch PCM/status stay exact.
+Preparation callbacks/latency are unchanged: 419/1117.333 ms, 821/2189.333 ms
+at 48 kHz; 1609/2145.333 ms, 3216/4288.000 ms at 96 kHz (16/32 rows).
+
+Paired per-call diagnostic, 48 kHz / 16 rows (microseconds)
+--------------------------------------------------------
+Before uptime 23:44:40, load 7.31 / 13.73 / 14.75.
+After  uptime 23:44:49, load 7.26 / 13.51 / 14.66.
+These are instrumented subintervals; their sums exclude outer JS bookkeeping.
+Operation                 Before       After
+alloc + restart              1992.54       74.93
+upload zero fill                8.53        6.07
+write                         781.61       29.01
+commit + restart              147.90       19.10
+process (prefix)               84.06       41.06
+status ack                      0.57        0.28
+
+Full uninstrumented M11 sample/restart callback, 48 kHz / 16 rows:
+  Pair 1: 2512.48 -> 296.69 us; loads 8.97/17.22/15.84 -> 8.90/16.93/15.77.
+  Pair 2: 3540.82 -> 320.47 us; loads 11.24/13.02/14.38 -> 12.81/13.28/14.45.
+Both changed callbacks are below the 1500 us aim and the unchanged 2000 us gate.
+
+Every preroll case in the interleaved comparisons
+------------------------------------------------
+Times are us. Loads are 1/5/15-minute averages at the corresponding case.
+All peaks are retained, including the 41201.36 us unchanged M10 outlier.
+Gates: <2000 us at 48 kHz; <1000 us at 96 kHz.
+The base and M10 standalone runs cover the preroll cases not reached after
+earlier CPU gates aborted tests/wasm.mjs. Each unchanged run was immediately
+followed by its changed counterpart; no builds or other validation ran during
+these timing comparisons.
+
+Case | Hz / rows | sample/restart before -> after | overall peak before -> after | before load | after load
+-----|-----------|-------------------------------|------------------------------|-------------|-----------
+M11 / first pair | 48000 / 16 | 2512.48 -> 296.69 | 2512.48 -> 1756.68 | 8.97 / 17.22 / 15.84 | 8.90 / 16.93 / 15.77
+M11 / first pair | 48000 / 32 | 65.83 -> 78.69 | 1789.35 -> 1821.28 | 8.97 / 17.22 / 15.84 | 8.90 / 16.93 / 15.77
+M11 / first pair | 96000 / 16 | 95.62 -> 96.60 | 1131.07 -> 1171.20 | 8.97 / 17.22 / 15.84 | 8.75 / 16.76 / 15.72
+M11 / first pair | 96000 / 32 | 47.30 -> 67.07 | 1050.38 -> 1029.43 | 8.89 / 17.06 / 15.80 | 8.75 / 16.76 / 15.72
+M12 / noteChase off | 48000 / 16 | 105.92 -> 91.45 | 1633.53 -> 1805.88 | 9.17 / 16.59 / 15.67 | 10.07 / 16.06 / 15.52
+M12 / noteChase off | 48000 / 32 | 40.91 -> 45.49 | 1790.57 -> 1681.40 | 9.17 / 16.59 / 15.67 | 10.07 / 16.06 / 15.52
+M12 / noteChase off | 96000 / 16 | 50.08 -> 51.49 | 1246.04 -> 983.39 | 9.15 / 16.46 / 15.64 | 9.67 / 15.88 / 15.47
+M12 / noteChase off | 96000 / 32 | 81.89 -> 46.67 | 1023.97 -> 1073.14 | 9.15 / 16.46 / 15.64 | 9.67 / 15.88 / 15.47
+M12 / noteChase on | 48000 / 16 | 308.08 -> 421.41 | 1519.01 -> 1726.51 | 8.81 / 16.15 / 15.54 | 9.92 / 15.72 / 15.42
+M12 / noteChase on | 48000 / 32 | 257.75 -> 277.69 | 1563.60 -> 1516.86 | 8.81 / 16.15 / 15.54 | 9.92 / 15.72 / 15.42
+M12 / noteChase on | 96000 / 16 | 398.48 -> 320.81 | 1103.39 -> 15697.59 | 8.83 / 16.03 / 15.51 | 9.68 / 15.58 / 15.37
+M12 / noteChase on | 96000 / 32 | 275.92 -> 396.02 | 896.60 -> 1056.93 | 8.83 / 16.03 / 15.51 | 9.68 / 15.58 / 15.37
+Base preroll | 48000 / 16 | 2822.35 -> 174.28 | 2822.35 -> 1882.62 | 6.36 / 12.79 / 14.40 | 7.04 / 12.73 / 14.36
+Base preroll | 48000 / 32 | 68.22 -> 76.67 | 1587.32 -> 1635.15 | 6.36 / 12.79 / 14.40 | 7.04 / 12.73 / 14.36
+Base preroll | 96000 / 16 | 86.95 -> 97.52 | 3190.79 -> 1292.92 | 7.13 / 12.84 / 14.40 | 7.04 / 12.73 / 14.36
+Base preroll | 96000 / 32 | 48.36 -> 50.50 | 1039.24 -> 1365.21 | 7.13 / 12.84 / 14.40 | 6.80 / 12.59 / 14.30
+M10 | 48000 / 16 | 99.62 -> 153.62 | 1655.89 -> 4489.81 | 6.73 / 12.48 / 14.26 | 8.82 / 12.68 / 14.30
+M10 | 48000 / 32 | 41.48 -> 81.08 | 41201.36 -> 2096.55 | 8.35 / 12.72 / 14.33 | 9.16 / 12.68 / 14.29
+M10 | 96000 / 16 | 62.48 -> 103.25 | 1467.06 -> 1301.99 | 8.35 / 12.72 / 14.33 | 9.16 / 12.68 / 14.29
+M10 | 96000 / 32 | 84.29 -> 92.39 | 24407.40 -> 11646.32 | 8.81 / 12.74 / 14.33 | 10.83 / 12.97 / 14.37
+M11 / second pair | 48000 / 16 | 3540.82 -> 320.47 | 3540.82 -> 2002.84 | 11.24 / 13.02 / 14.38 | 12.81 / 13.28 / 14.45
+M11 / second pair | 48000 / 32 | 72.43 -> 83.64 | 10194.07 -> 2156.76 | 11.86 / 13.12 / 14.41 | 12.81 / 13.28 / 14.45
+M11 / second pair | 96000 / 16 | 56.57 -> 98.49 | 3627.06 -> 8034.46 | 11.86 / 13.12 / 14.41 | 13.63 / 13.44 / 14.49
+M11 / second pair | 96000 / 32 | 69.50 -> 89.44 | 20638.95 -> 5760.37 | 12.27 / 13.18 / 14.42 | 13.42 / 13.40 / 14.47
+
+Validation
+----------
+PASS cargo test --offline: 323 tests (153 library + 170 integration), none
+failed or ignored; includes every native compatibility hash, both independent
+sample-exact preroll oracles, restart/cancellation/latency/silence tests,
+no allocations after initialization, and the new pristine sample-pool test.
+PASS cargo clippy --offline --all-targets --all-features -- -D warnings.
+PASS cargo fmt --check.
+PASS cargo build --offline --release --target wasm32-unknown-unknown.
+PASS bench-internals release builds into target/m11-bench and target/m12-bench.
+PASS all 30 frozen WASM hashes: M10 4, M11 12, M12 14; no fixture changes.
+     Also passed neutral v10/v11 equivalents and irregular partitions.
+PASS all 24 pre-M12 PCM/status hashes in every preroll harness invocation
+     (48 per full M12 run, noteChase off/on).
+PASS before/after M11 restart comparison at both rates and both windows:
+     882 / 1686 / 3262 / 6476 callbacks, PCM and all 48 status words identical,
+     including 4096 post-launch frames each. Independent native oracles pass.
+PASS before/after initial status and first full-pool upload at capacities
+     0, 1, 4096; production wasm retains 22 dt_* exports and zero imports.
+
+FAIL required taskset -c 7 node --no-liftoff timing invocations on this host:
+  m11-wasm.mjs, first pair: before audio mean 1000.34 us and preroll failures;
+    after audio mean 947.10 us passes, both 48 kHz cases pass, 96 kHz peaks
+    1171.20 / 1029.43 us fail. Second pair has more loaded-host failures.
+  m12-wasm.mjs: before and after audio/preroll gates fail; all other checks
+    run, including occupancy and hashes. Full measurements below.
+  wasm.mjs: before aborts at 16-channel CPU 923.32 us (900 gate); after at
+    shaped-atmos legacy CPU 938.61 us (800 gate). These are not full-suite passes.
+  Standalone base preroll and M10: both binaries fail existing timing gates.
+No quiet-host all-gates pass is claimed. Both binaries show failures under
+load; these comparisons do not establish the cause of each unrelated outlier.
+
+Artifacts
+---------
+Baseline source is the initial engine state at 760489f551e4564c57da09baba9180db7d38e2fe.
+Baseline bench SHA256: 486e439145a59320cbfb56268086e323a0aa7f061ab986abd5ebdf84e762f048
+Changed bench SHA256: 4c8f8bb87348aa078da3a213d52aabefb2715a2924c257b0dab1733e7f8fbd23
+Baseline production: 352952 bytes, SHA256
+  df8008ac83190220e9d830923f8eee18b390844f945d05c199423fde05048cbc
+Changed production: 353687 bytes (+735), SHA256
+  d5e79e2899d4ae85b59aec95c37a1f7044594cc1de2b063df8f2c805b1dc369b
+Baseline rebuild SHA256 exactly matches the pre-task production artifact.
+Builds, full logs, diagnostic scripts and baseline binaries remain under
+engine/target/preroll-fix/. The profiling script is a copy of the unaltered
+preroll schedule with performance.now boundaries around alloc/upload/write/
+commit/process/ack, using the imported M11 membraneBlob. Profile timing adds
+clock overhead; the primary comparison above uses uninstrumented callbacks.
+
+Complete timing measurements and per-operation/phase peaks
+---------------------------------------------------------
+Timing output is retained below, without duplicate JSON summaries or stack
+traces. Every preroll peak, callback-kind peak, phase peak and comparison
+uptime is included; complete unfiltered logs remain in target/preroll-fix/.
+
+=== m11-wasm-before ===
+COMMAND: env DT_WASM=target/preroll-fix/before.wasm taskset -c 7 node --no-liftoff tests/m11-wasm.mjs
+23:42:15 up 7 days, 16:17,  1 user,  load average: 9.40, 17.44, 15.91
+M11 host: load 9.40 / 17.44 / 15.91; 16 logical CPUs
+M11 membrane: 1000.34 us / 128 frames; 32 voices + 32 tails asserted (every warm-up sample / every timed block), six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 950 us; load 8.97 / 17.22 / 15.84
+Preroll timing host: load averages 8.97, 17.22, 15.84; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2512.48 us (sample/restart), gate 2000 us; prefix 116.43 us, initialization 649.77 us, render 1695.52 us, launch 672.14 us; 420 warm-up callbacks; load 8.97 / 17.22 / 15.84
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":96.28,"render":668.18,"edit/restart":1109.61,"sample/restart":2512.48,"request/render":772.09,"panic":261.69,"replace":633.07,"ordinary play":662.31,"newer request":73.94,"cancel/restart":30.27,"preparation/launch":1695.52}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1789.35 us (render, callback 520, rows 13->12), gate 2000 us; prefix 77.10 us, initialization 891.40 us, render 1789.35 us, launch 657.45 us; 822 warm-up callbacks; load 8.97 / 17.22 / 15.84
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":111.77,"render":914.15,"edit/restart":710.15,"sample/restart":65.83,"request/render":952.04,"panic":260.14,"replace":850.05,"ordinary play":891.29,"newer request":85.59,"cancel/restart":23.71,"preparation/launch":1789.35}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1131.07 us (request/render), gate 1000 us; prefix 134.81 us, initialization 974.21 us, render 1049.93 us, launch 698.79 us; 1610 warm-up callbacks; load 8.97 / 17.22 / 15.84
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":112.71,"render":729.36,"edit/restart":689.65,"sample/restart":95.62,"request/render":1131.07,"panic":262.06,"replace":1085.95,"ordinary play":1031.7,"newer request":147.79,"cancel/restart":51.86,"preparation/launch":1049.93}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1050.38 us (render, callback 1810, rows 15->14), gate 1000 us; prefix 87.88 us, initialization 713.94 us, render 1050.38 us, launch 1037.29 us; 3217 warm-up callbacks; load 8.89 / 17.06 / 15.80
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":126.95,"render":739.82,"edit/restart":515.56,"sample/restart":47.3,"request/render":807.83,"panic":199.19,"replace":639.86,"ordinary play":713.75,"newer request":82.82,"cancel/restart":40.45,"preparation/launch":1050.38}
+Preroll timing final load averages: 8.89, 17.06, 15.80
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.5124829999999747,"peakKind":"sample/restart","phasePeaks":{"prefix":0.11643000000003667,"initialization":0.6497679999999946,"render":1.6955159999999978,"launch":0.672139000000243},"callbackPeaks":{"request":0.09627999999997883,"render":0.668177999999898,"edit/restart":1.1096079999999802,"sample/restart":2.5124829999999747,"request/render":0.7720879999999397,"panic":0.26169000000004417,"replace":0.6330679999998665,"ordinary play":0.6623080000001664,"newer request":0.07393900000010944,"cancel/restart":0.03026999999997315,"preparation/launch":1.6955159999999978},"load":[8.97,17.22,15.84]}
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 1000.34 us
+EXIT: 1; elapsed 10.605 s
+23:42:26 up 7 days, 16:17,  1 user,  load average: 8.89, 17.06, 15.80
+
+=== m11-wasm-after ===
+COMMAND: taskset -c 7 node --no-liftoff tests/m11-wasm.mjs
+23:42:26 up 7 days, 16:17,  1 user,  load average: 8.89, 17.06, 15.80
+M11 host: load 8.89 / 17.06 / 15.80; 16 logical CPUs
+M11 membrane: 947.10 us / 128 frames; 32 voices + 32 tails asserted (every warm-up sample / every timed block), six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 950 us; load 8.90 / 16.93 / 15.77
+Preroll timing host: load averages 8.90, 16.93, 15.77; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1756.68 us (render, callback 39, rows 16->16), gate 2000 us; prefix 136.25 us, initialization 690.24 us, render 1756.68 us, launch 711.38 us; 420 warm-up callbacks; load 8.90 / 16.93 / 15.77
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":112.58,"render":690.94,"edit/restart":1172.46,"sample/restart":296.69,"request/render":1079.24,"panic":392.9,"replace":774.89,"ordinary play":691.51,"newer request":79.25,"cancel/restart":31.45,"preparation/launch":1756.68}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1821.28 us (render, callback 369, rows 19->18), gate 2000 us; prefix 96.22 us, initialization 1029.57 us, render 1821.28 us, launch 682.13 us; 822 warm-up callbacks; load 8.90 / 16.93 / 15.77
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":138.25,"render":794.56,"edit/restart":749.17,"sample/restart":78.69,"request/render":1184.21,"panic":288.41,"replace":775.87,"ordinary play":758.22,"newer request":101.64,"cancel/restart":27.17,"preparation/launch":1821.28}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1171.20 us (request/render), gate 1000 us; prefix 143.24 us, initialization 1084.97 us, render 1032.18 us, launch 713.91 us; 1610 warm-up callbacks; load 8.75 / 16.76 / 15.72
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":169.25,"render":1116.26,"edit/restart":675.02,"sample/restart":96.6,"request/render":1171.2,"panic":326.87,"replace":966.88,"ordinary play":1085.43,"newer request":132.56,"cancel/restart":48.44,"preparation/launch":1084.97}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1029.43 us (render, callback 203, rows 30->30), gate 1000 us; prefix 95.83 us, initialization 777.98 us, render 1029.43 us, launch 863.86 us; 3217 warm-up callbacks; load 8.75 / 16.76 / 15.72
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":126.04,"render":770.53,"edit/restart":509.26,"sample/restart":67.07,"request/render":894.34,"panic":220.95,"replace":567.58,"ordinary play":716.36,"newer request":80.45,"cancel/restart":45.13,"preparation/launch":1029.43}
+Preroll timing final load averages: 8.75, 16.76, 15.72
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":96000,"rows":16,"calls":1610,"preparationMs":2145.3333333333335,"peakMs":1.171198000000004,"peakKind":"request/render","phasePeaks":{"prefix":0.14323999999942316,"initialization":1.0849669999997786,"render":1.032177999999476,"launch":0.7139079999997193},"callbackPeaks":{"request":0.16924999999991996,"render":1.1162570000005871,"edit/restart":0.6750190000002476,"sample/restart":0.09659900000042398,"request/render":1.171198000000004,"panic":0.3268689999995331,"replace":0.9668769999998403,"ordinary play":1.0854269999999815,"newer request":0.13255900000058318,"cancel/restart":0.04844000000048254,"preparation/launch":1.0849669999997786},"load":[8.75,16.76,15.72]}
+AssertionError [ERR_ASSERTION]: M11 preroll gate failed (see measurements above)
+EXIT: 1; elapsed 10.745 s
+23:42:36 up 7 days, 16:17,  1 user,  load average: 9.01, 16.69, 15.70
+
+=== m12-wasm-before ===
+COMMAND: env DT_WASM=target/preroll-fix/before.wasm taskset -c 7 node --no-liftoff tests/m12-wasm.mjs
+23:42:36 up 7 days, 16:17,  1 user,  load average: 9.01, 16.69, 15.70
+host load [ 9.01, 16.69, 15.7 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":366.17899999998826,"totalMs":3.6909610000000157,"latencyMs":88.506969,"launchUs":506.968999999998,"load":[9.01,16.69,15.7]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":159.76000000000568,"totalMs":5.086878000000013,"latencyMs":88.550648,"launchUs":550.6479999999954,"load":[9.01,16.69,15.7]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":162.84899999999425,"totalMs":5.231236999999965,"latencyMs":88.56218899999999,"launchUs":562.1889999999894,"load":[9.01,16.69,15.7]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":410.1489999999899,"totalMs":13.041487000000018,"latencyMs":88.58662800000002,"launchUs":586.6280000000188,"load":[9.01,16.69,15.7]}
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":162.62899999998126,"totalMs":5.310676999999998,"latencyMs":88.78481799999997,"launchUs":784.8179999999729,"load":[9.01,16.69,15.7]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":1106.896859,"load":[9.01,16.69,15.7]}
+GATE FAILED: audio 0/5/0 mean 1106.90 us
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":1036.7597630000002,"load":[9.01,16.69,15.7]}
+GATE FAILED: audio 0/5/1 mean 1036.76 us
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":835.240116,"load":[9.01,16.69,15.7]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":899.3890160000001,"load":[9.17,16.59,15.67]}
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":1044.5677540000006,"load":[9.17,16.59,15.67]}
+GATE FAILED: audio 0/8/0 mean 1044.57 us
+Preroll timing host: load averages 9.17, 16.59, 15.67; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1633.53 us (render, callback 268, rows 7->7), gate 2000 us; prefix 114.97 us, initialization 701.14 us, render 1633.53 us, launch 579.06 us; 420 warm-up callbacks; load 9.17 / 16.59 / 15.67
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":90.34,"render":772.03,"edit/restart":1427.88,"sample/restart":105.92,"request/render":862.25,"panic":297.98,"replace":596.32,"ordinary play":695.11,"newer request":77.04,"cancel/restart":31.44,"preparation/launch":1633.53}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1790.57 us (render, callback 671, rows 6->6), gate 2000 us; prefix 52.45 us, initialization 705.78 us, render 1790.57 us, launch 576.80 us; 822 warm-up callbacks; load 9.17 / 16.59 / 15.67
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":69.57,"render":645.24,"edit/restart":449.98,"sample/restart":40.91,"request/render":721.09,"panic":223.11,"replace":578.33,"ordinary play":652.09,"newer request":57.38,"cancel/restart":21.88,"preparation/launch":1790.57}
+GATE FAILED: preroll 0/96000/16 peak 1246.04 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1246.04 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 93.09 us, initialization 644.23 us, render 1246.04 us, launch 574.99 us; 1610 warm-up callbacks; load 9.15 / 16.46 / 15.64
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":111.98,"render":658.57,"edit/restart":521.05,"sample/restart":50.08,"request/render":851.56,"panic":267.52,"replace":587.58,"ordinary play":635.72,"newer request":81.18,"cancel/restart":40.33,"preparation/launch":1246.04}
+GATE FAILED: preroll 0/96000/32 peak 1023.97 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1023.97 us (request/render), gate 1000 us; prefix 129.16 us, initialization 967.02 us, render 963.69 us, launch 755.14 us; 3217 warm-up callbacks; load 9.15 / 16.46 / 15.64
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":141.51,"render":994.95,"edit/restart":821.86,"sample/restart":81.89,"request/render":1023.97,"panic":305.97,"replace":931.07,"ordinary play":897.56,"newer request":117.65,"cancel/restart":44.9,"preparation/launch":967.02}
+Preroll timing final load averages: 9.15, 16.46, 15.64
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+{"kind":"preparation","on":1,"variant":"dense","peakUs":588.238000000274,"totalMs":16.481588000000556,"latencyMs":88.54778799999985,"launchUs":547.787999999855,"load":[9.06,16.32,15.6]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":542.1989999995276,"totalMs":12.778788000001441,"latencyMs":88.35080899999957,"launchUs":350.8089999995718,"load":[9.06,16.32,15.6]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":649.3780000000697,"totalMs":16.16805999999997,"latencyMs":88.80375800000002,"launchUs":803.7580000000162,"load":[9.06,16.32,15.6]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":846.7279999986204,"totalMs":21.17769700000099,"latencyMs":88.45262900000125,"launchUs":452.6290000012523,"load":[9.06,16.32,15.6]}
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":657.9180000007909,"totalMs":5.1441369999993185,"latencyMs":88.77219800000057,"launchUs":772.1980000005715,"load":[9.06,16.32,15.6]}
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":1014.7723579999983,"load":[9.06,16.32,15.6]}
+GATE FAILED: audio 1/5/0 mean 1014.77 us
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":1009.781551,"load":[9.06,16.32,15.6]}
+GATE FAILED: audio 1/5/1 mean 1009.78 us
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":831.5616349999982,"load":[9.06,16.32,15.6]}
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":883.9248340000013,"load":[8.81,16.15,15.54]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":1109.3178320000006,"load":[8.81,16.15,15.54]}
+GATE FAILED: audio 1/8/0 mean 1109.32 us
+Preroll timing host: load averages 8.81, 16.15, 15.54; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1519.01 us (render, callback 45, rows 16->16), gate 2000 us; prefix 301.20 us, initialization 600.53 us, render 1519.01 us, launch 675.70 us; 420 warm-up callbacks; load 8.81 / 16.15 / 15.54
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":455.52,"render":804.86,"edit/restart":743.18,"sample/restart":308.08,"request/render":654.12,"panic":178.29,"replace":552.95,"ordinary play":625.44,"newer request":325.02,"cancel/restart":23.32,"preparation/launch":1519.01}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1563.60 us (render, callback 688, rows 6->6), gate 2000 us; prefix 271.06 us, initialization 615.78 us, render 1563.60 us, launch 568.50 us; 822 warm-up callbacks; load 8.81 / 16.15 / 15.54
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":323.41,"render":600.07,"edit/restart":793.76,"sample/restart":257.75,"request/render":679.24,"panic":185.72,"replace":561.01,"ordinary play":627.63,"newer request":306.77,"cancel/restart":27.22,"preparation/launch":1563.6}
+GATE FAILED: preroll 1/96000/16 peak 1103.39 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1103.39 us (edit/restart), gate 1000 us; prefix 391.95 us, initialization 795.95 us, render 885.77 us, launch 542.93 us; 1610 warm-up callbacks; load 8.83 / 16.03 / 15.51
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":486.05,"render":796.58,"edit/restart":1103.39,"sample/restart":398.48,"request/render":948.34,"panic":275.4,"replace":889.12,"ordinary play":884.91,"newer request":437.13,"cancel/restart":42.3,"preparation/launch":885.77}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 896.60 us (render, callback 919, rows 24->24), gate 1000 us; prefix 249.60 us, initialization 652.99 us, render 896.60 us, launch 607.89 us; 3217 warm-up callbacks; load 8.83 / 16.03 / 15.51
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":360.56,"render":625,"edit/restart":740.06,"sample/restart":275.92,"request/render":714.12,"panic":200.71,"replace":586.67,"ordinary play":637.86,"newer request":294.84,"cancel/restart":41.28,"preparation/launch":896.6}
+Preroll timing final load averages: 8.83, 16.03, 15.51
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+host load [ 9.64, 16.08, 15.53 ]
+EXIT: 1; elapsed 30.638 s
+23:43:07 up 7 days, 16:18,  1 user,  load average: 9.64, 16.08, 15.53
+
+=== m12-wasm-after ===
+COMMAND: taskset -c 7 node --no-liftoff tests/m12-wasm.mjs
+23:43:07 up 7 days, 16:18,  1 user,  load average: 9.64, 16.08, 15.53
+host load [ 9.64, 16.08, 15.53 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":399.6190000000013,"totalMs":4.4406190000000265,"latencyMs":88.58371899999997,"launchUs":583.7189999999737,"load":[9.64,16.08,15.53]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":144.8299999999847,"totalMs":3.479362000000009,"latencyMs":88.43089899999998,"launchUs":430.8989999999824,"load":[9.64,16.08,15.53]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":175.56999999999334,"totalMs":3.605910999999992,"latencyMs":88.53494899999998,"launchUs":534.9489999999832,"load":[9.64,16.08,15.53]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":387.3090000000161,"totalMs":9.33926600000001,"latencyMs":88.40791899999999,"launchUs":407.9189999999926,"load":[9.64,16.08,15.53]}
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":158.24900000001207,"totalMs":3.727489999999989,"latencyMs":88.79477800000001,"launchUs":794.778000000008,"load":[9.64,16.08,15.53]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":945.7145,"load":[9.64,16.08,15.53]}
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":1024.998173,"load":[9.64,16.08,15.53]}
+GATE FAILED: audio 0/5/1 mean 1025.00 us
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":852.6055529999999,"load":[9.64,16.08,15.53]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":1037.1828420000002,"load":[10.07,16.06,15.52]}
+GATE FAILED: audio 0/7/0 mean 1037.18 us
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":1024.7719229999993,"load":[10.07,16.06,15.52]}
+GATE FAILED: audio 0/8/0 mean 1024.77 us
+Preroll timing host: load averages 10.07, 16.06, 15.52; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1805.88 us (render, callback 137, rows 12->12), gate 2000 us; prefix 126.04 us, initialization 643.24 us, render 1805.88 us, launch 573.02 us; 420 warm-up callbacks; load 10.07 / 16.06 / 15.52
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":88.45,"render":661.41,"edit/restart":1382.11,"sample/restart":91.45,"request/render":730.54,"panic":282.31,"replace":599.2,"ordinary play":645.12,"newer request":72.77,"cancel/restart":31.23,"preparation/launch":1805.88}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1681.40 us (render, callback 502, rows 14->14), gate 2000 us; prefix 56.77 us, initialization 753.20 us, render 1681.40 us, launch 575.25 us; 822 warm-up callbacks; load 10.07 / 16.06 / 15.52
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":77.41,"render":672.12,"edit/restart":724.99,"sample/restart":45.49,"request/render":1047.69,"panic":341.47,"replace":825.54,"ordinary play":874.01,"newer request":90.05,"cancel/restart":26.66,"preparation/launch":1681.4}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 983.39 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 89.32 us, initialization 653.95 us, render 983.39 us, launch 543.16 us; 1610 warm-up callbacks; load 9.67 / 15.88 / 15.47
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":113.85,"render":659.81,"edit/restart":728.4,"sample/restart":51.49,"request/render":716.6,"panic":207.92,"replace":583.95,"ordinary play":647.48,"newer request":82.79,"cancel/restart":41.26,"preparation/launch":983.39}
+GATE FAILED: preroll 0/96000/32 peak 1073.14 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1073.14 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 81.60 us, initialization 665.71 us, render 1073.14 us, launch 609.06 us; 3217 warm-up callbacks; load 9.67 / 15.88 / 15.47
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":127.74,"render":691.12,"edit/restart":498.82,"sample/restart":46.67,"request/render":751.57,"panic":195.2,"replace":580.49,"ordinary play":648.24,"newer request":78.14,"cancel/restart":41.19,"preparation/launch":1073.14}
+Preroll timing final load averages: 9.67, 15.88, 15.47
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+{"kind":"preparation","on":1,"variant":"dense","peakUs":596.3080000001355,"totalMs":15.087461999999505,"latencyMs":88.33346899999924,"launchUs":333.4689999992406,"load":[9.21,15.68,15.41]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":466.41900000031455,"totalMs":12.692367999999988,"latencyMs":88.38451899999927,"launchUs":384.51899999927264,"load":[9.21,15.68,15.41]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":540.8580000002985,"totalMs":14.104334999999992,"latencyMs":88.65093800000068,"launchUs":650.9380000006786,"load":[9.21,15.68,15.41]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":807.7080000002752,"totalMs":18.33052399999906,"latencyMs":88.30249899999944,"launchUs":302.4989999994432,"load":[9.21,15.68,15.41]}
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":785.0080000007438,"totalMs":4.369429000000309,"latencyMs":88.66091799999958,"launchUs":660.9179999995831,"load":[9.21,15.68,15.41]}
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":1001.6351710000017,"load":[9.21,15.68,15.41]}
+GATE FAILED: audio 1/5/0 mean 1001.64 us
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":1017.9525009999998,"load":[9.21,15.68,15.41]}
+GATE FAILED: audio 1/5/1 mean 1017.95 us
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":966.1568100000004,"load":[9.21,15.68,15.41]}
+GATE FAILED: audio 1/mixed/1 mean 966.16 us
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":903.7169960000028,"load":[9.92,15.72,15.42]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":1047.5413470000021,"load":[9.92,15.72,15.42]}
+GATE FAILED: audio 1/8/0 mean 1047.54 us
+Preroll timing host: load averages 9.92, 15.72, 15.42; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1726.51 us (render, callback 45, rows 16->16), gate 2000 us; prefix 350.76 us, initialization 681.92 us, render 1726.51 us, launch 680.28 us; 420 warm-up callbacks; load 9.92 / 15.72 / 15.42
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":409.05,"render":620.88,"edit/restart":939.57,"sample/restart":421.41,"request/render":1004.02,"panic":339.19,"replace":610.72,"ordinary play":657.13,"newer request":357.78,"cancel/restart":26.34,"preparation/launch":1726.51}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1516.86 us (render, callback 642, rows 8->8), gate 2000 us; prefix 277.48 us, initialization 629.65 us, render 1516.86 us, launch 650.00 us; 822 warm-up callbacks; load 9.92 / 15.72 / 15.42
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":336.4,"render":687.57,"edit/restart":791.96,"sample/restart":277.69,"request/render":734.42,"panic":254.13,"replace":563.7,"ordinary play":648.32,"newer request":312.99,"cancel/restart":25.14,"preparation/launch":1516.86}
+GATE FAILED: preroll 1/96000/16 peak 15697.59 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 15697.59 us (render, callback 1381, rows 3->3), gate 1000 us; prefix 325.03 us, initialization 623.44 us, render 15697.59 us, launch 609.75 us; 1610 warm-up callbacks; load 9.68 / 15.58 / 15.37
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":409.68,"render":599.96,"edit/restart":784.47,"sample/restart":320.81,"request/render":789.07,"panic":195.27,"replace":643.64,"ordinary play":675.38,"newer request":368.01,"cancel/restart":48.01,"preparation/launch":15697.59}
+GATE FAILED: preroll 1/96000/32 peak 1056.93 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1056.93 us (request/render), gate 1000 us; prefix 301.18 us, initialization 757.24 us, render 841.60 us, launch 841.45 us; 3217 warm-up callbacks; load 9.68 / 15.58 / 15.37
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":494.91,"render":916.15,"edit/restart":937.1,"sample/restart":396.02,"request/render":1056.93,"panic":307.82,"replace":606.05,"ordinary play":642.42,"newer request":311.12,"cancel/restart":41.15,"preparation/launch":841.6}
+Preroll timing final load averages: 9.68, 15.58, 15.37
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+host load [ 9.63, 15.47, 15.34 ]
+EXIT: 1; elapsed 30.444 s
+23:43:37 up 7 days, 16:18,  1 user,  load average: 9.63, 15.47, 15.34
+
+=== wasm-before ===
+COMMAND: env DT_WASM=target/preroll-fix/baseline-build/wasm32-unknown-unknown/release/dubtracker_engine.wasm taskset -c 7 node --no-liftoff tests/wasm.mjs
+23:43:37 up 7 days, 16:18,  1 user,  load average: 9.63, 15.47, 15.34
+WASM timing host: load 9.63 / 15.47 / 15.34; 16 logical CPUs
+wasm: 352952 bytes; no imports; empty-object instantiation; all 22 ABI exports; stable memory/pointers; bit-identical 4s partitions including 5 ms stab filter decay; default peak calibration; 22050/192000 Hz smoke passed; load 9.63 / 15.47 / 15.34
+M8 blob 3: v2 legacy equality; every new eligible lane; exact partitions with live changes; stable wasm memory passed
+M8 slice 2: pre-slice v3 zeros, articulation and calibrated plate partition invariance, model crossfades and stable memory passed
+M8 slice 3: exact delay, latched enable, ack/panic/replace latency, square-wave ceiling, partitions and stable memory passed
+M8 slice 5: v3/v4 exact renders, v4 zeros, malformed loads, since lanes, four-rate tap partitions and stable memory passed
+M8 slice 6: v5 validation, legacy bypass, lane versions, 22.05/48/192 kHz edit/reset/ramp partitions and stable memory passed
+M8 slice 4: reserved migration, four-rate edit/model-switch partitions, memory stability; worst wasm stress 693.81 us / block; load 8.09 / 14.53 / 15.03
+M8 slice 5: worst warmed wasm stress 795.90 us / 128 frames (800 us gate); load 8.09 / 14.53 / 15.03
+M8 slice 6: worst warmed wasm stress 763.09 us / 128 frames (800 us gate); load 8.09 / 14.53 / 15.03
+M8 slice 7: v6/legacy validation, G54 lane rejection, applied latency, edit/reset partitions and stable memory passed
+M8 slice 7 CPU: moving drives 806.15, zero drives 802.34, silence 269.83 us / 128 frames (900 us gate); load 8.09 / 14.53 / 15.03
+M9 memory: 6684672 bytes at 48 kHz with 4096 sample floats; 48 status words; upload 1048576; maximum blob 860736
+M9 16 channels (legacy): 852.51 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 8.00 / 14.40 / 14.99
+M9 16 channels (modern): 923.32 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 8.00 / 14.40 / 14.99
+M9 16 channels (reversals): 890.51 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 8.00 / 14.40 / 14.99
+M9 16 channels (warm copies): 842.33 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 8.00 / 14.40 / 14.99
+M9 worst warmed 16-channel stress: 923.32 us / 128 frames (900 us gate); load 8.00 / 14.40 / 14.99
+WASM timing final load: 8.00 / 14.40 / 14.99
+AssertionError [ERR_ASSERTION]: 16-channel CPU gate requires review before shipping: 923.32 us
+EXIT: 1; elapsed 38.108 s
+23:44:16 up 7 days, 16:19,  1 user,  load average: 8.00, 14.40, 14.99
+
+=== wasm-after ===
+COMMAND: taskset -c 7 node --no-liftoff tests/wasm.mjs
+23:44:16 up 7 days, 16:19,  1 user,  load average: 8.00, 14.40, 14.99
+WASM timing host: load 8.00 / 14.40 / 14.99; 16 logical CPUs
+wasm: 353687 bytes; no imports; empty-object instantiation; all 22 ABI exports; stable memory/pointers; bit-identical 4s partitions including 5 ms stab filter decay; default peak calibration; 22050/192000 Hz smoke passed; load 7.68 / 14.23 / 14.93
+M8 blob 3: v2 legacy equality; every new eligible lane; exact partitions with live changes; stable wasm memory passed
+M8 slice 2: pre-slice v3 zeros, articulation and calibrated plate partition invariance, model crossfades and stable memory passed
+M8 slice 3: exact delay, latched enable, ack/panic/replace latency, square-wave ceiling, partitions and stable memory passed
+M8 slice 5: v3/v4 exact renders, v4 zeros, malformed loads, since lanes, four-rate tap partitions and stable memory passed
+M8 slice 6: v5 validation, legacy bypass, lane versions, 22.05/48/192 kHz edit/reset/ramp partitions and stable memory passed
+WASM timing final load: 7.31 / 13.73 / 14.75
+AssertionError [ERR_ASSERTION]: shaped atmos CPU gate legacy: 938.61 us
+EXIT: 1; elapsed 23.957 s
+23:44:40 up 7 days, 16:19,  1 user,  load average: 7.31, 13.73, 14.75
+
+=== profile-paired-before ===
+COMMAND: env DT_WASM=target/preroll-fix/before.wasm taskset -c 7 node --no-liftoff target/preroll-fix/profile.mjs
+23:44:40 up 7 days, 16:19,  1 user,  load average: 7.31, 13.73, 14.75
+Preroll timing host: load averages 7.31, 13.73, 14.75; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [1992.5439999999526,8.53000000006432,781.6090000000031,147.8989999999385,84.06000000002223,0.5700000000388172]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 3103.99 us (sample/restart), gate 2000 us; prefix 120.55 us, initialization 693.76 us, render 1847.76 us, launch 717.97 us; 420 warm-up callbacks; load 7.31 / 13.73 / 14.75
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [2.379999999902793,4.179999999905704,1.4600000001792068,4.989999999907013,33.60999999995329,0.1700000000255386]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1791.81 us (render, callback 159, rows 27->27), gate 2000 us; prefix 52.58 us, initialization 695.32 us, render 1791.81 us, launch 810.00 us; 822 warm-up callbacks; load 7.37 / 13.63 / 14.71
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [2.7300000001559965,11.349999999765714,1.7499999999017746,1.1400000003050081,39.5699999999124,0.1899999997476698]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1094.49 us (render, callback 203, rows 14->14), gate 1000 us; prefix 95.52 us, initialization 909.96 us, render 1094.49 us, launch 743.33 us; 1610 warm-up callbacks; load 7.37 / 13.63 / 14.71
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [3.6300000001574517,9.299999999711872,1.659999999901629,1.5800000001036096,68.08000000000902,0.2700000004551839]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 4677.98 us (render, callback 1970, rows 13->13), gate 1000 us; prefix 86.87 us, initialization 713.95 us, render 4677.98 us, launch 863.31 us; 3217 warm-up callbacks; load 7.26 / 13.51 / 14.66
+Preroll timing final load averages: 7.26, 13.51, 14.66
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":3.103992000000062,"peakKind":"sample/restart","phasePeaks":{"prefix":0.12055000000009386,"initialization":0.6937580000000025,"render":1.847756000000004,"launch":0.7179680000001554},"load":[7.31,13.73,14.75]}
+EXIT: 1; elapsed 9.775 s
+23:44:49 up 7 days, 16:19,  1 user,  load average: 7.26, 13.51, 14.66
+
+=== profile-paired-after ===
+COMMAND: env DT_WASM=target/m11-bench/wasm32-unknown-unknown/release/dubtracker_engine.wasm taskset -c 7 node --no-liftoff target/preroll-fix/profile.mjs
+23:44:49 up 7 days, 16:19,  1 user,  load average: 7.26, 13.51, 14.66
+Preroll timing host: load averages 7.26, 13.51, 14.66; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [74.92899999999736,6.070000000022446,29.009999999971114,19.099999999980355,41.06000000001586,0.279999999975189]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2063.22 us (ordinary play), gate 2000 us; prefix 113.44 us, initialization 661.68 us, render 1741.07 us, launch 673.32 us; 420 warm-up callbacks; load 7.26 / 13.51 / 14.66
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [2.179000000069209,4.329999999981737,1.4200000000528235,1.0599999998248677,33.64000000010492,0.13999999987390765]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1811.78 us (render, callback 520, rows 13->12), gate 2000 us; prefix 48.14 us, initialization 644.98 us, render 1811.78 us, launch 729.18 us; 822 warm-up callbacks; load 7.16 / 13.38 / 14.62
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [2.480000000105065,7.839999999760039,1.6300000002047454,1.1700000000018917,39.33999999981097,0.14000000010128133]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1797.40 us (render, callback 629, rows 10->10), gate 1000 us; prefix 95.53 us, initialization 710.70 us, render 1797.40 us, launch 1033.86 us; 1610 warm-up callbacks; load 7.16 / 13.38 / 14.62
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [3.5700000007636845,9.929999999258143,1.930000000356813,1.5599999996993574,42.060000000674336,0.1899999997476698]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1131.70 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 87.30 us, initialization 705.01 us, render 1131.70 us, launch 706.53 us; 3217 warm-up callbacks; load 6.82 / 13.21 / 14.56
+Preroll timing final load averages: 6.82, 13.21, 14.56
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.063215000000014,"peakKind":"ordinary play","phasePeaks":{"prefix":0.11344000000008236,"initialization":0.6616780000000517,"render":1.7410660000000462,"launch":0.6733180000001084},"load":[7.26,13.51,14.66]}
+EXIT: 1; elapsed 9.603 s
+23:44:59 up 7 days, 16:20,  1 user,  load average: 6.82, 13.21, 14.56
+
+=== preroll-wasm-tail-before ===
+COMMAND: env DT_WASM=target/preroll-fix/baseline-build/wasm32-unknown-unknown/release/dubtracker_engine.wasm taskset -c 7 node --no-liftoff tests/preroll-wasm.mjs
+23:45:13 up 7 days, 16:20,  1 user,  load average: 6.36, 12.79, 14.40
+Preroll timing host: load averages 6.36, 12.79, 14.40; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2822.35 us (sample/restart), gate 2000 us; prefix 130.17 us, initialization 461.75 us, render 1424.60 us, launch 619.98 us; 420 warm-up callbacks; load 6.36 / 12.79 / 14.40
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":141.76,"render":491.03,"edit/restart":1276.16,"sample/restart":2822.35,"request/render":606.03,"panic":266.62,"replace":575.59,"ordinary play":1868.44,"newer request":96.14,"cancel/restart":33.36,"preparation/launch":1424.6}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1587.32 us (render, callback 502, rows 14->14), gate 2000 us; prefix 63.97 us, initialization 436.85 us, render 1587.32 us, launch 493.81 us; 822 warm-up callbacks; load 6.36 / 12.79 / 14.40
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":94.94,"render":510.13,"edit/restart":559.96,"sample/restart":68.22,"request/render":696.03,"panic":308.79,"replace":931.41,"ordinary play":428.62,"newer request":67.77,"cancel/restart":24.25,"preparation/launch":1587.32}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 3190.79 us (render, callback 95, rows 16->16), gate 1000 us; prefix 142.55 us, initialization 656.78 us, render 3190.79 us, launch 458.65 us; 1610 warm-up callbacks; load 7.13 / 12.84 / 14.40
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":157.14,"render":667.15,"edit/restart":804.8,"sample/restart":86.95,"request/render":722.8,"panic":308.96,"replace":990.78,"ordinary play":638.86,"newer request":123.86,"cancel/restart":43.79,"preparation/launch":3190.79}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1039.24 us (render, callback 2956, rows 3->3), gate 1000 us; prefix 82.36 us, initialization 434.15 us, render 1039.24 us, launch 454.63 us; 3217 warm-up callbacks; load 7.13 / 12.84 / 14.40
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":98.04,"render":449.86,"edit/restart":455.07,"sample/restart":48.36,"request/render":484.95,"panic":180.85,"replace":560.89,"ordinary play":435.32,"newer request":81.27,"cancel/restart":40.5,"preparation/launch":1039.24}
+Preroll timing final load averages: 7.13, 12.84, 14.40
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.822353000000021,"peakKind":"sample/restart","phasePeaks":{"prefix":0.130170000000021,"initialization":0.4617479999999432,"render":1.4245969999999488,"launch":0.6199779999999464},"callbackPeaks":{"request":0.14175999999997657,"render":0.4910289999999691,"edit/restart":1.276157000000012,"sample/restart":2.822353000000021,"request/render":0.6060279999999807,"panic":0.2666200000000458,"replace":0.5755880000000388,"ordinary play":1.868436000000088,"newer request":0.09613999999999123,"cancel/restart":0.033360000000016043,"preparation/launch":1.4245969999999488},"load":[6.36,12.79,14.4]}
+EXIT: 1; elapsed 8.421 s
+23:45:21 up 7 days, 16:20,  1 user,  load average: 7.13, 12.84, 14.40
+
+=== preroll-wasm-tail-after ===
+COMMAND: taskset -c 7 node --no-liftoff tests/preroll-wasm.mjs
+23:45:21 up 7 days, 16:20,  1 user,  load average: 7.13, 12.84, 14.40
+Preroll timing host: load averages 7.04, 12.73, 14.36; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1882.62 us (ordinary play), gate 2000 us; prefix 117.19 us, initialization 422.29 us, render 1422.12 us, launch 476.09 us; 420 warm-up callbacks; load 7.04 / 12.73 / 14.36
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":101.33,"render":471.45,"edit/restart":1023.85,"sample/restart":174.28,"request/render":484.36,"panic":219.22,"replace":558.83,"ordinary play":1882.62,"newer request":101.28,"cancel/restart":35.93,"preparation/launch":1422.12}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1635.15 us (render, callback 654, rows 8->8), gate 2000 us; prefix 82.31 us, initialization 641.88 us, render 1635.15 us, launch 473.98 us; 822 warm-up callbacks; load 7.04 / 12.73 / 14.36
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":111.26,"render":658.75,"edit/restart":805.4,"sample/restart":76.67,"request/render":678.8,"panic":288.53,"replace":993.75,"ordinary play":650.66,"newer request":96.95,"cancel/restart":27.88,"preparation/launch":1635.15}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1292.92 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 143.88 us, initialization 665.21 us, render 1292.92 us, launch 484.08 us; 1610 warm-up callbacks; load 7.04 / 12.73 / 14.36
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":149.23,"render":682.38,"edit/restart":861.47,"sample/restart":97.52,"request/render":737.39,"panic":306.21,"replace":1014.63,"ordinary play":682.05,"newer request":134.63,"cancel/restart":46.11,"preparation/launch":1292.92}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1365.21 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 86.04 us, initialization 476.68 us, render 1365.21 us, launch 543.35 us; 3217 warm-up callbacks; load 6.80 / 12.59 / 14.30
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":121.65,"render":516.48,"edit/restart":562.49,"sample/restart":50.5,"request/render":521.92,"panic":196.55,"replace":606.84,"ordinary play":481.33,"newer request":79.47,"cancel/restart":40.77,"preparation/launch":1365.21}
+Preroll timing final load averages: 6.80, 12.59, 14.30
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":96000,"rows":16,"calls":1610,"preparationMs":2145.3333333333335,"peakMs":1.2929159999998774,"peakKind":"render, callback 1103, rows 6->6","phasePeaks":{"prefix":0.14387899999974252,"initialization":0.6652090000002318,"render":1.2929159999998774,"launch":0.48407899999983783},"callbackPeaks":{"request":0.1492289999996501,"render":0.6823789999998553,"edit/restart":0.861468000000059,"sample/restart":0.09752000000025873,"request/render":0.7373880000000099,"panic":0.3062089999998534,"replace":1.0146270000000186,"ordinary play":0.6820490000000063,"newer request":0.13463000000001557,"cancel/restart":0.04610999999977139,"preparation/launch":1.2929159999998774},"load":[7.04,12.73,14.36]}
+EXIT: 1; elapsed 8.915 s
+23:45:30 up 7 days, 16:20,  1 user,  load average: 6.80, 12.59, 14.30
+
+=== m10-wasm-tail-before ===
+COMMAND: env DT_WASM=target/preroll-fix/baseline-build/wasm32-unknown-unknown/release/dubtracker_engine.wasm taskset -c 7 node --no-liftoff tests/m10-wasm.mjs
+23:45:30 up 7 days, 16:20,  1 user,  load average: 6.80, 12.59, 14.30
+M10 timing host: load 6.80 / 12.59 / 14.30; 16 logical CPUs
+M10 stab pitch envelopes: 945.11 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 6.73 / 12.48 / 14.26
+M10 sampler varying rate: 1018.11 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 6.73 / 12.48 / 14.26
+M10 enabled-modulation warmed preroll:
+Preroll timing host: load averages 6.73, 12.48, 14.26; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1655.89 us (render, callback 190, rows 10->10), gate 2000 us; prefix 124.93 us, initialization 660.38 us, render 1655.89 us, launch 682.84 us; 420 warm-up callbacks; load 6.73 / 12.48 / 14.26
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":93.76,"render":690.71,"edit/restart":1089.71,"sample/restart":99.62,"request/render":714.93,"panic":267.69,"replace":573.79,"ordinary play":631.2,"newer request":71.08,"cancel/restart":30.12,"preparation/launch":1655.89}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 41201.36 us (render, callback 616, rows 9->9), gate 2000 us; prefix 52.74 us, initialization 660.13 us, render 41201.36 us, launch 964.87 us; 822 warm-up callbacks; load 8.35 / 12.72 / 14.33
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":82.9,"render":857.69,"edit/restart":478.99,"sample/restart":41.48,"request/render":980.26,"panic":180.56,"replace":827.55,"ordinary play":725.43,"newer request":63.99,"cancel/restart":24.51,"preparation/launch":41201.36}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1467.06 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 99.99 us, initialization 748.73 us, render 1467.06 us, launch 970.24 us; 1610 warm-up callbacks; load 8.35 / 12.72 / 14.33
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":216.37,"render":807.53,"edit/restart":533.02,"sample/restart":62.48,"request/render":1052.69,"panic":319.34,"replace":984.99,"ordinary play":939.06,"newer request":99.67,"cancel/restart":43.15,"preparation/launch":1467.06}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 24407.40 us (render, callback 1345, rows 20->19), gate 1000 us; prefix 131.93 us, initialization 1028.53 us, render 24407.40 us, launch 669.25 us; 3217 warm-up callbacks; load 8.81 / 12.74 / 14.33
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":169.09,"render":1094.06,"edit/restart":826.95,"sample/restart":84.29,"request/render":1148.77,"panic":315.03,"replace":849.87,"ordinary play":675.51,"newer request":123.24,"cancel/restart":53.14,"preparation/launch":24407.4}
+Preroll timing final load averages: 8.81, 12.74, 14.33
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":32,"calls":822,"preparationMs":2189.3333333333335,"peakMs":41.201364999999896,"peakKind":"render, callback 616, rows 9->9","phasePeaks":{"prefix":0.052740000000085274,"initialization":0.6601279999995313,"render":41.201364999999896,"launch":0.9648740000002363},"callbackPeaks":{"request":0.08289999999942665,"render":0.8576880000000529,"edit/restart":0.4789890000001833,"sample/restart":0.04147999999986496,"request/render":0.9802569999992556,"panic":0.18055900000035763,"replace":0.8275480000002062,"ordinary play":0.725427999999738,"newer request":0.06398900000021968,"cancel/restart":0.024510000000191212,"preparation/launch":41.201364999999896},"load":[8.35,12.72,14.33]}
+EXIT: 1; elapsed 15.657 s
+23:45:46 up 7 days, 16:20,  1 user,  load average: 8.81, 12.74, 14.33
+
+=== m10-wasm-tail-after ===
+COMMAND: taskset -c 7 node --no-liftoff tests/m10-wasm.mjs
+23:45:46 up 7 days, 16:20,  1 user,  load average: 8.81, 12.74, 14.33
+M10 timing host: load 8.81 / 12.74 / 14.33; 16 logical CPUs
+M10 stab pitch envelopes: 1401.89 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 8.82 / 12.68 / 14.30
+M10 sampler varying rate: 1175.05 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 8.82 / 12.68 / 14.30
+M10 enabled-modulation warmed preroll:
+Preroll timing host: load averages 8.82, 12.68, 14.30; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 4489.81 us (render, callback 152, rows 12->11), gate 2000 us; prefix 216.90 us, initialization 975.63 us, render 4489.81 us, launch 952.56 us; 420 warm-up callbacks; load 8.82 / 12.68 / 14.30
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":168.81,"render":988.67,"edit/restart":1772.09,"sample/restart":153.62,"request/render":1027.41,"panic":445.58,"replace":985.75,"ordinary play":982.84,"newer request":144.76,"cancel/restart":46.4,"preparation/launch":4489.81}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 2096.55 us (render, callback 502, rows 14->14), gate 2000 us; prefix 87.56 us, initialization 949.56 us, render 2096.55 us, launch 689.74 us; 822 warm-up callbacks; load 9.16 / 12.68 / 14.29
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":104.58,"render":838.67,"edit/restart":827.26,"sample/restart":81.08,"request/render":942.31,"panic":197.59,"replace":826.37,"ordinary play":870.89,"newer request":106.32,"cancel/restart":28.07,"preparation/launch":2096.55}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1301.99 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 150.12 us, initialization 1014.01 us, render 1301.99 us, launch 1021.26 us; 1610 warm-up callbacks; load 9.16 / 12.68 / 14.29
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":199.4,"render":1070.56,"edit/restart":866.96,"sample/restart":103.25,"request/render":1091.43,"panic":317.44,"replace":963.3,"ordinary play":1008.91,"newer request":143.65,"cancel/restart":52.23,"preparation/launch":1301.99}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 11646.32 us (render, callback 1475, rows 18->18), gate 1000 us; prefix 136.43 us, initialization 1004.99 us, render 11646.32 us, launch 976.88 us; 3217 warm-up callbacks; load 10.83 / 12.97 / 14.37
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":164.23,"render":1029.76,"edit/restart":847.96,"sample/restart":92.39,"request/render":1075.03,"panic":310.91,"replace":975.88,"ordinary play":994.22,"newer request":118.86,"cancel/restart":43.16,"preparation/launch":11646.32}
+Preroll timing final load averages: 10.83, 12.97, 14.37
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":4.48981300000014,"peakKind":"render, callback 152, rows 12->11","phasePeaks":{"prefix":0.21689900000001217,"initialization":0.9756250000000364,"render":4.48981300000014,"launch":0.9525640000001658},"callbackPeaks":{"request":0.16880900000023757,"render":0.9886740000001737,"edit/restart":1.7720890000000509,"sample/restart":0.1536190000001625,"request/render":1.0274140000001353,"panic":0.4455769999999575,"replace":0.9857539999998153,"ordinary play":0.982843999999659,"newer request":0.14475900000024922,"cancel/restart":0.04639999999972133,"preparation/launch":4.48981300000014},"load":[8.82,12.68,14.3]}
+EXIT: 1; elapsed 15.692 s
+23:46:01 up 7 days, 16:21,  1 user,  load average: 11.24, 13.02, 14.38
+
+=== m11-wasm-tail-before ===
+COMMAND: env DT_WASM=target/preroll-fix/before.wasm taskset -c 7 node --no-liftoff tests/m11-wasm.mjs
+23:46:01 up 7 days, 16:21,  1 user,  load average: 11.24, 13.02, 14.38
+M11 host: load 11.24 / 13.02 / 14.38; 16 logical CPUs
+M11 membrane: 1274.19 us / 128 frames; 32 voices + 32 tails asserted (every warm-up sample / every timed block), six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 950 us; load 11.24 / 13.02 / 14.38
+Preroll timing host: load averages 11.24, 13.02, 14.38; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 3540.82 us (sample/restart), gate 2000 us; prefix 196.70 us, initialization 983.93 us, render 2135.73 us, launch 989.76 us; 420 warm-up callbacks; load 11.24 / 13.02 / 14.38
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":179.39,"render":999.03,"edit/restart":1816.25,"sample/restart":3540.82,"request/render":1167.37,"panic":464.38,"replace":1154.7,"ordinary play":1017.1,"newer request":169.52,"cancel/restart":47.55,"preparation/launch":2135.73}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 10194.07 us (render, callback 196, rows 26->26), gate 2000 us; prefix 86.85 us, initialization 979.87 us, render 10194.07 us, launch 997.42 us; 822 warm-up callbacks; load 11.86 / 13.12 / 14.41
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":125.97,"render":982.78,"edit/restart":783.86,"sample/restart":72.43,"request/render":1017.75,"panic":288.27,"replace":849.76,"ordinary play":953.49,"newer request":92.18,"cancel/restart":28.56,"preparation/launch":10194.07}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 3627.06 us (render, callback 411, rows 12->12), gate 1000 us; prefix 147.18 us, initialization 1068.55 us, render 3627.06 us, launch 820.17 us; 1610 warm-up callbacks; load 11.86 / 13.12 / 14.41
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":213.6,"render":883.35,"edit/restart":694.15,"sample/restart":56.57,"request/render":1026.87,"panic":302.86,"replace":871.72,"ordinary play":932.53,"newer request":139.66,"cancel/restart":48.65,"preparation/launch":3627.06}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 20638.95 us (render, callback 3008, rows 3->3), gate 1000 us; prefix 116.72 us, initialization 970.32 us, render 20638.95 us, launch 1043.44 us; 3217 warm-up callbacks; load 12.27 / 13.18 / 14.42
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":121.56,"render":982.94,"edit/restart":743.59,"sample/restart":69.5,"request/render":1026.09,"panic":278.34,"replace":843.76,"ordinary play":969.83,"newer request":106.83,"cancel/restart":41.28,"preparation/launch":20638.95}
+Preroll timing final load averages: 12.27, 13.18, 14.42
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":3.5408189999998285,"peakKind":"sample/restart","phasePeaks":{"prefix":0.19669900000008056,"initialization":0.9839339999998629,"render":2.1357269999998607,"launch":0.9897550000000592},"callbackPeaks":{"request":0.179388999999901,"render":0.9990340000003926,"edit/restart":1.8162489999999707,"sample/restart":3.5408189999998285,"request/render":1.1673730000002251,"panic":0.46437699999978577,"replace":1.1547030000001541,"ordinary play":1.0171039999995628,"newer request":0.1695190000000366,"cancel/restart":0.04754999999977372,"preparation/launch":2.1357269999998607},"load":[11.24,13.02,14.38]}
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 1274.19 us
+EXIT: 1; elapsed 13.493 s
+23:46:15 up 7 days, 16:21,  1 user,  load average: 12.27, 13.18, 14.42
+
+=== m11-wasm-tail-after ===
+COMMAND: taskset -c 7 node --no-liftoff tests/m11-wasm.mjs
+23:46:15 up 7 days, 16:21,  1 user,  load average: 12.27, 13.18, 14.42
+M11 host: load 12.27 / 13.18 / 14.42; 16 logical CPUs
+M11 membrane: 1160.69 us / 128 frames; 32 voices + 32 tails asserted (every warm-up sample / every timed block), six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 950 us; load 12.81 / 13.28 / 14.45
+Preroll timing host: load averages 12.81, 13.28, 14.45; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2002.84 us (render, callback 137, rows 12->12), gate 2000 us; prefix 190.79 us, initialization 987.38 us, render 2002.84 us, launch 1021.79 us; 420 warm-up callbacks; load 12.81 / 13.28 / 14.45
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":159.27,"render":1008.32,"edit/restart":1669.08,"sample/restart":320.47,"request/render":1055.16,"panic":388.18,"replace":984.39,"ordinary play":992.26,"newer request":138.38,"cancel/restart":40.84,"preparation/launch":2002.84}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 2156.76 us (render, callback 502, rows 14->14), gate 2000 us; prefix 97.89 us, initialization 1000.15 us, render 2156.76 us, launch 1024.87 us; 822 warm-up callbacks; load 12.81 / 13.28 / 14.45
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":113.95,"render":1017.23,"edit/restart":827.73,"sample/restart":83.64,"request/render":1047.32,"panic":305.4,"replace":1010.06,"ordinary play":1007.17,"newer request":103.14,"cancel/restart":24.22,"preparation/launch":2156.76}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 8034.46 us (render, callback 945, rows 7->7), gate 1000 us; prefix 155.29 us, initialization 1085.30 us, render 8034.46 us, launch 1077.86 us; 1610 warm-up callbacks; load 13.63 / 13.44 / 14.49
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":185.86,"render":1118.66,"edit/restart":925.19,"sample/restart":98.49,"request/render":1200.65,"panic":349.94,"replace":1333.74,"ordinary play":1085.71,"newer request":156.23,"cancel/restart":47.32,"preparation/launch":8034.46}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 5760.37 us (render, callback 3134, rows 2->2), gate 1000 us; prefix 135.32 us, initialization 1082.63 us, render 5760.37 us, launch 1078.38 us; 3217 warm-up callbacks; load 13.42 / 13.40 / 14.47
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":172.94,"render":1117.11,"edit/restart":876.31,"sample/restart":89.44,"request/render":1167.97,"panic":335.26,"replace":1024.48,"ordinary play":1080.19,"newer request":125.79,"cancel/restart":45.61,"preparation/launch":5760.37}
+Preroll timing final load averages: 13.42, 13.40, 14.47
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.002838000000338,"peakKind":"render, callback 137, rows 12->12","phasePeaks":{"prefix":0.19078900000022259,"initialization":0.98738400000002,"render":2.002838000000338,"launch":1.0217929999998887},"callbackPeaks":{"request":0.15926900000022215,"render":1.008324000000357,"edit/restart":1.6690810000000056,"sample/restart":0.3204679999998916,"request/render":1.0551629999999932,"panic":0.3881780000001527,"replace":0.9843940000000657,"ordinary play":0.9922639999999774,"newer request":0.13837999999987005,"cancel/restart":0.040838999999778025,"preparation/launch":2.002838000000338},"load":[12.81,13.28,14.45]}
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 1160.69 us
+EXIT: 1; elapsed 14.463 s
+23:46:29 up 7 days, 16:21,  1 user,  load average: 13.42, 13.40, 14.47
+
+Exploratory diagnostics (not acceptance runs)
+--------------------------------------------
+The eager-compilation and initial compilation-trace processes overlapped.
+They were used to diagnose lazy compilation, not as like-for-like acceptance
+measurements. All exploratory preroll maxima are retained below. The later
+paired measurements above were sequential with no other validation running.
+
+=== profile-before ===
+23:26:05 up 7 days, 16:01,  1 user,  load average: 11.62, 8.98, 7.84
+Preroll timing host: load averages 11.62, 8.98, 7.84; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [1756.4159999999447,6.950000000074397,599.3879999999763,99.05000000003383,44.53000000000884,0.3499999999121428]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 7901.45 us (render, callback 296, rows 6->6), gate 2000 us; prefix 118.39 us, initialization 706.77 us, render 7901.45 us, launch 1009.25 us; 420 warm-up callbacks; load 12.69 / 9.25 / 7.94
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [2.599999999802094,5.619999999908032,1.6000000000531145,1.310000000103173,64.62899999996807,0.19000000020241714]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 6628.95 us (render, callback 396, rows 18->18), gate 2000 us; prefix 95.84 us, initialization 971.03 us, render 6628.95 us, launch 1044.06 us; 822 warm-up callbacks; load 12.69 / 9.25 / 7.94
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [2.840000000105647,8.910000000469154,1.5999999995983671,1.330000000052678,69.58899999972346,0.1700000002529123]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 12474.53 us (render, callback 1125, rows 6->6), gate 1000 us; prefix 135.74 us, initialization 1084.96 us, render 12474.53 us, launch 715.66 us; 1610 warm-up callbacks; load 12.16 / 9.20 / 7.93
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [2.620000000206346,9.889999999359134,1.6500000001542503,1.1800000002040179,64.03899999986606,0.1899999997476698]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 13423.06 us (render, callback 2514, rows 8->8), gate 1000 us; prefix 86.71 us, initialization 730.61 us, render 13423.06 us, launch 1125.42 us; 3217 warm-up callbacks; load 12.16 / 9.20 / 7.93
+Preroll timing final load averages: 12.16, 9.20, 7.93
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":7.901450999999952,"peakKind":"render, callback 296, rows 6->6","phasePeaks":{"prefix":0.11838900000009289,"initialization":0.7067680000000109,"render":7.901450999999952,"launch":1.0092479999998432},"load":[12.69,9.25,7.94]}
+
+=== profile-eager ===
+23:26:26 up 7 days, 16:01,  1 user,  load average: 15.22, 10.02, 8.22
+Preroll timing host: load averages 15.22, 10.02, 8.22; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [4.10999999996875,5.319999999983338,1.7100000000027649,1.560000000040418,72.4999999999909,0.32999999996263796]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2993.74 us (render, callback 386, rows 2->2), gate 2000 us; prefix 179.81 us, initialization 981.97 us, render 2993.74 us, launch 1011.87 us; 420 warm-up callbacks; load 15.22 / 10.02 / 8.22
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [2.3800000003575406,5.279999999856955,1.6099999998004932,1.310000000103173,34.500000000207365,0.21999999989930075]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 17283.22 us (render, callback 455, rows 15->15), gate 2000 us; prefix 56.23 us, initialization 652.49 us, render 17283.22 us, launch 757.39 us; 822 warm-up callbacks; load 15.22 / 10.02 / 8.22
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [2.4300000004586764,5.869999999958964,1.4400000000023283,1.0999999994965037,40.32999999981257,0.18000000000029104]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 15185.83 us (render, callback 415, rows 12->12), gate 1000 us; prefix 91.58 us, initialization 703.86 us, render 15185.83 us, launch 699.50 us; 1610 warm-up callbacks; load 14.48 / 9.95 / 8.20
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [3.590000000258442,12.91999999921245,2.0400000003064633,1.5199999998003477,34.47000000051048,0.16999999934341758]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 34491.90 us (render, callback 537, rows 28->28), gate 1000 us; prefix 82.87 us, initialization 715.95 us, render 34491.90 us, launch 1657.01 us; 3217 warm-up callbacks; load 15.00 / 10.14 / 8.27
+Preroll timing final load averages: 15.00, 10.14, 8.27
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.993742999999995,"peakKind":"render, callback 386, rows 2->2","phasePeaks":{"prefix":0.17980899999997746,"initialization":0.981967999999938,"render":2.993742999999995,"launch":1.0118670000001657},"load":[15.22,10.02,8.22]}
+
+=== profile-compile ===
+23:26:34 up 7 days, 16:01,  1 user,  load average: 14.48, 9.95, 8.20
+Preroll timing host: load averages 14.48, 9.95, 8.20; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [2902.99200000004,7.449999999948886,1754.2760000000044,128.45000000004347,54.470000000037544,0.3699999999753345]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 4940.51 us (sample/restart), gate 2000 us; prefix 2157.53 us, initialization 663.12 us, render 4319.95 us, launch 690.17 us; 420 warm-up callbacks; load 15.00 / 10.14 / 8.27
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [3.0900000001565786,7.0200000000113505,1.5999999995983671,1.4500000002044544,71.15999999996347,0.21999999989930075]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 20530.83 us (render, callback 64, rows 31->31), gate 2000 us; prefix 52.34 us, initialization 2843.44 us, render 20530.83 us, launch 967.88 us; 822 warm-up callbacks; load 15.00 / 10.14 / 8.27
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [2.269999999953143,7.319999999708671,1.2800000004062895,1.0000000002037268,39.170000000012806,0.23999999939405825]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 27926.58 us (render, callback 920, rows 8->8), gate 1000 us; prefix 85.41 us, initialization 713.07 us, render 27926.58 us, launch 735.79 us; 1610 warm-up callbacks; load 15.88 / 10.40 / 8.37
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [2.8199999997013947,9.330000000772998,1.2499999993451638,0.9800000007089693,37.25999999915075,0.14000000010128133]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1457.51 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 97.24 us, initialization 747.72 us, render 1457.51 us, launch 812.91 us; 3217 warm-up callbacks; load 15.25 / 10.36 / 8.37
+Preroll timing final load averages: 15.25, 10.36, 8.37
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":4.9405080000000225,"peakKind":"sample/restart","phasePeaks":{"prefix":2.157534999999939,"initialization":0.6631179999999404,"render":4.319948999999951,"launch":0.6901679999998578},"load":[15,10.14,8.27]}
+
+=== profile-after ===
+23:28:31 up 7 days, 16:03,  1 user,  load average: 19.73, 12.36, 9.23
+Preroll timing host: load averages 19.73, 12.36, 9.23; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [669.4990000000871,6.999999999948159,157.47899999996662,36.65000000000873,96.49999999999181,0.4500000000007276]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 13028.73 us (render, callback 294, rows 6->6), gate 2000 us; prefix 195.18 us, initialization 1037.49 us, render 13028.73 us, launch 1973.48 us; 420 warm-up callbacks; load 19.73 / 12.36 / 9.23
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [2.629999999953725,4.399999999805004,1.2100000003556488,1.2600000000020373,34.23999999995431,0.14999999984866008]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 6158.65 us (render, callback 743, rows 4->4), gate 2000 us; prefix 50.73 us, initialization 719.63 us, render 6158.65 us, launch 980.20 us; 822 warm-up callbacks; load 19.73 / 12.36 / 9.23
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [3.349999999954889,7.570000000669097,1.7699999998512794,1.629999999749998,71.45000000036816,0.21999999989930075]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 6407.04 us (render, callback 972, rows 7->7), gate 1000 us; prefix 87.43 us, initialization 716.99 us, render 6407.04 us, launch 756.65 us; 1610 warm-up callbacks; load 19.19 / 12.37 / 9.25
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [2.8899999997520354,9.880000001430744,1.2900000001536682,1.3299999991431832,34.1100000005099,0.210000000151922]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 28034.05 us (render, callback 886, rows 24->24), gate 1000 us; prefix 126.58 us, initialization 1106.68 us, render 28034.05 us, launch 1036.43 us; 3217 warm-up callbacks; load 20.22 / 12.70 / 9.37
+Preroll timing final load averages: 20.22, 12.70, 9.37
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":13.02872699999989,"peakKind":"render, callback 294, rows 6->6","phasePeaks":{"prefix":0.19517899999993915,"initialization":1.037488000000053,"render":13.02872699999989,"launch":1.9734750000000076},"load":[19.73,12.36,9.23]}
+
+=== profile-compile-after ===
+23:29:02 up 7 days, 16:04,  1 user,  load average: 22.86, 13.85, 9.83
+Preroll timing host: load averages 22.86, 13.85, 9.83; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [686.7679999999154,8.280000000013388,205.37899999999354,61.85000000004948,45.72999999993499,0.3400000000510772]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 10559.97 us (render, callback 355, rows 3->3), gate 2000 us; prefix 207.15 us, initialization 993.67 us, render 10559.97 us, launch 1000.89 us; 420 warm-up callbacks; load 22.86 / 13.85 / 9.83
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [4.26000000015847,10.40999999986525,2.1099999999023566,1.4600000004065805,60.89899999960835,0.3700000002027082]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 10110.59 us (render, callback 117, rows 29->29), gate 2000 us; prefix 88.36 us, initialization 2782.64 us, render 10110.59 us, launch 975.23 us; 822 warm-up callbacks; load 23.43 / 14.12 / 9.94
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [2.9500000000552973,9.070000000065193,1.8300000001545413,1.209999999446154,81.90000000013242,0.20000000040454324]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 4941.56 us (render, callback 1384, rows 3->3), gate 1000 us; prefix 145.19 us, initialization 844.20 us, render 4941.56 us, launch 1013.93 us; 1610 warm-up callbacks; load 23.43 / 14.12 / 9.94
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [3.3100000000558794,10.959999999613501,1.6900000009627547,1.510000000052969,70.84000000031665,0.19999999858555384]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 8746.99 us (render, callback 2341, rows 10->10), gate 1000 us; prefix 120.39 us, initialization 1056.47 us, render 8746.99 us, launch 1096.92 us; 3217 warm-up callbacks; load 23.96 / 14.38 / 10.04
+Preroll timing final load averages: 23.96, 14.38, 10.04
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":10.5599729999999,"peakKind":"render, callback 355, rows 3->3","phasePeaks":{"prefix":0.20715000000006967,"initialization":0.9936680000000706,"render":10.5599729999999,"launch":1.0008880000000318},"load":[22.86,13.85,9.83]}
+
+=== profile-final ===
+COMMAND: env DT_WASM=target/m11-bench/wasm32-unknown-unknown/release/dubtracker_engine.wasm taskset -c 7 node --no-liftoff --trace-wasm-compilation-times target/preroll-fix/profile.mjs
+23:29:53 up 7 days, 16:05,  1 user,  load average: 24.77, 15.98, 10.78
+Preroll timing host: load averages 24.77, 15.98, 10.78; 16 logical CPUs
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 16 [111.30900000000565,6.739999999922475,56.54000000004089,44.269999999983156,43.03000000004431,0.32999999996263796]
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2704.37 us (ordinary play), gate 2000 us; prefix 140.76 us, initialization 768.55 us, render 1824.24 us, launch 1006.39 us; 420 warm-up callbacks; load 24.77 / 15.98 / 10.78
+sample breakdown us (alloc, upload, write, commit, process, ack): 48000 32 [3.8600000002588786,8.849999999711144,2.100000000154978,1.4099999998506973,56.300000000192085,0.30999999989944627]
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1898.44 us (render, callback 502, rows 14->14), gate 2000 us; prefix 83.94 us, initialization 927.57 us, render 1898.44 us, launch 703.13 us; 822 warm-up callbacks; load 24.47 / 16.06 / 10.83
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 16 [4.090000000360305,10.800000000017462,2.939999999398424,1.5499999999519787,73.40000000021973,0.210000000151922]
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1206.26 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 132.94 us, initialization 782.76 us, render 1206.26 us, launch 796.11 us; 1610 warm-up callbacks; load 24.47 / 16.06 / 10.83
+sample breakdown us (alloc, upload, write, commit, process, ack): 96000 32 [3.6700000000564614,15.169999999670836,1.9200000006094342,1.0999999994965037,40.02000000036787,0.19999999949504854]
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1383.41 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 94.04 us, initialization 791.78 us, render 1383.41 us, launch 1049.56 us; 3217 warm-up callbacks; load 23.63 / 16.03 / 10.85
+Preroll timing final load averages: 23.63, 16.03, 10.85
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.7043730000000323,"peakKind":"ordinary play","phasePeaks":{"prefix":0.14076000000000022,"initialization":0.7685480000000098,"render":1.824235999999928,"launch":1.0063880000000154},"load":[24.77,15.98,10.78]}
+EXIT: 1; elapsed 10.546 s
+23:30:04 up 7 days, 16:05,  1 user,  load average: 23.63, 16.03, 10.85
+
+V8 compilation trace, original first sample callback (function names decoded from wasm name section):
+  #131 dt_sample_alloc: 58 us
+  #48 Engine::sample_alloc: 1468 us
+  #43 Voices::detach: 663 us
+  #50 Samples::reserve: 556 us
+  #134 dt_sample_write: 78 us
+  #51 Samples::write: 1540 us
+  #132 dt_sample_commit: 99 us
+Changed final trace: shared Engine/Samples/Voices paths compile during dt_init;
+only dt_sample_alloc/write/commit wrappers compile at sample/restart
+(72 / 29 / 18 us in that trace). Trace output and host load perturb durations.

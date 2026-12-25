@@ -1,0 +1,62 @@
+[
+  {
+    "sr": 22050,
+    "destination": 0,
+    "sha256": "93b0bf08a70e7bff1ad25c68075570b10c80698d323676982a889b0cb972f6d4"
+  },
+  {
+    "sr": 22050,
+    "destination": 63,
+    "sha256": "7e7fe57b63d9d0e7626d90cfb1bec119a6cab5c096c90fa32ab7f3610a9e33f3"
+  },
+  {
+    "sr": 22050,
+    "destination": 64,
+    "sha256": "a689d77219c1586a8cb1e6880f7fdc4623a3b54c17795c07b441dd876011cc18"
+  },
+  {
+    "sr": 22050,
+    "destination": 191,
+    "sha256": "e766507812a9f4e5cfe1133f3754bab85b51a047a9897b8a9e037c298f916927"
+  },
+  {
+    "sr": 48000,
+    "destination": 0,
+    "sha256": "435010af65d3173c4a9026489a7e080e4d0edcbcd9dcee58e08bc39e33458c5b"
+  },
+  {
+    "sr": 48000,
+    "destination": 63,
+    "sha256": "8b0e0e12ceb53284e78e6e6a47c34824a372d9b292f248c72ede4e599fe8f817"
+  },
+  {
+    "sr": 48000,
+    "destination": 64,
+    "sha256": "183082946f661be8367c5fab7441d94b6f4c249a08738a3cb1bfee78d9e5e466"
+  },
+  {
+    "sr": 48000,
+    "destination": 191,
+    "sha256": "8056f21127309dce7b8e53e380e8b2526e0b723293e5e9c5517cb504e010395b"
+  },
+  {
+    "sr": 96000,
+    "destination": 0,
+    "sha256": "67dc536c5cf733602be60ea739daee832d1f6f8509e345040acd4a739113e95b"
+  },
+  {
+    "sr": 96000,
+    "destination": 63,
+    "sha256": "17e320f1c98b22a08de4375607531fd14a94ca34996d883af69a72a0f9805d2b"
+  },
+  {
+    "sr": 96000,
+    "destination": 64,
+    "sha256": "14832b153c84d0523b8e76d64c43073ba099a7260981565ca5eb903410076a46"
+  },
+  {
+    "sr": 96000,
+    "destination": 191,
+    "sha256": "fa61c7a6ec153b2b5c6a15630932ea87b91a7588a4d0171048abb6c0db5f84ff"
+  }
+]

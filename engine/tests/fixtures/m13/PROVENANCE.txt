@@ -1,0 +1,19 @@
+Pre-change source: effa1023aefea697be1a1b901146bebc6e6e6ac8
+Read-only source checkout: /home/thl/Git/dub-techno/engine
+Native capture: source copied into engine/target/m13-baseline; release Rust build.
+Wasm capture: /home/thl/.cache/dub-techno-sep/wasm/m12-effa102.wasm
+Wasm SHA-256: d5e79e2899d4ae85b59aec95c37a1f7044594cc1de2b063df8f2c805b1dc369b
+v1..10 blobs copied from M12 frozen fixtures. v11 promotes v10, with noteChase 1,
+sub harmonic2 .68, stab filterSlope 1, atmos noiseModel 1 and bedGain 8.
+Four demos encoded before voice edits from the external web working tree (Node
+TypeScript). A later provenance audit found Undertow and Halflight locally changed
+there. Deep Station and Low Drift reproduce the effa102 git objects exactly.
+The original four immutable captures are retained; supplemental undertow-effa102
+and halflight-effa102 fixtures come from archived effa102 git objects, captured
+with the same untouched M12 engine/wasm after that discovery. They do not replace
+any earlier golden. All external engine/src files match effa102 exactly.
+Each hash covers every interleaved f32le L/R sample: 393216 frames per version;
+full arrangement plus 2 seconds for each demo. v9/v10/v11 additionally exercise
+live channel edits, previews/steals/releases, edit load, chase, preroll and stop.
+Sources of truth: tests/m13_compat.rs and tests/m13-goldens.mjs.
+Hashes are backend-specific. No post-change capture may replace these references.

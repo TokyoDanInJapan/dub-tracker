@@ -1,0 +1,32 @@
+[
+  {
+    "name": "deep-station",
+    "frames": 23526509,
+    "sha256": "cf59d86ad131756e8b6aa63c10417e1d3c57b19089296e38806910550c934441"
+  },
+  {
+    "name": "undertow",
+    "frames": 21490286,
+    "sha256": "a76c47e532cb045b493264b3c1e75af56dbf07a0895cb9b342a9bf0881c0becd"
+  },
+  {
+    "name": "low-drift",
+    "frames": 17606400,
+    "sha256": "1380def251878e41751447c1def6448ab2b1bc9ee349becabd44d20b77542ebd"
+  },
+  {
+    "name": "halflight",
+    "frames": 14084572,
+    "sha256": "eeae39e1f0c5f7dabd7132bf4f49294149624826b812703955498eee7feba7bd"
+  },
+  {
+    "name": "pale-harbour",
+    "frames": 21108480,
+    "sha256": "78d7de3f5145e5841b10866d62cf15cae20e91e3ce7787075592c65b439f294d"
+  },
+  {
+    "name": "sweep",
+    "frames": 827392,
+    "sha256": "49a1e6ac562e53dbfca36c4016dffcb09d8d770c8f79a728f6b2876e1022c96d"
+  }
+]

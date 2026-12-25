@@ -1,0 +1,54 @@
+M14 compatibility captures, 26 November 2026
+
+Baseline: git archive 00d3c20, exported beneath engine/target/m13-base.
+No engine source changes preceded the captures. The user-supplied baseline
+supersedes the older commit reference in the milestone prose.
+
+Baseline release wasm SHA-256:
+6fe6326658513d727892313480cc9429c2a7727ccfb912086ff3a4515026c20c
+Built with rustc 1.99.1 (58cf8f9c3, LLVM 23.1.1), release profile unchanged.
+Native: x86_64-unknown-linux-gnu. Wasm: wasm32-unknown-unknown.
+Node v26.12.0, --no-liftoff. TMPDIR=$HOME/.cache/dub-techno-sep/tmp.
+
+The four demo inputs were encoded by this baseline's own web model and encoder
+(tests/m14-inputs.ts). Full arrangements run at 48 kHz, followed by stop and
+two seconds of tails. Synthetic inputs and schedules are retained verbatim
+in capture-inputs.rs.txt, capture-native.rs.txt and capture-wasm.mjs.txt.
+Synthetic streams cover enabled M13 tail and sub drive, E/gates/ratchets,
+release/steal, live parameter and edit loads, chase off/on, hidden preroll
+restart/cancellation, eight lanes per scope, slot turnover, pan, sends/throws,
+ducking and oversampling. The mixed and routing cases share a combined input.
+
+PCM is interleaved left/right IEEE f32 little-endian, separately per backend.
+Native .sha256 contains frame count, PCM SHA-256 and status-trace SHA-256.
+wasm.json contains the equivalent wasm references. Status traces contain the
+selected clock/transport/occupancy/latency/chase words every 128 output frames
+for synthetic streams; demo status files are empty. Preview priming samples
+advance the engine but are deliberately excluded from PCM, in both harnesses.
+The original M9-M13 fixtures have not been replaced or edited.
+
+Round 2 storage, 26 November 2026:
+All sixteen PCM streams and their sixteen status files were checked against
+these original frame counts and SHA-256 values before removal from this tree.
+No reference value changed. The tests stream PCM/status into SHA-256 and check
+the frozen references, including all four complete arrangements and tails.
+No test requires raw M14 PCM for sample-level diagnostics, so none is retained
+here. The fixture tree is now approximately 1.55 MB.
+
+The raw captures are archived outside git in ~/.cache/dub-techno-sep/m14-goldens/
+(moved there by Claude on 27 November 2026).
+
+Recapture only with the archived M13 baseline, never the modified M14 engine:
+- Set TMPDIR=$HOME/.cache/dub-techno-sep/tmp.
+- Use a fresh output directory and copy the eight .dubt inputs into it.
+- Copy capture-native.rs.txt to the baseline engine's tests/capture.rs;
+  retain the baseline tests/common helper. Run M14_CAPTURE=1
+  M14_FIXTURES=<fresh-output-directory> cargo test --release --test capture
+  from the baseline engine. This writes PCM, status and native hash records
+  with create_new; compare these records with the frozen .native.sha256 files.
+- For wasm, use capture-wasm.mjs.txt with its root URL set to that fresh output
+  directory and DT_WASM pointing to the baseline release wasm whose SHA-256
+  is recorded above; run node --no-liftoff <capture-script> --capture.
+  Compare the resulting wasm.json with the frozen wasm.json in this tree.
+The retained capture sources specify every event, frame count and partition.
+Keep all recaptured raw output outside the versioned fixture tree.

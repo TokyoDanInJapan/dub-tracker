@@ -1,0 +1,62 @@
+[
+  {
+    "name": "deep-station",
+    "frames": 23526509,
+    "sha256": "cf59d86ad131756e8b6aa63c10417e1d3c57b19089296e38806910550c934441"
+  },
+  {
+    "name": "undertow",
+    "frames": 21490286,
+    "sha256": "e24d1895e790df530e17fe1296fe9bd2e3bf09de5c093aacb9dbb9111c8a8150"
+  },
+  {
+    "name": "low-drift",
+    "frames": 17606400,
+    "sha256": "8eae8aa74a5d34ef2145b630bfe3db165a651d2c5b27baae84331f044da1d6b9"
+  },
+  {
+    "name": "halflight",
+    "frames": 14084572,
+    "sha256": "3422a5bd3e850cb0c9ec082297339e113b4b5d0664b1b2fc726aac624b275228"
+  },
+  {
+    "name": "pale-harbour",
+    "frames": 21108480,
+    "sha256": "7922991c91743593fac16e60fd87e24a0efd3fee5ebd36fd7414617e31469fee"
+  },
+  {
+    "name": "bias-0",
+    "frames": 65536,
+    "sha256": "5cae7eb28bba34265a37abf3c5680238f3749aa1022e97ae635cd98706184387"
+  },
+  {
+    "name": "bias-0.1",
+    "frames": 65536,
+    "sha256": "9fd8e0206aad0adb4af9b8f6a45fd8512d20bfe8f4f949e9f975ba74a1a86d16"
+  },
+  {
+    "name": "bias-0.2",
+    "frames": 65536,
+    "sha256": "72241704fe439cca29207f0c8bc6bdd98e1debb6a181350b1b0b842ef46669da"
+  },
+  {
+    "name": "bias-0.3",
+    "frames": 65536,
+    "sha256": "4700194af8d60329a173a71b4913d072cae037342b3e65e593117ab2411b05d9"
+  },
+  {
+    "name": "bias-0.4",
+    "frames": 65536,
+    "sha256": "a90d1610c0229f8391207328955e774861fdd1ce0a6f65081ae5304836a17628"
+  },
+  {
+    "name": "m14-width-knock",
+    "frames": 262144,
+    "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee"
+  },
+  {
+    "name": "m14-128-lanes",
+    "frames": 262144,
+    "sha256": "4d0d609dbc32aa388f8e6224fa1034624f9e7e7e91bbce356e324f007a6de610"
+  }
+]

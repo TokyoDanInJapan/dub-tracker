@@ -1,0 +1,353 @@
+[
+  {
+    "family": "m13-wasm",
+    "cases": 10,
+    "ordinary": 10,
+    "relativeMisses": 5,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 4,
+    "absoluteMissRuns": 5,
+    "worstMedianRatio": 1.0563942890039044,
+    "load": [
+      13.68,
+      25.0
+    ],
+    "aaCases": 10,
+    "aaLoad": [
+      7.14,
+      17.72
+    ],
+    "aaRatioRange": [
+      0.8036999958941671,
+      1.3298363120280523
+    ],
+    "aaMedianRange": [
+      0.9734947666864775,
+      1.0794040812783938
+    ]
+  },
+  {
+    "family": "m14-wasm",
+    "cases": 25,
+    "ordinary": 25,
+    "relativeMisses": 12,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 15,
+    "absoluteMissRuns": 39,
+    "worstMedianRatio": 1.0817409541975962,
+    "load": [
+      14.05,
+      26.13
+    ],
+    "aaCases": 25,
+    "aaLoad": [
+      5.49,
+      19.44
+    ],
+    "aaRatioRange": [
+      0.6693374739227771,
+      1.221022115699769
+    ],
+    "aaMedianRange": [
+      0.9714407488277,
+      1.0165786774150491
+    ]
+  },
+  {
+    "family": "m15-sub-wasm",
+    "cases": 4,
+    "ordinary": 4,
+    "relativeMisses": 1,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 1,
+    "absoluteMissRuns": 1,
+    "worstMedianRatio": 1.0175553575906893,
+    "load": [
+      14.05,
+      22.87
+    ],
+    "aaCases": 4,
+    "aaLoad": [
+      7.22,
+      15.43
+    ],
+    "aaRatioRange": [
+      0.7159422040376944,
+      1.0357198019421991
+    ],
+    "aaMedianRange": [
+      0.995384191099704,
+      1.0015430351859467
+    ]
+  },
+  {
+    "family": "expanded-empty",
+    "cases": 9,
+    "ordinary": 9,
+    "relativeMisses": 4,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 0,
+    "absoluteMissRuns": 0,
+    "worstMedianRatio": 1.0269755843452284,
+    "load": [
+      18.79,
+      23.54
+    ],
+    "aaCases": 1,
+    "aaLoad": [
+      5.49,
+      5.49
+    ],
+    "aaRatioRange": [
+      0.9054884358585534,
+      1.0014316664299487
+    ],
+    "aaMedianRange": [
+      0.98893698016704,
+      0.98893698016704
+    ]
+  },
+  {
+    "family": "expanded-padding",
+    "cases": 6,
+    "ordinary": 6,
+    "relativeMisses": 0,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 2,
+    "absoluteMissRuns": 3,
+    "worstMedianRatio": 1.0064889645725281,
+    "load": [
+      15.76,
+      18.79
+    ],
+    "aaCases": 1,
+    "aaLoad": [
+      5.29,
+      5.49
+    ],
+    "aaRatioRange": [
+      0.9950153470034118,
+      0.9999007653954208
+    ],
+    "aaMedianRange": [
+      0.9980416643313804,
+      0.9980416643313804
+    ]
+  },
+  {
+    "family": "expanded-busy",
+    "cases": 80,
+    "ordinary": 80,
+    "relativeMisses": 18,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 53,
+    "absoluteMissRuns": 82,
+    "worstMedianRatio": 1.2045764259706702,
+    "load": [
+      5.89,
+      35.14
+    ],
+    "aaCases": 2,
+    "aaLoad": [
+      4.85,
+      5.29
+    ],
+    "aaRatioRange": [
+      0.9738270939346143,
+      1.1225074749931174
+    ],
+    "aaMedianRange": [
+      1.0368329134205692,
+      1.0379765348369654
+    ]
+  },
+  {
+    "family": "expanded-lanes",
+    "cases": 36,
+    "ordinary": 36,
+    "relativeMisses": 12,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 19,
+    "absoluteMissRuns": 47,
+    "worstMedianRatio": 1.0960131094012957,
+    "load": [
+      8.01,
+      15.62
+    ],
+    "aaCases": 1,
+    "aaLoad": [
+      4.87,
+      5.99
+    ],
+    "aaRatioRange": [
+      0.7878085822399233,
+      1.1968364616406018
+    ],
+    "aaMedianRange": [
+      0.9940893407390282,
+      0.9940893407390282
+    ]
+  },
+  {
+    "family": "expanded-rows",
+    "cases": 8,
+    "ordinary": 4,
+    "relativeMisses": 1,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 4,
+    "absoluteMissRuns": 13,
+    "worstMedianRatio": 1.282573022093392,
+    "load": [
+      12.69,
+      19.54
+    ],
+    "aaCases": 1,
+    "aaLoad": [
+      5.99,
+      7.3
+    ],
+    "aaRatioRange": [
+      0.9344953644594624,
+      1.1133276416201212
+    ],
+    "aaMedianRange": [
+      0.9814039747936883,
+      0.9814039747936883
+    ]
+  },
+  {
+    "family": "expanded-tails",
+    "cases": 2,
+    "ordinary": 2,
+    "relativeMisses": 0,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 0,
+    "absoluteMissRuns": 0,
+    "worstMedianRatio": 0.9463580822538836,
+    "load": [
+      14.74,
+      17.8
+    ],
+    "aaCases": 1,
+    "aaLoad": [
+      7.3,
+      8.8
+    ],
+    "aaRatioRange": [
+      0.996884953029315,
+      1.2735468492592035
+    ],
+    "aaMedianRange": [
+      1.058615288809871,
+      1.058615288809871
+    ]
+  },
+  {
+    "family": "expanded-overload",
+    "cases": 3,
+    "ordinary": 0,
+    "relativeMisses": 0,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 0,
+    "absoluteMissRuns": 0,
+    "worstMedianRatio": 1.0082673753416431,
+    "load": [
+      10.7,
+      14.74
+    ],
+    "aaCases": 1,
+    "aaLoad": [
+      8.8,
+      11.17
+    ],
+    "aaRatioRange": [
+      0.957577814312594,
+      1.5086727364508778
+    ],
+    "aaMedianRange": [
+      1.1714002234862892,
+      1.1714002234862892
+    ]
+  },
+  {
+    "family": "m17",
+    "cases": 5,
+    "ordinary": 5,
+    "relativeMisses": 3,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 3,
+    "absoluteMissRuns": 15,
+    "worstMedianRatio": 1.0263847806077955,
+    "load": [
+      10.65,
+      12.6
+    ],
+    "aaCases": 5,
+    "aaLoad": [
+      10.68,
+      15.6
+    ],
+    "aaRatioRange": [
+      0.7882562342029896,
+      1.4506894419922582
+    ],
+    "aaMedianRange": [
+      0.8945343246685409,
+      1.10678824672898
+    ]
+  },
+  {
+    "family": "m18-new",
+    "cases": 124,
+    "ordinary": 123,
+    "relativeMisses": 32,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 76,
+    "absoluteMissRuns": 170,
+    "worstMedianRatio": 1.0985591034857345,
+    "load": [
+      5.32,
+      41.2
+    ],
+    "aaCases": 13,
+    "aaLoad": [
+      6.29,
+      13.73
+    ],
+    "aaRatioRange": [
+      0.5942143296701534,
+      1.3527277572291072
+    ],
+    "aaMedianRange": [
+      0.9629264704541666,
+      1.0565874491572733
+    ]
+  },
+  {
+    "family": "diagnostic-scaled",
+    "cases": 8,
+    "ordinary": 8,
+    "relativeMisses": 3,
+    "stressRatioMisses": 0,
+    "absoluteMissCases": 8,
+    "absoluteMissRuns": 18,
+    "worstMedianRatio": 1.0670436798074527,
+    "load": [
+      49.12,
+      90.32
+    ],
+    "aaCases": 8,
+    "aaLoad": [
+      12.36,
+      20.64
+    ],
+    "aaRatioRange": [
+      0.7571050662330201,
+      1.1956240308264925
+    ],
+    "aaMedianRange": [
+      0.9346987410854687,
+      1.0961593609376892
+    ]
+  }
+]

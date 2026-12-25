@@ -1,0 +1,21 @@
+{
+  "name": "dubtracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen": "node scripts/gen-contract.ts",
+    "check:gen": "node scripts/gen-contract.ts --check",
+    "build:engine": "(cd engine && cargo build --release --target wasm32-unknown-unknown) && mkdir -p web/public && cp engine/target/wasm32-unknown-unknown/release/dubtracker_engine.wasm web/public/engine.wasm",
+    "dev": "npm run build:engine && vite web",
+    "build": "npm run check:gen && npm run build:engine && tsc -p web && vite build web",
+    "preview": "vite preview web",
+    "render": "node tools/render.ts",
+    "test": "npm run check:gen && cargo test --manifest-path engine/Cargo.toml && node --test 'web/src/**/*.test.ts' 'tools/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "playwright": "^1.64.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

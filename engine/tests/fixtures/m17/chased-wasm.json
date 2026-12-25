@@ -1,0 +1,12 @@
+[
+  {
+    "name": "low-drift",
+    "entry": 16,
+    "sha256": "f057d23baf58271dfbccaf50344ae288c34008cd2bd2acbfa68366d755101139"
+  },
+  {
+    "name": "salt-lantern",
+    "entry": 6,
+    "sha256": "29c4b467bbd5d03c12281bf22ad4cc312885028bb6bca47ab1027e574fce1a37"
+  }
+]

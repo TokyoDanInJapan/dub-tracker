@@ -1,0 +1,68 @@
+{
+  "releaseTestsPassed": 422,
+  "releaseTestsFailed": 0,
+  "clippyWarningsDenied": "pass",
+  "releaseWasmBuild": "pass",
+  "nativeCompatibility": {
+    "retained": 49,
+    "headDemos": 6,
+    "differences": 0
+  },
+  "wasmCompatibility": {
+    "retained": 49,
+    "headDemos": 6,
+    "neutralV17Demos": 6,
+    "differences": 0
+  },
+  "retainedFixtureHashesUnchanged": 126,
+  "logsRelativeToTmpM18": {
+    "cargo-test.log": {
+      "bytes": 40788,
+      "sha256": "50c3820ab08be286f3c3ca9b14ef9b8c329187e8530ee5e6437586139c394fd6"
+    },
+    "clippy.log": {
+      "bytes": 148,
+      "sha256": "4cb82baf3729b1ab05dc7b4e8036fdcdad8eabc392ffc73d778e62e1f708ac37"
+    },
+    "wasm-build.log": {
+      "bytes": 148,
+      "sha256": "4258684793108b9f58d927716d2ff5ac30e15619d1efd117e285e7110783fff1"
+    },
+    "retained-before-native.log": {
+      "bytes": 1960,
+      "sha256": "ede60fac5f9e878e45deaddbc47fae714fae0c7f06d2a6fda1619b4940b4f35f"
+    },
+    "retained-before-wasm.log": {
+      "bytes": 6468,
+      "sha256": "0ffe07a86afcf94327196bf7da2a06dcb84b85b6200cb7110fdfae922a04ca58"
+    },
+    "retained-after-wasm.log": {
+      "bytes": 7166,
+      "sha256": "6c06f158f82fbc8252dba30f3861ad0478a459b5788de042a4537da7a46c11f6"
+    },
+    "neutral-demos-wasm.log": {
+      "bytes": 698,
+      "sha256": "5353dfac1a02a22df00b195c8e1109a2b2f127d0a37fa22317f6b6c256ac701d"
+    },
+    "wasm-features.log": {
+      "bytes": 73,
+      "sha256": "d5a7fd29b3b9ad9ec009f2ec4ecba0972d4fc2fc8e5b0a549952cedda83948b6"
+    },
+    "acceptance-eq.log": {
+      "bytes": 948,
+      "sha256": "57017e192e380e37e6c6e5ffa8c9de45a0e19b8a422922cee6f093dc399b497c"
+    },
+    "acceptance-width.log": {
+      "bytes": 456,
+      "sha256": "7e2ab70cea620019fe717b011462bdd6e36743f7ff09ffc50a3d16a202bc71f7"
+    },
+    "acceptance-lfo.log": {
+      "bytes": 609,
+      "sha256": "063b96486698f905d331e33690790315b62568d481d3f15af508160bd3abaaa0"
+    },
+    "codec-result.log": {
+      "bytes": 84,
+      "sha256": "9deed1a9c93517138b96bb99cdc3bbaf46ed58d5bdf0109f1eabf71de35144b3"
+    }
+  }
+}

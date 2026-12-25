@@ -1,0 +1,11 @@
+node_modules/
+dist/
+engine/target/
+input/
+web/public/engine.wasm
+*.wav
+.DS_Store
+input/
+__pycache__/
+*.f32
+tracks/out/

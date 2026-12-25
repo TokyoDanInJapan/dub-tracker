@@ -1,0 +1,2110 @@
+[
+  {
+    "label": "eq/16/A16/0/0",
+    "means": {
+      "r1": 412.19278999970993,
+      "r2": 429.319578000002
+    },
+    "peakUs": 8541.128000011668,
+    "ratio": 0.9894976380180542,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "72ec25b617130463996efe2ac4554528e53f1e964706b9e0b714c247337fab68",
+    "load": "6.10\u20136.58",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/16/A16/1/0",
+    "means": {
+      "r1": 512.1471290005138,
+      "r2": 460.58572099974845
+    },
+    "peakUs": 10014.499000000342,
+    "ratio": 0.898786066470699,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "efc25071099e18190f36903cd733c4170756af86487b8dccb26f9da3d386c972",
+    "load": "6.10\u20136.29",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 44.63330400000194
+  },
+  {
+    "label": "eq/16/A16/1/3",
+    "means": {
+      "r1": 499.9064969998726,
+      "r2": 453.5020110003243
+    },
+    "peakUs": 605.7789999758825,
+    "ratio": 0.9071736689200097,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "c50c2d42a3884a71f46f26866c381984ec27eafbb74dbec7a82b1c9243010c85",
+    "load": "5.85\u20136.31",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 35.465071999997406
+  },
+  {
+    "label": "eq/16/A16/1/4",
+    "means": {
+      "r1": 501.85372799998686,
+      "r2": 462.2115720003203
+    },
+    "peakUs": 638.5780000000523,
+    "ratio": 0.9348183332227205,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "12f6f0ca7319d777f822b892f4dbc3842bb7cca1f91793b2e3cf18e636110402",
+    "load": "5.85\u20136.31",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 45.11149099946488
+  },
+  {
+    "label": "eq/16/A16/4/0",
+    "means": {
+      "r1": 595.5405519999667,
+      "r2": 484.39233899957617
+    },
+    "peakUs": 609.639000000243,
+    "ratio": 0.8098319388734646,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "4f47c5a61be8a1ae7e9e1413720da9f482a2ca612fb141caa916b7d096d69d6d",
+    "load": "5.85\u20136.31",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 64.42323100001806
+  },
+  {
+    "label": "eq/16/A16/4/3",
+    "means": {
+      "r1": 656.1873270000797,
+      "r2": 577.6022320005286
+    },
+    "peakUs": 722.8279999981169,
+    "ratio": 0.8787309511667233,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "ad41c495c9147b28fe80ddd4f7876ca907839ca5b3653d1252dca081d197ace9",
+    "load": "5.85\u20137.47",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 153.1026000000079
+  },
+  {
+    "label": "eq/16/A16/4/4",
+    "means": {
+      "r1": 643.7735870006727,
+      "r2": 569.9383090000483
+    },
+    "peakUs": 713.569000014104,
+    "ratio": 0.8868130551019034,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "71f08f50b615d6a9fa88cdfea5f10bed51bc7d633d0129aef90455dae6fee671",
+    "load": "5.85\u20137.47",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 163.6284260000166
+  },
+  {
+    "label": "lanes/16/A16/hz-q",
+    "means": {
+      "r1": 880.9409369999776,
+      "r2": 844.4354570009164
+    },
+    "peakUs": 15994.731000000684,
+    "ratio": 0.9585608087150772,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "0fcf19849c0fc7d6e6b6fbffe57692eddd6d563f2f677ee86b159e28aa5e2470",
+    "load": "6.05\u20137.47",
+    "missRuns": 1,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 444.4074930016068
+  },
+  {
+    "label": "lanes/16/A16/mix-db",
+    "means": {
+      "r1": 752.9852289994014,
+      "r2": 732.477983999881
+    },
+    "peakUs": 1642.7259999909438,
+    "ratio": 0.9727654086564601,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "da6911bd27425a6abd731aac238780def7261f4bc4c07a826b736a9dc88134af",
+    "load": "6.05\u20137.47",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 324.4972369999856
+  },
+  {
+    "label": "lanes/16/A16/on-shape",
+    "means": {
+      "r1": 537.2901869993657,
+      "r2": 490.2693210003781
+    },
+    "peakUs": 824.096999998801,
+    "ratio": 0.9124851576731978,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "ea05d9b4bed4d260c17739b6ffe8e095c136283f9d364234bf540d2f8a388391",
+    "load": "5.80\u20137.42",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 74.59847599997948
+  },
+  {
+    "label": "width/16/A16/1",
+    "means": {
+      "r1": 446.11884999944596,
+      "r2": 422.0278160000453
+    },
+    "peakUs": 10437.28899999951,
+    "ratio": 0.9926017732186262,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "30d5158536e59e6edc8eea56ca135a80487ecb29dd74e2c99d5db66fb7e2f9c3",
+    "load": "5.80\u20137.42",
+    "missRuns": 0,
+    "baseline": "width/16/A16/1/bypass",
+    "incrementUs": 6.195232999452855
+  },
+  {
+    "label": "width/16/A16/30",
+    "means": {
+      "r1": 407.21312499966007,
+      "r2": 423.98113799933344
+    },
+    "peakUs": 592.808999994304,
+    "ratio": 1.0131898194915447,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "dd699cc80719f97f830326e77c90a2ada4d1e0dbd88ad4dd92add3dd617e956f",
+    "load": "5.80\u20137.42",
+    "missRuns": 0,
+    "baseline": "width/16/A16/30/bypass",
+    "incrementUs": 5.9239640006562695
+  },
+  {
+    "label": "lfo/16/A16/0",
+    "means": {
+      "r1": 383.8557299998938,
+      "r2": 389.4177539991215
+    },
+    "peakUs": 9451.591000000917,
+    "ratio": 1.0090502094356435,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "fb89cc91d0af99c4e4c6a1e7c29f1c75924ab89861805de05d27c7a16709556c",
+    "load": "5.80\u20137.42",
+    "missRuns": 0,
+    "baseline": "lfo/16/A16/0",
+    "incrementUs": null
+  },
+  {
+    "label": "lfo/16/A16/3",
+    "means": {
+      "r1": 390.991461000056,
+      "r2": 390.81010099942796
+    },
+    "peakUs": 579.3290000001434,
+    "ratio": 0.9996628434232444,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "b7c30c95e4b22381eee5443b1015d9767aee9f06af7549f5c4e1c2fa0a07f61a",
+    "load": "5.80\u20137.42",
+    "missRuns": 0,
+    "baseline": "lfo/16/A16/0",
+    "incrementUs": -7.16808400026639
+  },
+  {
+    "label": "lfo/16/A16/4",
+    "means": {
+      "r1": 406.44025499993296,
+      "r2": 399.39070700002856
+    },
+    "peakUs": 558.2389999763109,
+    "ratio": 0.9902813565054032,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9a8e8c5332afa5309e9d80dc5345e6ec14203ab712c20dd820edec7fc63b3c74",
+    "load": "5.58\u20137.06",
+    "missRuns": 0,
+    "baseline": "lfo/16/A16/0",
+    "incrementUs": -7.77587299834704
+  },
+  {
+    "label": "lfo/16/A16/5",
+    "means": {
+      "r1": 414.28711699995586,
+      "r2": 407.66690199995355
+    },
+    "peakUs": 559.3979999830481,
+    "ratio": 0.9840202247949627,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9fbc2932c1ca18480afe12beabca82152efcfeb6e6bcc0dd95d033fe537e180d",
+    "load": "5.58\u20137.06",
+    "missRuns": 0,
+    "baseline": "lfo/16/A16/0",
+    "incrementUs": 20.403408000798663
+  },
+  {
+    "label": "transitions/16/A16",
+    "means": {
+      "r1": 899.0120239988901,
+      "r2": 862.3669590006466
+    },
+    "peakUs": 12393.292999997357,
+    "ratio": 0.9884574612639879,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "e46674a861fb37e529648059edea1b935e548ce809b9faac3461d7482228b9d5",
+    "load": "5.58\u20137.06",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0",
+    "incrementUs": 462.338995001337
+  },
+  {
+    "label": "eq/64/B16/0/0",
+    "means": {
+      "r1": 431.1273460000232,
+      "r2": 426.3168950000724
+    },
+    "peakUs": 556.1990000132937,
+    "ratio": 0.9935169480313073,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "c21d21b7502709319ac6c514b249fa0db54449ae7ce0291da38a32314e2729cb",
+    "load": "5.58\u20137.69",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/B16/1/0",
+    "means": {
+      "r1": 490.90474999997986,
+      "r2": 444.5792160004203
+    },
+    "peakUs": 581.2579999910668,
+    "ratio": 0.9025934531573198,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "bffbcb9128705ff38fa85c3b76d33ccad2c1776ba299af46b2c4250b715bf77c",
+    "load": "5.37\u20137.69",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 17.996143000375014
+  },
+  {
+    "label": "eq/64/B16/1/3",
+    "means": {
+      "r1": 509.1489129997208,
+      "r2": 474.68760200042743
+    },
+    "peakUs": 606.3289999729022,
+    "ratio": 0.9323158507866396,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7c3041b85db47e1d3168eed810114f5828acbc69502c81a15fb7af65e2ab57b8",
+    "load": "5.37\u20137.69",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 45.809198999835644
+  },
+  {
+    "label": "eq/64/B16/1/4",
+    "means": {
+      "r1": 504.25577899994096,
+      "r2": 475.09102199954214
+    },
+    "peakUs": 609.5779999741353,
+    "ratio": 0.9374383684164127,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b724e6356b564b75c7ee51872b2b0682eeae9e2c2658955dc55b19a04e023cf",
+    "load": "5.37\u20137.69",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 41.000463998818304
+  },
+  {
+    "label": "eq/64/B16/4/0",
+    "means": {
+      "r1": 580.0337460007286,
+      "r2": 470.89491999917664
+    },
+    "peakUs": 651.268000001437,
+    "ratio": 0.8301004254571672,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "41f1dd84bb0246fcf6c2b240ae808c8272641c898a6014538f36843d9b20773e",
+    "load": "5.37\u20138.52",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 46.00271199963754
+  },
+  {
+    "label": "eq/64/B16/4/3",
+    "means": {
+      "r1": 630.6330380005529,
+      "r2": 559.0688900009263
+    },
+    "peakUs": 722.7979999734089,
+    "ratio": 0.8865201413701326,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "451a3319b962e388ef2e8932a6ba9f03364a33512a1faa3c68a872566723fe26",
+    "load": "5.34\u20138.52",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 134.17668200138723
+  },
+  {
+    "label": "eq/64/B16/4/4",
+    "means": {
+      "r1": 624.3671000008471,
+      "r2": 560.7187789995223
+    },
+    "peakUs": 742.8470000013476,
+    "ratio": 0.9000335353123599,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "59ae7aa4e75133f9a322477d142fedc42dbc00c2040c92368472f9d98eb602ce",
+    "load": "5.34\u20138.52",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 133.34769400098594
+  },
+  {
+    "label": "lanes/64/B16/hz-q",
+    "means": {
+      "r1": 842.8402180007542,
+      "r2": 814.4494009992923
+    },
+    "peakUs": 1287.3760000002221,
+    "ratio": 0.9666064562203639,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "dc4dea89502cadf2613ffb05621c201f6549c25e8e0d6e34e999ae31d32f7cf6",
+    "load": "5.34\u20138.52",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 389.55719299975317
+  },
+  {
+    "label": "lanes/64/B16/mix-db",
+    "means": {
+      "r1": 728.0274250003858,
+      "r2": 740.3253770000156
+    },
+    "peakUs": 1063.3079999824986,
+    "ratio": 0.959791790012776,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "5f1522e31afd5f846a8b2609b53f31ccd805cc443f0c7ea552dff620a0cfe48e",
+    "load": "5.15\u20138.52",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 314.00848199994317
+  },
+  {
+    "label": "lanes/64/B16/on-shape",
+    "means": {
+      "r1": 577.1937159999802,
+      "r2": 458.6719110001286
+    },
+    "peakUs": 803.7379999950645,
+    "ratio": 0.794658531937559,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "fa3faf9bef81c3395e8720d13067450f9fc6389bf807e35f0f6bc92284ad0114",
+    "load": "5.15\u20138.08",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 32.355016000056196
+  },
+  {
+    "label": "width/64/B16/1",
+    "means": {
+      "r1": 435.4968930000323,
+      "r2": 447.7308989997837
+    },
+    "peakUs": 584.8779999942053,
+    "ratio": 1.0354997933093768,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "a80a42a6cf8892c38c1275677bbbfc25aea2c0fb7a916a12e82d7b69d5cccf6c",
+    "load": "5.15\u20138.08",
+    "missRuns": 0,
+    "baseline": "width/64/B16/1/bypass",
+    "incrementUs": 15.246630999143235
+  },
+  {
+    "label": "width/64/B16/30",
+    "means": {
+      "r1": 432.2078220019466,
+      "r2": 436.6716069999384
+    },
+    "peakUs": 597.5679999974091,
+    "ratio": 1.013897251124627,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "1b3ed90615cd0174a4149cf94be953708f751f2cad4732726d6730e406c41075",
+    "load": "5.15\u20138.08",
+    "missRuns": 0,
+    "baseline": "width/64/B16/30/bypass",
+    "incrementUs": 25.95438300044043
+  },
+  {
+    "label": "lfo/64/B16/0",
+    "means": {
+      "r1": 408.3200779999315,
+      "r2": 418.15214500014554
+    },
+    "peakUs": 1289.7660000016913,
+    "ratio": 1.0252006198109664,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "fb89cc91d0af99c4e4c6a1e7c29f1c75924ab89861805de05d27c7a16709556c",
+    "load": "5.15\u20138.08",
+    "missRuns": 0,
+    "baseline": "lfo/64/B16/0",
+    "incrementUs": null
+  },
+  {
+    "label": "lfo/64/B16/3",
+    "means": {
+      "r1": 406.7581949996529,
+      "r2": 409.8821309994091
+    },
+    "peakUs": 566.9679999700747,
+    "ratio": 1.0098780357714212,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "b7c30c95e4b22381eee5443b1015d9767aee9f06af7549f5c4e1c2fa0a07f61a",
+    "load": "6.18\u20137.67",
+    "missRuns": 0,
+    "baseline": "lfo/64/B16/0",
+    "incrementUs": -7.37597799996729
+  },
+  {
+    "label": "lfo/64/B16/4",
+    "means": {
+      "r1": 407.9296510000786,
+      "r2": 407.26238800009014
+    },
+    "peakUs": 552.9380000079982,
+    "ratio": 0.9996636126887452,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9a8e8c5332afa5309e9d80dc5345e6ec14203ab712c20dd820edec7fc63b3c74",
+    "load": "6.18\u20137.67",
+    "missRuns": 0,
+    "baseline": "lfo/64/B16/0",
+    "incrementUs": -13.172942000092007
+  },
+  {
+    "label": "lfo/64/B16/5",
+    "means": {
+      "r1": 412.40316699963296,
+      "r2": 415.09483600006206
+    },
+    "peakUs": 2739.1829999978654,
+    "ratio": 0.9991562260189728,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9fbc2932c1ca18480afe12beabca82152efcfeb6e6bcc0dd95d033fe537e180d",
+    "load": "6.18\u20137.67",
+    "missRuns": 0,
+    "baseline": "lfo/64/B16/0",
+    "incrementUs": -3.057309000083478
+  },
+  {
+    "label": "transitions/64/B16",
+    "means": {
+      "r1": 869.7679120021057,
+      "r2": 823.360917999642
+    },
+    "peakUs": 3845.248999998148,
+    "ratio": 0.9962977022837519,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "f5829356b8fcad114ba9ca32e9d390b89b117cf315e6f244ee1247739477dae5",
+    "load": "5.85\u20137.67",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0",
+    "incrementUs": 391.40473700035363
+  },
+  {
+    "label": "eq/64/A32/0/0",
+    "means": {
+      "r1": 725.0810470000433,
+      "r2": 702.6018830001121
+    },
+    "peakUs": 1012.427999987267,
+    "ratio": 0.9679653308320757,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9cbca2419d8184399691d947e117a9d948bbeff135d0bb90cf5442eb6de3af09",
+    "load": "5.85\u20137.30",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/A32/1/0",
+    "means": {
+      "r1": 828.1130349992891,
+      "r2": 765.3183800005354
+    },
+    "peakUs": 1030.337000003783,
+    "ratio": 0.8946701717145589,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "b4a8d2768451ff86bf8f7fd624527165dd7cf405804315b7ec83c66c396c5a8c",
+    "load": "5.85\u20137.30",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 40.12188400012269
+  },
+  {
+    "label": "eq/64/A32/1/3",
+    "means": {
+      "r1": 912.4799409999904,
+      "r2": 817.587353999028
+    },
+    "peakUs": 1076.9169999985024,
+    "ratio": 0.8785390856060101,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "d335a195c87c95cb6909c5a33e0023867b12102140fc5a163ec349514959bf8c",
+    "load": "5.62\u20137.30",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 121.13640599849168
+  },
+  {
+    "label": "eq/64/A32/1/4",
+    "means": {
+      "r1": 908.3393549998,
+      "r2": 838.2096769995987
+    },
+    "peakUs": 1142.396999988705,
+    "ratio": 0.9216026379128806,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "c75a07f64b247dcea7ffd5163b18908b8ea591355d4555c08e743743a6d57151",
+    "load": "5.62\u20137.27",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 141.75872899906244
+  },
+  {
+    "label": "eq/64/A32/4/0",
+    "means": {
+      "r1": 1079.5104840002023,
+      "r2": 871.6372860014671
+    },
+    "peakUs": 1158.0970000068191,
+    "ratio": 0.8074375366615744,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "92ec88c2999cb0e8d62a60e343ae451878550c625fa15cf3338a330770ca76b4",
+    "load": "5.62\u20138.21",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 172.20135500005563
+  },
+  {
+    "label": "eq/64/A32/4/3",
+    "means": {
+      "r1": 1159.7321549994813,
+      "r2": 1084.6596039991127
+    },
+    "peakUs": 1334.9579999921843,
+    "ratio": 0.8892202770410342,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "630039c7d9999c30be28f91fe4a24da69e23794ff7a68209c9e2c9117e074bfe",
+    "load": "5.62\u20138.21",
+    "missRuns": 3,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 384.58446699980414
+  },
+  {
+    "label": "eq/64/A32/4/4",
+    "means": {
+      "r1": 1148.4122829997214,
+      "r2": 1006.0829569999478
+    },
+    "peakUs": 2071.2749999947846,
+    "ratio": 0.8834031216391214,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "822a0530bbe095b69b77bc6dfe29b67bd7e1c557d4ed43290492386c8838882f",
+    "load": "6.42\u20138.21",
+    "missRuns": 3,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 309.6320089994115
+  },
+  {
+    "label": "lanes/64/A32/hz-q",
+    "means": {
+      "r1": 1205.219442000176,
+      "r2": 1145.9312930009328
+    },
+    "peakUs": 1853.8049999988289,
+    "ratio": 0.9699208166983643,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "5c5b67c61529da06a37b08922cb6b33abb010d62798648126e7394b95cd343fc",
+    "load": "6.25\u20137.79",
+    "missRuns": 3,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 449.4803450003965
+  },
+  {
+    "label": "lanes/64/A32/mix-db",
+    "means": {
+      "r1": 1120.778009000125,
+      "r2": 1077.6012079997745
+    },
+    "peakUs": 1519.666000007419,
+    "ratio": 0.9678623717535497,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "c1fc7f81ed7bb1c403d4ab03f75131e84f378aba970fa4cea796604f427464b8",
+    "load": "6.25\u20137.79",
+    "missRuns": 3,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 344.99713799881283
+  },
+  {
+    "label": "lanes/64/A32/on-shape",
+    "means": {
+      "r1": 920.9372200000007,
+      "r2": 763.6809669998837
+    },
+    "peakUs": 1232.4059999955352,
+    "ratio": 0.8648907457264277,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "16f59fb4a5c0c71400e533afedf479f665234ce5c91ab2bb521f4ec4d3e57c89",
+    "load": "5.99\u20137.41",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 65.79081399942515
+  },
+  {
+    "label": "width/64/A32/1",
+    "means": {
+      "r1": 767.3652240001247,
+      "r2": 771.8667160014738
+    },
+    "peakUs": 1043.1269999971846,
+    "ratio": 1.0144809557339651,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "327e48ba75612d93697d8588e0713eebb87766eef26eb6922d51204bf00be36e",
+    "load": "5.99\u20137.41",
+    "missRuns": 0,
+    "baseline": "width/64/A32/1/bypass",
+    "incrementUs": 21.343626999892876
+  },
+  {
+    "label": "width/64/A32/30",
+    "means": {
+      "r1": 749.4521809995058,
+      "r2": 778.497523000522
+    },
+    "peakUs": 1055.067000008421,
+    "ratio": 1.0332528229197866,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "ca38cf7c4a90b0ab3650e067a31c705ade2f003c234a740dfab1e95e117e24e6",
+    "load": "5.75\u20137.41",
+    "missRuns": 0,
+    "baseline": "width/64/A32/30/bypass",
+    "incrementUs": 12.874252000066917
+  },
+  {
+    "label": "lfo/64/A32/0",
+    "means": {
+      "r1": 678.4129209999664,
+      "r2": 687.7171539999545
+    },
+    "peakUs": 1419.8469999828376,
+    "ratio": 0.9995521320589471,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "4e8443d11fed8ac0363dd3501bc4f8ab6602a558a8b5526fa873d1b16cfc8406",
+    "load": "5.75\u20137.14",
+    "missRuns": 0,
+    "baseline": "lfo/64/A32/0",
+    "incrementUs": null
+  },
+  {
+    "label": "lfo/64/A32/3",
+    "means": {
+      "r1": 679.0190260001691,
+      "r2": 682.4941210006364
+    },
+    "peakUs": 983.5969999985537,
+    "ratio": 1.001704821548159,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9cea8b73bd6c17f0f6886a395b169221c247848bb7749b37307186287b8bae25",
+    "load": "5.75\u20137.14",
+    "missRuns": 0,
+    "baseline": "lfo/64/A32/0",
+    "incrementUs": -1.9473089994862676
+  },
+  {
+    "label": "lfo/64/A32/4",
+    "means": {
+      "r1": 729.7774420000496,
+      "r2": 690.3074270006618
+    },
+    "peakUs": 990.0780000025406,
+    "ratio": 0.9632192248549701,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "a12a7d26de967758a8fb86f03eb5cdbc518b43c9086abdb23a3d2bbf9cde954e",
+    "load": "5.53\u20137.14",
+    "missRuns": 0,
+    "baseline": "lfo/64/A32/0",
+    "incrementUs": -23.575760000792798
+  },
+  {
+    "label": "lfo/64/A32/5",
+    "means": {
+      "r1": 691.3030309996684,
+      "r2": 688.1498409995693
+    },
+    "peakUs": 990.2179999626242,
+    "ratio": 0.9838664943998708,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "e55f36bfa582fee6ac890cea22a3f2687d02ec1e7348667fd1d12116ee496e13",
+    "load": "5.53\u20136.80",
+    "missRuns": 0,
+    "baseline": "lfo/64/A32/0",
+    "incrementUs": -18.941859000886325
+  },
+  {
+    "label": "transitions/64/A32",
+    "means": {
+      "r1": 1628.1617969998624,
+      "r2": 1632.572629000002
+    },
+    "peakUs": 2305.4750000010245,
+    "ratio": 1.0027090870257902,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "0a24f4bf744371a56be1d00d0c5752505e8bcdd0e8f852f8fd6fee75c61589ad",
+    "load": "5.33\u20137.70",
+    "missRuns": 3,
+    "baseline": "eq/64/A32/0/0",
+    "incrementUs": 929.9707459998899
+  },
+  {
+    "label": "eq/64/B32/0/0",
+    "means": {
+      "r1": 749.3222489987966,
+      "r2": 770.9117120001465
+    },
+    "peakUs": 1025.2280000131577,
+    "ratio": 1.0107781257469033,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "dfaa807e74381ba092d777520a408a71d38f699b2e92a95349408f2e3eb61e99",
+    "load": "5.33\u20137.70",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/B32/1/0",
+    "means": {
+      "r1": 888.9280759993126,
+      "r2": 788.855293999135
+    },
+    "peakUs": 1023.8969999918481,
+    "ratio": 0.8874230832593761,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "ed5d10919431d1925b7bff41028d100efe9bc60836f423aed74ad0f55aff538f",
+    "load": "5.33\u20137.70",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 18.599901998706628
+  },
+  {
+    "label": "eq/64/B32/1/3",
+    "means": {
+      "r1": 866.5813969994779,
+      "r2": 834.4693390007596
+    },
+    "peakUs": 1147.2569999896223,
+    "ratio": 0.9397000753148015,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7bcb18a3f7e9120cd2f0b5cff81d50d1f83bf7c85b5ddd65423d4859d1982253",
+    "load": "5.33\u20137.70",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 72.18631100002676
+  },
+  {
+    "label": "eq/64/B32/1/4",
+    "means": {
+      "r1": 868.7061110001814,
+      "r2": 824.6266730009811
+    },
+    "peakUs": 1074.4270000141114,
+    "ratio": 0.9257869303418166,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "24668599d988a8768e49dbebd41078b82eaca52df2446b7a5faa8080f84b00e2",
+    "load": "6.90\u20137.48",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 70.77227499964647
+  },
+  {
+    "label": "eq/64/B32/4/0",
+    "means": {
+      "r1": 1034.9452089996776,
+      "r2": 837.5903290004353
+    },
+    "peakUs": 1787.2759999590926,
+    "ratio": 0.8093088616836104,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "57d05bded3217ce3bae79cd7fd074c7164a4a602be9bf17b09ffc7990be73c15",
+    "load": "6.59\u20137.48",
+    "missRuns": 1,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 59.89951000123983
+  },
+  {
+    "label": "eq/64/B32/4/3",
+    "means": {
+      "r1": 1163.2755379984155,
+      "r2": 1057.7048210000503
+    },
+    "peakUs": 1373.6079999944195,
+    "ratio": 0.8863296603389899,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "8e3f65c0915bb4175f2537910be789d7a0bfb0cb635a4a672ce2a4a05a415c20",
+    "load": "6.59\u20137.63",
+    "missRuns": 3,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 286.7931089999038
+  },
+  {
+    "label": "eq/64/B32/4/4",
+    "means": {
+      "r1": 1195.8658349994803,
+      "r2": 1046.874958000204
+    },
+    "peakUs": 1302.066999996896,
+    "ratio": 0.8754117120510087,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "5458e35933428b4d0d3f20b9c893769b7e077a75a289c0924254b9d21eb644f9",
+    "load": "6.30\u20137.63",
+    "missRuns": 3,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 275.96324600005755
+  },
+  {
+    "label": "lanes/64/B32/hz-q",
+    "means": {
+      "r1": 1248.37168799981,
+      "r2": 1198.2073710012482
+    },
+    "peakUs": 1646.8650000024354,
+    "ratio": 0.9631799578418404,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "a6bbd97d35b8be20bd27fc9e75505907a2f105a3ef4dbd026fa4c456d74c9e15",
+    "load": "6.30\u20137.63",
+    "missRuns": 3,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 427.4601260004713
+  },
+  {
+    "label": "lanes/64/B32/mix-db",
+    "means": {
+      "r1": 1129.5163639992243,
+      "r2": 1043.0223889999907
+    },
+    "peakUs": 1494.2359999986365,
+    "ratio": 0.9497037078792099,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "1d1825e636b9da67cadaf8a8c2a9482fbbb64252cf598b5952c46bacb214739b",
+    "load": "6.12\u20137.46",
+    "missRuns": 3,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 295.0150600011111
+  },
+  {
+    "label": "lanes/64/B32/on-shape",
+    "means": {
+      "r1": 894.4673719989951,
+      "r2": 821.2382439989015
+    },
+    "peakUs": 1455.1070000161417,
+    "ratio": 0.9181310237885615,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "bde6247d1ab966a2f5280adeef602bac28dd72ff83d336949a8f06a6004f783b",
+    "load": "6.12\u20137.46",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 85.65849200077355
+  },
+  {
+    "label": "width/64/B32/1",
+    "means": {
+      "r1": 735.1964039998129,
+      "r2": 742.2653959994204
+    },
+    "peakUs": 1043.9579999656416,
+    "ratio": 1.0140469301794144,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "38ad7c77006ab12647ef2a703cf47adeb22bda1b716a4839adcc748bb7129433",
+    "load": "6.12\u20137.46",
+    "missRuns": 0,
+    "baseline": "width/64/B32/1/bypass",
+    "incrementUs": 33.19179299980169
+  },
+  {
+    "label": "width/64/B32/30",
+    "means": {
+      "r1": 773.6135240001022,
+      "r2": 774.0910180009087
+    },
+    "peakUs": 1071.4279999956489,
+    "ratio": 1.018713802888466,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "33ec965cfcaf163f4c6d481208ed7eb6ce806ee87e8e4484b757426b806f0c5e",
+    "load": "5.87\u20137.46",
+    "missRuns": 0,
+    "baseline": "width/64/B32/30/bypass",
+    "incrementUs": 51.01608999923337
+  },
+  {
+    "label": "lfo/64/B32/0",
+    "means": {
+      "r1": 723.8037139990483,
+      "r2": 698.4946469991119
+    },
+    "peakUs": 950.1680000103079,
+    "ratio": 0.9460212547205832,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "4e8443d11fed8ac0363dd3501bc4f8ab6602a558a8b5526fa873d1b16cfc8406",
+    "load": "5.87\u20137.80",
+    "missRuns": 0,
+    "baseline": "lfo/64/B32/0",
+    "incrementUs": null
+  },
+  {
+    "label": "lfo/64/B32/3",
+    "means": {
+      "r1": 714.0217759987572,
+      "r2": 703.5723049999506
+    },
+    "peakUs": 972.286999996868,
+    "ratio": 0.9811648140995212,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "9cea8b73bd6c17f0f6886a395b169221c247848bb7749b37307186287b8bae25",
+    "load": "5.72\u20137.80",
+    "missRuns": 0,
+    "baseline": "lfo/64/B32/0",
+    "incrementUs": -11.067774000694044
+  },
+  {
+    "label": "lfo/64/B32/4",
+    "means": {
+      "r1": 711.2810949999839,
+      "r2": 662.6865049996995
+    },
+    "peakUs": 1011.3879999844357,
+    "ratio": 0.9798801084357973,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "a12a7d26de967758a8fb86f03eb5cdbc518b43c9086abdb23a3d2bbf9cde954e",
+    "load": "5.72\u20137.80",
+    "missRuns": 0,
+    "baseline": "lfo/64/B32/0",
+    "incrementUs": -13.866227999795228
+  },
+  {
+    "label": "lfo/64/B32/5",
+    "means": {
+      "r1": 724.5206649992615,
+      "r2": 726.9464700003737
+    },
+    "peakUs": 979.0869999997085,
+    "ratio": 1.0033481515687543,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "e55f36bfa582fee6ac890cea22a3f2687d02ec1e7348667fd1d12116ee496e13",
+    "load": "5.72\u20137.80",
+    "missRuns": 0,
+    "baseline": "lfo/64/B32/0",
+    "incrementUs": 28.4518230012618
+  },
+  {
+    "label": "transitions/64/B32",
+    "means": {
+      "r1": 1611.6424669997068,
+      "r2": 1616.088100999943
+    },
+    "peakUs": 2109.3740000069374,
+    "ratio": 1.0027584492784634,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "3dc568e24221d4ef1d64989f4a2bfb2832c5fb2095ffdb5acff4de70e5a6938d",
+    "load": "5.72\u20137.55",
+    "missRuns": 3,
+    "baseline": "eq/64/B32/0/0",
+    "incrementUs": 845.1763889997965
+  },
+  {
+    "label": "off/1/false",
+    "means": {
+      "r1": 62.20613000082085,
+      "r2": 57.91358899982879
+    },
+    "peakUs": 4083.4990000003017,
+    "ratio": 0.9309948874663089,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf",
+    "load": "5.82\u20138.51",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "off/1/true",
+    "means": {
+      "r1": 68.34488100046292,
+      "r2": 69.63671699905535
+    },
+    "peakUs": 112.23000002792105,
+    "ratio": 1.0189017228456902,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf",
+    "load": "5.82\u20138.51",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "off/16/false",
+    "means": {
+      "r1": 93.04033000027994,
+      "r2": 58.49019199993927
+    },
+    "peakUs": 90.87999997427687,
+    "ratio": 0.6316766073250423,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf",
+    "load": "5.82\u20138.51",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "off/16/true",
+    "means": {
+      "r1": 362.1844690005528,
+      "r2": 368.4109120002395
+    },
+    "peakUs": 555.6990000186488,
+    "ratio": 1.0076771648115006,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf",
+    "load": "5.82\u20138.51",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "off/64/false",
+    "means": {
+      "r1": 208.65330400025414,
+      "r2": 57.64127899915911
+    },
+    "peakUs": 90.88999999221414,
+    "ratio": 0.26993379241720966,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf",
+    "load": "5.82\u20138.51",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "off/64/true",
+    "means": {
+      "r1": 482.59518200007733,
+      "r2": 444.0637710011215
+    },
+    "peakUs": 672.3990000318736,
+    "ratio": 0.9201579036921473,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7b331c02e313c7599d5a90212e17e6d3cb729bd2e1c9b873c302a63c95a2f9bf",
+    "load": "5.75\u20138.51",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "tails/all64/1",
+    "means": {
+      "r1": 1196.0107209998532,
+      "r2": 1047.4539559999102
+    },
+    "peakUs": 1945.5650000018068,
+    "ratio": 0.8958893864295863,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "30953344f8eb6f2de64be9db8b088533b64a60de6b038e5942d797991e0a54ce",
+    "load": "5.75\u20138.51",
+    "missRuns": 3,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "tails/all64/4",
+    "means": {
+      "r1": 1715.753728998825,
+      "r2": 1463.4664790004026
+    },
+    "peakUs": 2976.892000006046,
+    "ratio": 0.8538975626025151,
+    "sr": 48000,
+    "passGate": false,
+    "stress": true,
+    "pcm": "861db1722adc7622a1dd229a1892c183cea84396775eb31d7cc73f06be068142",
+    "load": "5.53\u20138.06",
+    "missRuns": 3,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "eq/16/A16/0/0/os0",
+    "means": {
+      "r1": 346.2458210000332,
+      "r2": 331.9620189999696
+    },
+    "peakUs": 477.59900003438815,
+    "ratio": 0.9636208383914956,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "05bb80e9a709446f032b288463a7bf35d908b6603119109c634ed2f96a788726",
+    "load": "5.53\u20138.06",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/16/A16/1/0/os0",
+    "means": {
+      "r1": 401.966907000271,
+      "r2": 350.4306209998904
+    },
+    "peakUs": 502.3789999540895,
+    "ratio": 0.8720643703966903,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "86d89356c27efd38be22a56034b7218830b31f48555d497a23e0087bee866937",
+    "load": "5.53\u20138.06",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": 18.468601999920793
+  },
+  {
+    "label": "eq/16/A16/1/3/os0",
+    "means": {
+      "r1": 435.8789689996047,
+      "r2": 374.9478310009581
+    },
+    "peakUs": 531.3380000006873,
+    "ratio": 0.9036711323480784,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "78e0700c71885c834611c863e48ac525bf0150bcb4ef69f1678431ffb97f4e64",
+    "load": "5.53\u20137.66",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": 43.64027700020233
+  },
+  {
+    "label": "eq/16/A16/1/4/os0",
+    "means": {
+      "r1": 438.95055199891794,
+      "r2": 401.1948340012459
+    },
+    "peakUs": 549.7289999912027,
+    "ratio": 0.91398639818144,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "192a82681a1363a33de7365347a2428bb526dd681367125af7040cf1e2463f8b",
+    "load": "5.41\u20137.66",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": 69.96386000176426
+  },
+  {
+    "label": "eq/16/A16/4/0/os0",
+    "means": {
+      "r1": 530.2423099999141,
+      "r2": 421.9217850001878
+    },
+    "peakUs": 704.4289999757893,
+    "ratio": 0.7977329256315158,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "483ac11f6864ee79cbadf518ededc4efcc162fea9b902e0e37253091f7ac432c",
+    "load": "5.41\u20137.66",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": 81.04151299977093
+  },
+  {
+    "label": "eq/16/A16/4/3/os0",
+    "means": {
+      "r1": 595.3424769997655,
+      "r2": 511.14332400004787
+    },
+    "peakUs": 630.2980000036769,
+    "ratio": 0.8652866393227036,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "957e6c3207102322e03388cd91999cff2d80e6401b04ada1b2cc0d3a9a208df0",
+    "load": "5.41\u20137.66",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": 179.18130500007828
+  },
+  {
+    "label": "eq/16/A16/4/4/os0",
+    "means": {
+      "r1": 578.3773319998436,
+      "r2": 507.5195800000656
+    },
+    "peakUs": 6505.67600002978,
+    "ratio": 0.8785944907603815,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "0d8d66b6a6aac9f957bced6070ef326038306f39c26513608645e4e26dd16114",
+    "load": "5.41\u20138.01",
+    "missRuns": 0,
+    "baseline": "eq/16/A16/0/0/os0",
+    "incrementUs": 175.55756100009603
+  },
+  {
+    "label": "width/16/A16/1/bypass",
+    "means": {
+      "r1": 423.99267199986207,
+      "r2": 417.26368499640375
+    },
+    "peakUs": 549.2490000324324,
+    "ratio": 0.9907169036040601,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "19dd3a3179dbd30dea5b963e3e0e8ff8652c71ea9d97dd45e05d40bd30ae74cc",
+    "load": "5.41\u20138.01",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "width/16/A16/30/bypass",
+    "means": {
+      "r1": 430.07780799875036,
+      "r2": 416.239812000189
+    },
+    "peakUs": 545.1289999764413,
+    "ratio": 0.9695748330620273,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "313a84f1f1132891ff5a94cdb048d65d1cbea9273b2712a2655c6e8dea9517bc",
+    "load": "5.94\u20138.01",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/B16/0/0/os0",
+    "means": {
+      "r1": 368.32281799952034,
+      "r2": 360.6000339996681
+    },
+    "peakUs": 475.45900009572506,
+    "ratio": 0.9788296724277361,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "065d31edb3eed752da556d8ae3b6721e0f6d13952bba0ad3d4e00ed887359ed8",
+    "load": "5.94\u20138.01",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/B16/1/0/os0",
+    "means": {
+      "r1": 431.32172599912155,
+      "r2": 373.35414999950444
+    },
+    "peakUs": 862.8279999829829,
+    "ratio": 0.8661802595338697,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "568027da8c5576f086953f916d203e4b15c592d46a3b7f40dbea72f68d86a1fe",
+    "load": "5.94\u20138.01",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": 11.509335998329334
+  },
+  {
+    "label": "eq/64/B16/1/3/os0",
+    "means": {
+      "r1": 438.0996440015733,
+      "r2": 398.519105000305
+    },
+    "peakUs": 525.3580000135116,
+    "ratio": 0.9118014801253898,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "b071fdd071fcbe94f7d902204c164a78257159db1104ed8f2fae5e7b40fed9e8",
+    "load": "5.94\u20138.01",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": 36.67429099912988
+  },
+  {
+    "label": "eq/64/B16/1/4/os0",
+    "means": {
+      "r1": 419.2385819996998,
+      "r2": 408.3890550006763
+    },
+    "peakUs": 525.2890000119805,
+    "ratio": 0.9268163324724644,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "3e64f81a9ca447f382015f3ffb898e6046f6d1ca584b4c61fcf7ff3303a0cee4",
+    "load": "5.70\u20137.61",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": 46.5442409995012
+  },
+  {
+    "label": "eq/64/B16/4/0/os0",
+    "means": {
+      "r1": 531.4250829999801,
+      "r2": 398.6420770000259
+    },
+    "peakUs": 582.6480000105221,
+    "ratio": 0.761004045054819,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "e93962c38e25e87dfe24148afbd2a7e57d877107fc999c58854528ddb785a584",
+    "load": "5.70\u20137.61",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": 38.04204300035781
+  },
+  {
+    "label": "eq/64/B16/4/3/os0",
+    "means": {
+      "r1": 598.9676710000494,
+      "r2": 517.0517579976004
+    },
+    "peakUs": 647.4880000168923,
+    "ratio": 0.8732319043642764,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "508df51511c5bf26ade42017f30b8b39fef99a84740f03d93c4bc1b6a11d8ccc",
+    "load": "5.70\u20137.61",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": 159.26489799877163
+  },
+  {
+    "label": "eq/64/B16/4/4/os0",
+    "means": {
+      "r1": 582.6909590017749,
+      "r2": 508.7788550000405
+    },
+    "peakUs": 665.3889999724925,
+    "ratio": 0.8755219150391091,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "95e4e3bf7ca41fe15cf5b80d1f94137b025003787f3526bdf351f60b45889a77",
+    "load": "5.70\u20137.61",
+    "missRuns": 0,
+    "baseline": "eq/64/B16/0/0/os0",
+    "incrementUs": 150.99199500121176
+  },
+  {
+    "label": "width/64/B16/1/bypass",
+    "means": {
+      "r1": 428.77056600077776,
+      "r2": 431.1052520007361
+    },
+    "peakUs": 598.9590000244789,
+    "ratio": 0.9798868547048539,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "38c7527f704e7b65a6edd65a0868152fa4eff14fcc013bb81b7bc47696a183b3",
+    "load": "5.57\u20137.24",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "width/64/B16/30/bypass",
+    "means": {
+      "r1": 426.32930299907457,
+      "r2": 422.8231140001444
+    },
+    "peakUs": 4477.991000050679,
+    "ratio": 0.9808477956693551,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7d0dcadf192540eadfe3503c9c41226aeb541f5742cbec5d48a9a9438c06d0a7",
+    "load": "5.57\u20137.24",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/A32/0/0/96k",
+    "means": {
+      "r1": 749.669281999697,
+      "r2": 790.7889340003603
+    },
+    "peakUs": 11658.588000020245,
+    "ratio": 1.0366129869855882,
+    "sr": 96000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "0e9879d8f9354ca67e95af1b7e34f002d8eb7aec4c0e008e7ef3c16ecad226ae",
+    "load": "5.57\u20137.31",
+    "missRuns": 1,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/A32/0/0/os0",
+    "means": {
+      "r1": 650.7182579983491,
+      "r2": 619.6626630007522
+    },
+    "peakUs": 825.777999998536,
+    "ratio": 0.9552791599125915,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "028b1e3539a1f7fe5bf93d7ef1aed994d5bfccb8e21235ad7dfefa6a9c79dbd6",
+    "load": "5.57\u20138.18",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/A32/1/0/96k",
+    "means": {
+      "r1": 879.2686419995734,
+      "r2": 787.0335300012957
+    },
+    "peakUs": 1064.156999986153,
+    "ratio": 0.8945542916534844,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "dfdb52f57845cf9448078bb27ec1e31faec64ff6ea6d6fba049c245ddf974212",
+    "load": "5.44\u20138.18",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 10.4387929989025
+  },
+  {
+    "label": "eq/64/A32/1/0/os0",
+    "means": {
+      "r1": 763.0852509984979,
+      "r2": 664.0881719981553
+    },
+    "peakUs": 1103.038000059314,
+    "ratio": 0.8702673405483793,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "31cc9a698411b496d7dad23fdc7923858e455a6c21b282263f1664f5e4b5172f",
+    "load": "5.44\u20138.18",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": 51.176918996847235
+  },
+  {
+    "label": "eq/64/A32/1/3/96k",
+    "means": {
+      "r1": 902.4985219995724,
+      "r2": 829.8403650001856
+    },
+    "peakUs": 1045.1969999994617,
+    "ratio": 0.9208512211609234,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "d0afcc9e5bd5f0d5c35a5b427f2a523af320914aae37b7b0d8735233a11d046a",
+    "load": "5.24\u20138.18",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 54.92039099999238
+  },
+  {
+    "label": "eq/64/A32/1/3/os0",
+    "means": {
+      "r1": 790.2689289999544,
+      "r2": 705.520500999759
+    },
+    "peakUs": 935.2770000114106,
+    "ratio": 0.8927600151160691,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "b0d9a949e3f4cfe4b0e2f26ebc56165f28f88016ae68d4551c93eb31c9901014",
+    "load": "5.24\u20137.76",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": 85.85783799900673
+  },
+  {
+    "label": "eq/64/A32/1/4/96k",
+    "means": {
+      "r1": 904.8308580020675,
+      "r2": 830.6115169989062
+    },
+    "peakUs": 1069.327000004705,
+    "ratio": 0.9207687105384432,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "374457a9917987df70bf56699d703a1e434a63f8bbca4c49ffbf7a087b032525",
+    "load": "5.24\u20137.76",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 39.82258299854584
+  },
+  {
+    "label": "eq/64/A32/1/4/os0",
+    "means": {
+      "r1": 786.8224710006616,
+      "r2": 724.8002339995
+    },
+    "peakUs": 1833.6669999407604,
+    "ratio": 0.9079768514153039,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "79224758a374fbfff6fd3357917300bf1d4dd1ec4b30432e9160cb928bba33e4",
+    "load": "5.06\u20137.76",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": 111.88898099819198
+  },
+  {
+    "label": "eq/64/A32/4/0/96k",
+    "means": {
+      "r1": 1062.2904600016773,
+      "r2": 887.3241990001989
+    },
+    "peakUs": 1183.8770000031218,
+    "ratio": 0.8142068978974477,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "23bda62d646d1271d0266cf3692f241a060c39d8e475a610de3c0587082d2772",
+    "load": "5.06\u20137.38",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 96.53526499983855
+  },
+  {
+    "label": "eq/64/A32/4/0/os0",
+    "means": {
+      "r1": 972.483204998076,
+      "r2": 749.6949569999124
+    },
+    "peakUs": 971.8080000020564,
+    "ratio": 0.7715191020598231,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "d94512b3aaea17d64008549266235088d720f2cd7cc0ec3174ed8fc087dd724d",
+    "load": "4.90\u20137.38",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": 129.54277100088075
+  },
+  {
+    "label": "eq/64/A32/4/3/96k",
+    "means": {
+      "r1": 1205.3042580004258,
+      "r2": 1058.361050999316
+    },
+    "peakUs": 1293.3659999980591,
+    "ratio": 0.8786803130454608,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7615f0d5dfd8469a80006d9ca82ee6574c8ffb0cb62a17fec42aab2c86a97941",
+    "load": "4.90\u20137.03",
+    "missRuns": 0,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 267.5721169989556
+  },
+  {
+    "label": "eq/64/A32/4/3/os0",
+    "means": {
+      "r1": 1098.7568310003262,
+      "r2": 951.4151729996665
+    },
+    "peakUs": 1227.0380000118166,
+    "ratio": 0.8687743616921335,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "ef92de3f1a7bdcb6dba90e2f70c9738badc4a88e1f542d95db21a75471cc8d31",
+    "load": "4.90\u20137.03",
+    "missRuns": 2,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": 331.7525099989143
+  },
+  {
+    "label": "eq/64/A32/4/4/96k",
+    "means": {
+      "r1": 1179.1847940013977,
+      "r2": 1029.8503310009837
+    },
+    "peakUs": 1353.4970000036992,
+    "ratio": 0.8879120516197615,
+    "sr": 96000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "0c597fdd8fbcfd4db59ae8795a76f0e9dc4fac58c9fb382bbcff673b8c42b133",
+    "load": "5.95\u20137.03",
+    "missRuns": 1,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 274.1257249994087
+  },
+  {
+    "label": "eq/64/A32/4/4/os0",
+    "means": {
+      "r1": 1082.133179001161,
+      "r2": 932.3207509993808
+    },
+    "peakUs": 1324.4769999873824,
+    "ratio": 0.8701391822667027,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "f081e33b24093fcffe7ffdfb7b152675b7c4d6fc876e6694c2280ebdd114794f",
+    "load": "5.95\u20136.79",
+    "missRuns": 1,
+    "baseline": "eq/64/A32/0/0/os0",
+    "incrementUs": 319.40949799807277
+  },
+  {
+    "label": "width/64/A32/1/bypass",
+    "means": {
+      "r1": 764.2576610003598,
+      "r2": 746.0225209990167
+    },
+    "peakUs": 968.1179999897722,
+    "ratio": 0.9833869116446432,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "6e468eb0e18f758816674d9b63e57653c1efce1f3a794599668f72ce380b8428",
+    "load": "5.95\u20136.79",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "width/64/A32/1/96k",
+    "means": {
+      "r1": 763.9613510001218,
+      "r2": 788.0340409995988
+    },
+    "peakUs": 6604.204999981448,
+    "ratio": 1.0256426392541564,
+    "sr": 96000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "baca7a2de731f91d1009bbcca60e36652fc741d52f899e1efb1adbd37551a4c4",
+    "load": "6.23\u20136.75",
+    "missRuns": 1,
+    "baseline": "width/64/A32/1/bypass/96k",
+    "incrementUs": null
+  },
+  {
+    "label": "width/64/A32/30/bypass",
+    "means": {
+      "r1": 763.2399649997242,
+      "r2": 763.53740300145
+    },
+    "peakUs": 976.6279999748804,
+    "ratio": 1.0000590575726023,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "bc536bf2e3e5935cb2c25865df873849c91681efcac33496f612841195f7da53",
+    "load": "6.23\u20136.75",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "width/64/A32/30/96k",
+    "means": {
+      "r1": 763.6807010004704,
+      "r2": 778.8546780000906
+    },
+    "peakUs": 1023.0669999727979,
+    "ratio": 1.016961639198556,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "509c2a59492fc22a0599f7f013033eb6e992ac937fe33a59fde7501f18cd2ba8",
+    "load": "6.23\u20136.48",
+    "missRuns": 0,
+    "baseline": "width/64/A32/30/bypass/96k",
+    "incrementUs": null
+  },
+  {
+    "label": "lfo/64/A32/0/96k",
+    "means": {
+      "r1": 719.481877999584,
+      "r2": 717.9962829985889
+    },
+    "peakUs": 964.378000004217,
+    "ratio": 1.001254930339405,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "6a935985114c78f531dc92391977477f1bef61ea957d89c468b967eeb95677ea",
+    "load": "5.89\u20136.45",
+    "missRuns": 0,
+    "baseline": "lfo/64/A32/0/96k",
+    "incrementUs": null
+  },
+  {
+    "label": "lfo/64/A32/3/96k",
+    "means": {
+      "r1": 712.5370099995635,
+      "r2": 704.8594689996098
+    },
+    "peakUs": 959.8469999909867,
+    "ratio": 0.9772310715511827,
+    "sr": 96000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7061b97c964439e5eebf22d7216b8ccd14200bf7b1211f805ab8758e65f02ff3",
+    "load": "5.89\u20136.45",
+    "missRuns": 0,
+    "baseline": "lfo/64/A32/0/96k",
+    "incrementUs": -15.688262000243412
+  },
+  {
+    "label": "transitions/64/A32/96k",
+    "means": {
+      "r1": 1597.4033639978152,
+      "r2": 1591.945266002207
+    },
+    "peakUs": 2275.9649999788962,
+    "ratio": 0.9965831435449415,
+    "sr": 96000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "e742acc3c4f1a1b72dd599b27fca08de11914b278d5e548c25f31a04256966f6",
+    "load": "5.58\u20136.28",
+    "missRuns": 3,
+    "baseline": "eq/64/A32/0/0/96k",
+    "incrementUs": 841.8938630035846
+  },
+  {
+    "label": "eq/64/B32/0/0/os0",
+    "means": {
+      "r1": 653.909636999364,
+      "r2": 622.7259800016182
+    },
+    "peakUs": 968.0780000053346,
+    "ratio": 0.9523119782408465,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "96047f134cd2b15056e0baa4267193c9c64d1622b083d12ac0d2292966d9f963",
+    "load": "5.58\u20137.12",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": null
+  },
+  {
+    "label": "eq/64/B32/1/0/os0",
+    "means": {
+      "r1": 756.2320159999072,
+      "r2": 665.2485780003481
+    },
+    "peakUs": 870.8080000069458,
+    "ratio": 0.879688460585395,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "072ad132b8390ba08b0e3a839cab41d9963a69b48ec826328b1db047f44832a2",
+    "load": "5.58\u20137.12",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": 36.75545099962619
+  },
+  {
+    "label": "eq/64/B32/1/3/os0",
+    "means": {
+      "r1": 798.1104670012719,
+      "r2": 715.4353559998563
+    },
+    "peakUs": 1894.4449999835342,
+    "ratio": 0.8998796768910904,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "8f085e910e5bc7c004c12d2482fddeeaccdd64da84bfbd4acb3c1747c1267d46",
+    "load": "5.45\u20137.12",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": 92.7093759982381
+  },
+  {
+    "label": "eq/64/B32/1/4/os0",
+    "means": {
+      "r1": 790.8832609998062,
+      "r2": 721.3979250004923
+    },
+    "peakUs": 983.6780000186991,
+    "ratio": 0.9121908666741684,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "7824a834360565540d6e88fb487e7bec0e97802a1d7e55cfdf1cb96e1d2d71e6",
+    "load": "5.45\u20137.19",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": 105.0502529994119
+  },
+  {
+    "label": "eq/64/B32/4/0/os0",
+    "means": {
+      "r1": 972.572199002374,
+      "r2": 752.3948300005868
+    },
+    "peakUs": 956.1780000221916,
+    "ratio": 0.7704329694090629,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "ba3fc3d143cedc2f501624b8187db962ec380414a64d32a16ce7699cc18da4fd",
+    "load": "5.45\u20137.19",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": 123.2357499981299
+  },
+  {
+    "label": "eq/64/B32/4/3/os0",
+    "means": {
+      "r1": 1104.9503700000932,
+      "r2": 952.9595450007473
+    },
+    "peakUs": 1158.2570000027772,
+    "ratio": 0.8688157722423431,
+    "sr": 48000,
+    "passGate": false,
+    "stress": false,
+    "pcm": "9dc2b05cec04738e5ad06586219caaa179b340631134e5e49a1bb5f6b436bddd",
+    "load": "5.45\u20137.19",
+    "missRuns": 2,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": 337.01979999933974
+  },
+  {
+    "label": "eq/64/B32/4/4/os0",
+    "means": {
+      "r1": 1033.4428150001331,
+      "r2": 893.6681249996473
+    },
+    "peakUs": 1145.8169999532402,
+    "ratio": 0.8648951561987525,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "2993d975436fedbd991bd9cc1a603c79890e9c31751e62c31428657db30fb944",
+    "load": "6.54\u20137.58",
+    "missRuns": 0,
+    "baseline": "eq/64/B32/0/0/os0",
+    "incrementUs": 293.71424599943566
+  },
+  {
+    "label": "width/64/B32/1/bypass",
+    "means": {
+      "r1": 728.5620589986793,
+      "r2": 710.4950289995468
+    },
+    "peakUs": 991.7579999892041,
+    "ratio": 0.9786842619151885,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "cb75da920e76e3726a146186ff88d5bd557f232a3623c759833a9c9263d9e684",
+    "load": "6.25\u20137.58",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  },
+  {
+    "label": "width/64/B32/30/bypass",
+    "means": {
+      "r1": 732.6740449996432,
+      "r2": 709.493316000211
+    },
+    "peakUs": 985.3280000388622,
+    "ratio": 0.973324173399527,
+    "sr": 48000,
+    "passGate": true,
+    "stress": false,
+    "pcm": "f281216f918d396565c06fc4b96abf2f10b1d1fb96134093bf655f10f278e1bd",
+    "load": "6.25\u20137.58",
+    "missRuns": 0,
+    "baseline": null,
+    "incrementUs": null
+  }
+]

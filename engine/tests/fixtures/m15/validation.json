@@ -1,0 +1,26 @@
+{
+  "release_tests_passed": 367,
+  "golden_inputs_per_platform": {
+    "existing_m13": 17,
+    "existing_m14": 8,
+    "new_m15": 6
+  },
+  "wasm_sha256": "54e80ffe28ba76ac9045bb608333d4a220894e49d374193c93bdcaea95f5fe17",
+  "benchmark_wasm_sha256": "7fa81944a16bdba1867dd6ac92e4a20620af39331ec39de0c68857347b23fcda",
+  "logs": {
+    "baseline-native.log": "85476af052679fca8a8ceedeea439bd537f84cfba1789b9a51961cb9150c350b",
+    "baseline-m13-wasm-recheck.log": "4f5ce69c574ef15d25b91f052245e7138fb525b640daeea31140dfd002e1ec20",
+    "baseline-m14-wasm-recheck.log": "5c5a7cde6e40babc9c474d804f4b40c3ca1a1bd4d08148f70c678fa8449e3479",
+    "cargo-test.log": "5659c5adaabbe95f395410984520aaf3abb0fbb44e8d2d696d49eb1b777785ba",
+    "clippy.log": "0ad7d1f9b068e6f2d59cbf3b8d29561f1c2c6b89e7125997265ca85578816947",
+    "dsp.log": "e6e2d4e1cd8cedfb54602dd1eb28ba841c4bceb2713a178efbbbcfd685265a32",
+    "final-m13-wasm.log": "4f5ce69c574ef15d25b91f052245e7138fb525b640daeea31140dfd002e1ec20",
+    "final-m14-wasm.log": "5c5a7cde6e40babc9c474d804f4b40c3ca1a1bd4d08148f70c678fa8449e3479",
+    "final-m15-wasm.log": "1df89a5c6af03797221b3c56ef91a2dfa6cf210aa10a41c1807fed2344caa2b9",
+    "m15-wasm.log": "30e0e7b415c481e7510b7b6e7043bcbdc9603262a88afe51707e13347d406641",
+    "m14-abi.log": "5829b915a31344aa1d86668f0395236b27a22d877cac4b7f6c23bab0ead3a4e9",
+    "m14-dsp-wasm.log": "cdd210dedb80211b17462914cc40665e08dd1b52145b36911e9b7d3b669bfba6",
+    "build-wasm.log": "d9e1e0e357feb70b9defe3269728d694d4274c5419c540764efffc26fde76dd8",
+    "build-bench.log": "88de74afdcf5a8257e47983c84b4c22cd5070f699df541b2ed53c0767b2d4443"
+  }
+}

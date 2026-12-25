@@ -1,0 +1,13 @@
+M9 slice 4 references captured 2026-11-15 before behavior changes.
+Current pre-slice engine with regenerated v8 contract, release x86_64 Linux.
+Capture source: capture.rs.txt. 144000 stereo frames, 48 kHz, 128-frame calls.
+v1-v6 freshly rendered and compared byte-for-byte with ../m9/v1-v6.f32le;
+identical, so those existing immutable fixtures are reused without duplication.
+v7 includes all sixteen channels, eight upper cutoff ramps and oversampling.
+No baseline regeneration is performed by regression tests.
+
+Pre-change source SHA256 (captured before implementation):
+e8e8aeb278c3c8f5ee06c886b036a6dddf8f20c758fbeeb4b77fe17e95c7371b src/engine.rs
+664020d1d1c8d0bd6e066bcdf0e0d31630e996d7dd453934bff0cab007cb1081 src/params.rs
+8ff2f90b506ff458eb0974aea8b092a6e84a6b28bad909fd80cf1adf6b68b1d7 src/scheduler.rs
+00c92f7f0efd7513ec12d08a61d2bcd5a2bae69b54316be8614cab10916fc449 src/song.rs

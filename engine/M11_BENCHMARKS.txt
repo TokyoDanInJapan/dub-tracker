@@ -1,0 +1,565 @@
+M11 engine CPU measurements, 2026-11-16.
+All measured figures and original gate failures are preserved below.
+Final accepted runs: quiet-baseline-song-lanes, optimized2-membrane, quiet-full-wasm.
+
+===== m11-baseline-bench.log =====
+WASM timing host: load 6.25 / 5.46 / 3.44; 16 logical CPUs
+wasm kick: -5.20 dBFS (target -6, tolerance 2 dB)
+wasm sub: -5.19 dBFS (target -6, tolerance 2 dB)
+wasm stab m9: -8.00 dBFS (target -8, tolerance 2 dB)
+wasm rim: -9.69 dBFS (target -10, tolerance 2 dB)
+wasm hat: -10.94 dBFS (target -12, tolerance 2 dB)
+wasm atmos: -17.95 dBFS (target -18, tolerance 2 dB)
+wasm: 308127 bytes; no imports; empty-object instantiation; all 22 ABI exports; stable memory/pointers; bit-identical 4s partitions including 5 ms stab filter decay; default peak calibration; 22050/192000 Hz smoke passed; load 6.25 / 5.46 / 3.44
+wasm sampler + M8 (limiter=false): 752.27 us / 128 frames, 28.21% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 6.25 / 5.46 / 3.44
+wasm sampler + M8 (limiter=true): 759.07 us / 128 frames, 28.47% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 6.25 / 5.46 / 3.44
+sampler exports under ABI 3: chunked PCM, failures, high slots, status ack, stereo, partition invariance and stable memory passed
+M8 blob 3: v2 legacy equality; every new eligible lane; exact partitions with live changes; stable wasm memory passed
+wasm M8 articulated stabs (legacy, limiter=false): 584.29 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.15 / 5.45 / 3.45
+wasm M8 articulated stabs (modern, limiter=false): 585.98 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.15 / 5.45 / 3.45
+wasm M8 articulated stabs (reversals, limiter=false): 612.49 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.15 / 5.45 / 3.45
+wasm M8 articulated stabs (warm copies, limiter=false): 586.67 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.15 / 5.45 / 3.45
+wasm M8 articulated stabs (legacy, limiter=true): 591.07 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.22 / 5.47 / 3.46
+wasm M8 articulated stabs (modern, limiter=true): 587.15 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.22 / 5.47 / 3.46
+wasm M8 articulated stabs (reversals, limiter=true): 619.58 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.22 / 5.47 / 3.46
+wasm M8 articulated stabs (warm copies, limiter=true): 596.07 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.22 / 5.47 / 3.46
+M8 slice 2: pre-slice v3 zeros, articulation and calibrated plate partition invariance, model crossfades and stable memory passed
+M8 slice 3: exact delay, latched enable, ack/panic/replace latency, square-wave ceiling, partitions and stable memory passed
+M8 slice 5: v3/v4 exact renders, v4 zeros, malformed loads, since lanes, four-rate tap partitions and stable memory passed
+M8 slice 6: v5 validation, legacy bypass, lane versions, 22.05/48/192 kHz edit/reset/ramp partitions and stable memory passed
+wasm shaped atmos (legacy, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 568.22 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (modern, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 569.36 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (reversals, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 592.06 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (warm copies, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 573.01 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (legacy, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 583.72 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (modern, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 577.19 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (reversals, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 600.26 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 6.12 / 5.47 / 3.47
+wasm shaped atmos (warm copies, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 581.18 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 574.62 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 575.35 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 602.32 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 583.43 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 651.02 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 643.97 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.95 / 5.44 / 3.48
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 669.65 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.64 / 5.38 / 3.47
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 651.16 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.64 / 5.38 / 3.47
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 600.51 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.64 / 5.38 / 3.47
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 600.49 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.64 / 5.38 / 3.47
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 630.79 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.64 / 5.38 / 3.47
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 633.06 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.64 / 5.38 / 3.47
+M8 slice 4: reserved migration, four-rate edit/model-switch partitions, memory stability; worst wasm stress 592.06 us / block; load 5.64 / 5.38 / 3.47
+M8 slice 5: worst warmed wasm stress 600.26 us / 128 frames (800 us gate); load 5.64 / 5.38 / 3.47
+M8 slice 6: worst warmed wasm stress 602.32 us / 128 frames (800 us gate); load 5.64 / 5.38 / 3.47
+M8 slice 7: v6/legacy validation, G54 lane rejection, applied latency, edit/reset partitions and stable memory passed
+M8 slice 7 CPU: moving drives 669.65, zero drives 633.06, silence 178.72 us / 128 frames (900 us gate); load 5.64 / 5.38 / 3.47
+M9 memory: 6684672 bytes at 48 kHz with 4096 sample floats; 48 status words; upload 1048576; maximum blob 860736
+M9 16 channels (legacy): 818.25 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 5.59 / 5.38 / 3.48
+M9 16 channels (modern): 762.08 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 5.59 / 5.38 / 3.48
+M9 16 channels (reversals): 787.67 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 5.59 / 5.38 / 3.48
+M9 16 channels (warm copies): 792.13 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 5.59 / 5.38 / 3.48
+M9 worst warmed 16-channel stress: 818.25 us / 128 frames (900 us gate); load 5.59 / 5.38 / 3.48
+M9 song lanes maximum 991876 bytes: copy 15.77 us; decode 347.67 us; combined 294.55 us; memory 6619136 bytes (no pool), 73728000 bytes (default pool); load 5.59 / 5.38 / 3.48
+M9 song lanes (distinct exponential, legacy): 920.08 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.42 / 5.55 / 3.54
+M9 song lanes (distinct exponential, modern): 890.43 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.42 / 5.55 / 3.54
+M9 song lanes (distinct exponential, reversals): 1306.28 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.42 / 5.55 / 3.54
+M9 song lanes (distinct exponential, warm copies): 944.33 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.42 / 5.55 / 3.54
+M9 song lanes (distinct mixed curves, legacy): 969.29 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.79 / 5.64 / 3.58
+M9 song lanes (distinct mixed curves, modern): 870.30 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.79 / 5.64 / 3.58
+M9 song lanes (distinct mixed curves, reversals): 955.38 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.79 / 5.64 / 3.58
+M9 song lanes (distinct mixed curves, warm copies): 1156.64 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 6.79 / 5.64 / 3.58
+M9 worst warmed song-lane stress: 1306.28 us / 128 frames (900 us gate); load 6.79 / 5.64 / 3.58
+WASM timing final load: 6.79 / 5.64 / 3.58
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: song-lane CPU gate: 1306.28 us
+    at file:///home/thl/Git/dub-techno/engine/tests/wasm.mjs:770:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+
+===== m11-baseline-bench-solo.log =====
+WASM timing host: load 11.03 / 8.22 / 4.95; 16 logical CPUs
+wasm kick: -5.20 dBFS (target -6, tolerance 2 dB)
+wasm sub: -5.19 dBFS (target -6, tolerance 2 dB)
+wasm stab m9: -8.00 dBFS (target -8, tolerance 2 dB)
+wasm rim: -9.69 dBFS (target -10, tolerance 2 dB)
+wasm hat: -10.94 dBFS (target -12, tolerance 2 dB)
+wasm atmos: -17.95 dBFS (target -18, tolerance 2 dB)
+wasm: 308127 bytes; no imports; empty-object instantiation; all 22 ABI exports; stable memory/pointers; bit-identical 4s partitions including 5 ms stab filter decay; default peak calibration; 22050/192000 Hz smoke passed; load 11.43 / 8.35 / 5.01
+wasm sampler + M8 (limiter=false): 838.96 us / 128 frames, 31.46% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 11.43 / 8.35 / 5.01
+wasm sampler + M8 (limiter=true): 865.47 us / 128 frames, 32.46% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 11.43 / 8.35 / 5.01
+sampler exports under ABI 3: chunked PCM, failures, high slots, status ack, stereo, partition invariance and stable memory passed
+M8 blob 3: v2 legacy equality; every new eligible lane; exact partitions with live changes; stable wasm memory passed
+wasm M8 articulated stabs (legacy, limiter=false): 667.32 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (modern, limiter=false): 679.54 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (reversals, limiter=false): 681.38 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (warm copies, limiter=false): 644.02 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (legacy, limiter=true): 670.72 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (modern, limiter=true): 653.59 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (reversals, limiter=true): 684.22 us / 128 frames; 32 voices, steal tails, 8 lanes; load 11.32 / 8.38 / 5.04
+wasm M8 articulated stabs (warm copies, limiter=true): 666.88 us / 128 frames; 32 voices, steal tails, 8 lanes; load 10.89 / 8.34 / 5.04
+M8 slice 2: pre-slice v3 zeros, articulation and calibrated plate partition invariance, model crossfades and stable memory passed
+M8 slice 3: exact delay, latched enable, ack/panic/replace latency, square-wave ceiling, partitions and stable memory passed
+M8 slice 5: v3/v4 exact renders, v4 zeros, malformed loads, since lanes, four-rate tap partitions and stable memory passed
+M8 slice 6: v5 validation, legacy bypass, lane versions, 22.05/48/192 kHz edit/reset/ramp partitions and stable memory passed
+wasm shaped atmos (legacy, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 634.77 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.89 / 8.34 / 5.04
+wasm shaped atmos (modern, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 635.17 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (reversals, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 671.25 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (warm copies, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 657.13 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (legacy, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 650.29 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (modern, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 654.48 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (reversals, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 692.37 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (warm copies, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 658.90 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.58 / 8.32 / 5.05
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 673.65 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 11.09 / 8.46 / 5.12
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 663.12 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 11.09 / 8.46 / 5.12
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 716.12 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 11.09 / 8.46 / 5.12
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 695.01 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 11.09 / 8.46 / 5.12
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 777.09 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 11.09 / 8.46 / 5.12
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 754.77 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 11.09 / 8.46 / 5.12
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 787.64 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.69 / 8.42 / 5.12
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 762.24 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.69 / 8.42 / 5.12
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 708.14 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.69 / 8.42 / 5.12
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 698.90 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.69 / 8.42 / 5.12
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 765.98 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.69 / 8.42 / 5.12
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 735.40 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 10.69 / 8.42 / 5.12
+M8 slice 4: reserved migration, four-rate edit/model-switch partitions, memory stability; worst wasm stress 671.25 us / block; load 10.69 / 8.42 / 5.12
+M8 slice 5: worst warmed wasm stress 692.37 us / 128 frames (800 us gate); load 10.69 / 8.42 / 5.12
+M8 slice 6: worst warmed wasm stress 716.12 us / 128 frames (800 us gate); load 10.69 / 8.42 / 5.12
+M8 slice 7: v6/legacy validation, G54 lane rejection, applied latency, edit/reset partitions and stable memory passed
+M8 slice 7 CPU: moving drives 787.64, zero drives 765.98, silence 209.72 us / 128 frames (900 us gate); load 10.69 / 8.42 / 5.12
+M9 memory: 6684672 bytes at 48 kHz with 4096 sample floats; 48 status words; upload 1048576; maximum blob 860736
+M9 16 channels (legacy): 879.48 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 10.63 / 8.45 / 5.15
+M9 16 channels (modern): 867.96 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 10.63 / 8.45 / 5.15
+M9 16 channels (reversals): 924.69 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 10.63 / 8.45 / 5.15
+M9 16 channels (warm copies): 911.06 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6619136 bytes; load 10.63 / 8.45 / 5.15
+M9 worst warmed 16-channel stress: 924.69 us / 128 frames (900 us gate); load 10.63 / 8.45 / 5.15
+WASM timing final load: 10.63 / 8.45 / 5.15
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: 16-channel CPU gate requires review before shipping: 924.69 us
+    at file:///home/thl/Git/dub-techno/engine/tests/wasm.mjs:656:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+
+===== m11-bench-first.log =====
+M11 host: load 9.01 / 8.33 / 5.57; 16 logical CPUs
+M11 membrane: 1071.56 us / 128 frames; 32 voices + 32 tails asserted every sample, six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 900 us; load 9.09 / 8.36 / 5.59
+Preroll timing host: load averages 9.09, 8.36, 5.59; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1708.01 us (render, callback 319, rows 5->4), gate 2000 us; prefix 139.33 us, initialization 1048.22 us, render 1708.01 us, launch 802.22 us; 420 warm-up callbacks; load 9.09 / 8.36 / 5.59
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1630.06 us (render, callback 326, rows 20->20), gate 2000 us; prefix 59.84 us, initialization 742.98 us, render 1630.06 us, launch 819.64 us; 822 warm-up callbacks; load 9.09 / 8.36 / 5.59
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 989.67 us (request/render), gate 1000 us; prefix 109.16 us, initialization 867.59 us, render 828.60 us, launch 863.79 us; 1610 warm-up callbacks; load 8.84 / 8.32 / 5.60
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 866.42 us (request/render), gate 1000 us; prefix 86.74 us, initialization 806.25 us, render 823.11 us, launch 842.99 us; 3217 warm-up callbacks; load 8.84 / 8.32 / 5.60
+Preroll timing final load averages: 8.84, 8.32, 5.60
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 1071.56 us
+    at file:///home/thl/Git/dub-techno/engine/tests/m11-wasm.mjs:38:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+
+===== m11-final-baseline-song-lanes.log =====
+13:50:31 up 11 days, 14:08,  1 user,  load average: 8.19, 7.55, 6.67
+M9 song lanes (distinct exponential, legacy): 905.91 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 8.19 / 7.55 / 6.67
+M9 song lanes (distinct exponential, modern): 855.93 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.85 / 7.50 / 6.66
+M9 song lanes (distinct exponential, reversals): 883.52 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.85 / 7.50 / 6.66
+M9 song lanes (distinct exponential, warm copies): 860.75 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.85 / 7.50 / 6.66
+M9 song lanes (distinct mixed curves, legacy): 847.08 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.85 / 7.50 / 6.66
+M9 song lanes (distinct mixed curves, modern): 854.52 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.85 / 7.50 / 6.66
+M9 song lanes (distinct mixed curves, reversals): 875.89 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.85 / 7.50 / 6.66
+M9 song lanes (distinct mixed curves, warm copies): 861.20 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.62 / 7.45 / 6.65
+M9 worst warmed song-lane stress: 905.91 us / 128 frames (900 us gate); load 7.62 / 7.45 / 6.65
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: song-lane CPU gate: 905.91 us
+    at eval (eval at <anonymous> (file:///home/thl/Git/dub-techno/engine/tests/song-lanes-wasm.mjs:12:1), <anonymous>:180:1)
+    at file:///home/thl/Git/dub-techno/engine/tests/song-lanes-wasm.mjs:14:14
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+13:50:39 up 11 days, 14:09,  1 user,  load average: 7.62, 7.45, 6.65
+
+===== m11-final-song-lanes.log =====
+13:50:39 up 11 days, 14:09,  1 user,  load average: 7.62, 7.45, 6.65
+M9 song lanes (distinct exponential, legacy): 865.45 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.62 / 7.45 / 6.65
+M9 song lanes (distinct exponential, modern): 869.83 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.62 / 7.45 / 6.65
+M9 song lanes (distinct exponential, reversals): 894.92 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.62 / 7.45 / 6.65
+M9 song lanes (distinct exponential, warm copies): 868.54 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.62 / 7.45 / 6.65
+M9 song lanes (distinct mixed curves, legacy): 855.92 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.33 / 7.40 / 6.63
+M9 song lanes (distinct mixed curves, modern): 854.91 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.33 / 7.40 / 6.63
+M9 song lanes (distinct mixed curves, reversals): 881.24 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.33 / 7.40 / 6.63
+M9 song lanes (distinct mixed curves, warm copies): 856.61 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 7.33 / 7.40 / 6.63
+M9 worst warmed song-lane stress: 894.92 us / 128 frames (900 us gate); load 7.33 / 7.40 / 6.63
+13:50:47 up 11 days, 14:09,  1 user,  load average: 7.33, 7.40, 6.63
+
+===== m11-final-membrane.log =====
+13:50:47 up 11 days, 14:09,  1 user,  load average: 7.33, 7.40, 6.63
+M11 host: load 7.33 / 7.40 / 6.63; 16 logical CPUs
+M11 membrane: 978.75 us / 128 frames; 32 voices + 32 tails asserted every sample, six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 900 us; load 7.33 / 7.40 / 6.63
+Preroll timing host: load averages 7.33, 7.40, 6.63; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1273.33 us (render, callback 319, rows 5->4), gate 2000 us; prefix 138.70 us, initialization 775.92 us, render 1273.33 us, launch 714.90 us; 420 warm-up callbacks; load 7.07 / 7.34 / 6.62
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1494.95 us (render, callback 790, rows 2->2), gate 2000 us; prefix 57.81 us, initialization 671.26 us, render 1494.95 us, launch 683.54 us; 822 warm-up callbacks; load 7.07 / 7.34 / 6.62
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 825.21 us (ordinary play), gate 1000 us; prefix 89.38 us, initialization 739.65 us, render 741.49 us, launch 786.18 us; 1610 warm-up callbacks; load 7.07 / 7.34 / 6.62
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 803.42 us (request/render), gate 1000 us; prefix 84.19 us, initialization 739.90 us, render 755.33 us, launch 745.02 us; 3217 warm-up callbacks; load 7.14 / 7.35 / 6.63
+Preroll timing final load averages: 7.14, 7.35, 6.63
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 978.75 us
+    at file:///home/thl/Git/dub-techno/engine/tests/m11-wasm.mjs:38:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+13:50:57 up 11 days, 14:09,  1 user,  load average: 7.14, 7.35, 6.63
+
+===== m11-final-chase.log =====
+13:50:57 up 11 days, 14:09,  1 user,  load average: 7.14, 7.35, 6.63
+M9 chase dense: 8191 rows, 32 silent preparation calls + launch; peak 427.98 us, launch 1096.30 us; tight-loop total 6.09 ms, 48 kHz callback launch bound 89.10 ms; load 7.14 / 7.35 / 6.63
+M9 chase sparse: 8191 rows, 32 silent preparation calls + launch; peak 187.80 us, launch 257.47 us; tight-loop total 4.85 ms, 48 kHz callback launch bound 88.26 ms; load 7.14 / 7.35 / 6.63
+M9 chase slides: 8191 rows, 32 silent preparation calls + launch; peak 305.98 us, launch 212.57 us; tight-loop total 6.45 ms, 48 kHz callback launch bound 88.21 ms; load 7.14 / 7.35 / 6.63
+M9 chase unique: 8191 rows, 32 silent preparation calls + launch; peak 373.30 us, launch 264.52 us; tight-loop total 9.54 ms, 48 kHz callback launch bound 88.26 ms; load 7.14 / 7.35 / 6.63
+M9 chase ABI/status, races, silence, exact 256-row bound, memory identity and peak gates passed
+13:50:57 up 11 days, 14:09,  1 user,  load average: 7.14, 7.35, 6.63
+
+===== m11-final-preroll.log =====
+13:50:57 up 11 days, 14:09,  1 user,  load average: 7.14, 7.35, 6.63
+Preroll timing host: load averages 7.14, 7.35, 6.63; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1262.91 us (render, callback 80, rows 14->14), gate 2000 us; prefix 137.73 us, initialization 429.59 us, render 1262.91 us, launch 494.37 us; 420 warm-up callbacks; load 7.14 / 7.35 / 6.63
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1113.46 us (render, callback 555, rows 11->11), gate 2000 us; prefix 60.00 us, initialization 426.10 us, render 1113.46 us, launch 460.21 us; 822 warm-up callbacks; load 7.21 / 7.36 / 6.63
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 548.37 us (render, callback 1502, rows 2->2), gate 1000 us; prefix 93.98 us, initialization 443.43 us, render 548.37 us, launch 456.92 us; 1610 warm-up callbacks; load 7.21 / 7.36 / 6.63
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 680.84 us (render, callback 1729, rows 16->16), gate 1000 us; prefix 92.42 us, initialization 460.78 us, render 680.84 us, launch 453.13 us; 3217 warm-up callbacks; load 7.21 / 7.36 / 6.63
+Preroll timing final load averages: 7.21, 7.36, 6.63
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+13:51:04 up 11 days, 14:09,  1 user,  load average: 6.95, 7.31, 6.62
+
+===== m11-final-m10.log =====
+13:51:04 up 11 days, 14:09,  1 user,  load average: 6.95, 7.31, 6.62
+M10 timing host: load 6.95 / 7.31 / 6.62; 16 logical CPUs
+M10 stab pitch envelopes: 841.05 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 6.95 / 7.31 / 6.62
+M10 sampler varying rate: 874.67 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 6.95 / 7.31 / 6.62
+M10 enabled-modulation warmed preroll:
+Preroll timing host: load averages 6.95, 7.31, 6.62; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1397.27 us (render, callback 277, rows 6->6), gate 2000 us; prefix 127.36 us, initialization 602.61 us, render 1397.27 us, launch 617.14 us; 420 warm-up callbacks; load 6.95 / 7.31 / 6.62
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1535.94 us (render, callback 612, rows 9->9), gate 2000 us; prefix 57.95 us, initialization 608.42 us, render 1535.94 us, launch 604.35 us; 822 warm-up callbacks; load 6.72 / 7.25 / 6.61
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 778.76 us (render, callback 943, rows 8->7), gate 1000 us; prefix 90.88 us, initialization 678.63 us, render 778.76 us, launch 624.47 us; 1610 warm-up callbacks; load 6.72 / 7.25 / 6.61
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 802.01 us (render, callback 369, rows 29->29), gate 1000 us; prefix 83.27 us, initialization 682.42 us, render 802.01 us, launch 614.40 us; 3217 warm-up callbacks; load 6.50 / 7.20 / 6.59
+Preroll timing final load averages: 6.50, 7.20, 6.59
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+M10 timing final load: 6.50 / 7.20 / 6.59
+13:51:15 up 11 days, 14:09,  1 user,  load average: 6.50, 7.20, 6.59
+
+===== m11-final-full-wasm.log =====
+13:51:15 up 11 days, 14:09,  1 user,  load average: 6.50, 7.20, 6.59
+WASM timing host: load 6.50 / 7.20 / 6.59; 16 logical CPUs
+wasm kick: -5.20 dBFS (target -6, tolerance 2 dB)
+wasm sub: -5.19 dBFS (target -6, tolerance 2 dB)
+wasm stab m9: -8.00 dBFS (target -8, tolerance 2 dB)
+wasm rim: -9.69 dBFS (target -10, tolerance 2 dB)
+wasm hat: -10.94 dBFS (target -12, tolerance 2 dB)
+wasm atmos: -17.95 dBFS (target -18, tolerance 2 dB)
+wasm: 329557 bytes; no imports; empty-object instantiation; all 22 ABI exports; stable memory/pointers; bit-identical 4s partitions including 5 ms stab filter decay; default peak calibration; 22050/192000 Hz smoke passed; load 6.50 / 7.20 / 6.59
+wasm sampler + M8 (limiter=false): 744.17 us / 128 frames, 27.91% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 6.50 / 7.20 / 6.59
+wasm sampler + M8 (limiter=true): 734.28 us / 128 frames, 27.54% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 6.06 / 7.09 / 6.56
+sampler exports under ABI 3: chunked PCM, failures, high slots, status ack, stereo, partition invariance and stable memory passed
+M8 blob 3: v2 legacy equality; every new eligible lane; exact partitions with live changes; stable wasm memory passed
+wasm M8 articulated stabs (legacy, limiter=false): 565.38 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.06 / 7.09 / 6.56
+wasm M8 articulated stabs (modern, limiter=false): 567.63 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.06 / 7.09 / 6.56
+wasm M8 articulated stabs (reversals, limiter=false): 593.45 us / 128 frames; 32 voices, steal tails, 8 lanes; load 6.06 / 7.09 / 6.56
+wasm M8 articulated stabs (warm copies, limiter=false): 572.54 us / 128 frames; 32 voices, steal tails, 8 lanes; load 5.65 / 6.99 / 6.53
+wasm M8 articulated stabs (legacy, limiter=true): 574.94 us / 128 frames; 32 voices, steal tails, 8 lanes; load 5.65 / 6.99 / 6.53
+wasm M8 articulated stabs (modern, limiter=true): 575.83 us / 128 frames; 32 voices, steal tails, 8 lanes; load 5.65 / 6.99 / 6.53
+wasm M8 articulated stabs (reversals, limiter=true): 602.44 us / 128 frames; 32 voices, steal tails, 8 lanes; load 5.65 / 6.99 / 6.53
+wasm M8 articulated stabs (warm copies, limiter=true): 581.93 us / 128 frames; 32 voices, steal tails, 8 lanes; load 5.65 / 6.99 / 6.53
+M8 slice 2: pre-slice v3 zeros, articulation and calibrated plate partition invariance, model crossfades and stable memory passed
+M8 slice 3: exact delay, latched enable, ack/panic/replace latency, square-wave ceiling, partitions and stable memory passed
+M8 slice 5: v3/v4 exact renders, v4 zeros, malformed loads, since lanes, four-rate tap partitions and stable memory passed
+M8 slice 6: v5 validation, legacy bypass, lane versions, 22.05/48/192 kHz edit/reset/ramp partitions and stable memory passed
+wasm shaped atmos (legacy, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 574.59 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.28 / 6.89 / 6.50
+wasm shaped atmos (modern, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 579.74 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.28 / 6.89 / 6.50
+wasm shaped atmos (reversals, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 603.99 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.28 / 6.89 / 6.50
+wasm shaped atmos (warm copies, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 580.62 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.28 / 6.89 / 6.50
+wasm shaped atmos (legacy, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 582.26 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.28 / 6.89 / 6.50
+wasm shaped atmos (modern, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 583.58 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 5.28 / 6.89 / 6.50
+wasm shaped atmos (reversals, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 605.20 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (warm copies, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 587.63 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 581.52 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 584.53 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 608.03 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 588.67 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 652.58 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.94 / 6.79 / 6.47
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 652.20 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 678.98 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 659.02 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 612.08 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 615.63 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 638.77 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 618.03 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 4.62 / 6.70 / 6.44
+M8 slice 4: reserved migration, four-rate edit/model-switch partitions, memory stability; worst wasm stress 603.99 us / block; load 4.62 / 6.70 / 6.44
+M8 slice 5: worst warmed wasm stress 605.20 us / 128 frames (800 us gate); load 4.62 / 6.70 / 6.44
+M8 slice 6: worst warmed wasm stress 608.03 us / 128 frames (800 us gate); load 4.62 / 6.70 / 6.44
+M8 slice 7: v6/legacy validation, G54 lane rejection, applied latency, edit/reset partitions and stable memory passed
+M8 slice 7 CPU: moving drives 678.98, zero drives 638.77, silence 181.95 us / 128 frames (900 us gate); load 4.62 / 6.70 / 6.44
+M9 memory: 6684672 bytes at 48 kHz with 4096 sample floats; 48 status words; upload 1048576; maximum blob 860736
+M9 16 channels (legacy): 761.67 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 4.33 / 6.60 / 6.41
+M9 16 channels (modern): 767.14 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 4.33 / 6.60 / 6.41
+M9 16 channels (reversals): 788.98 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 4.33 / 6.60 / 6.41
+M9 16 channels (warm copies): 769.51 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 4.33 / 6.60 / 6.41
+M9 worst warmed 16-channel stress: 788.98 us / 128 frames (900 us gate); load 4.33 / 6.60 / 6.41
+M9 song lanes maximum 991876 bytes: copy 13.60 us; decode 258.46 us; combined 273.34 us; memory 6684672 bytes (no pool), 73793536 bytes (default pool); load 4.33 / 6.60 / 6.41
+M9 song lanes (distinct exponential, legacy): 843.88 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 4.06 / 6.51 / 6.38
+M9 song lanes (distinct exponential, modern): 846.57 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 4.06 / 6.51 / 6.38
+M9 song lanes (distinct exponential, reversals): 871.85 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 4.06 / 6.51 / 6.38
+M9 song lanes (distinct exponential, warm copies): 853.85 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 4.06 / 6.51 / 6.38
+M9 song lanes (distinct mixed curves, legacy): 833.77 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 4.06 / 6.51 / 6.38
+M9 song lanes (distinct mixed curves, modern): 835.23 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 3.82 / 6.42 / 6.35
+M9 song lanes (distinct mixed curves, reversals): 857.76 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 3.82 / 6.42 / 6.35
+M9 song lanes (distinct mixed curves, warm copies): 842.49 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 3.82 / 6.42 / 6.35
+M9 worst warmed song-lane stress: 871.85 us / 128 frames (900 us gate); load 3.82 / 6.42 / 6.35
+M9 song lanes: 12 PCM/status partition cases bit-identical
+M9 chase dense: 8191 rows, 32 silent preparation calls + launch; peak 1588.90 us, launch 289.71 us; tight-loop total 5.29 ms, 48 kHz callback launch bound 88.29 ms; load 3.46 / 6.26 / 6.30
+M9 chase sparse: 8191 rows, 32 silent preparation calls + launch; peak 179.26 us, launch 230.34 us; tight-loop total 4.83 ms, 48 kHz callback launch bound 88.23 ms; load 3.46 / 6.26 / 6.30
+M9 chase slides: 8191 rows, 32 silent preparation calls + launch; peak 187.83 us, launch 166.74 us; tight-loop total 5.93 ms, 48 kHz callback launch bound 88.17 ms; load 3.46 / 6.26 / 6.30
+M9 chase unique: 8191 rows, 32 silent preparation calls + launch; peak 304.39 us, launch 226.35 us; tight-loop total 9.08 ms, 48 kHz callback launch bound 88.23 ms; load 3.46 / 6.26 / 6.30
+WASM timing final load: 3.46 / 6.26 / 6.30
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: chase 900 us preparation peak gate: {"variant":"dense","peakUs":1588.8960000011139,"totalMs":5.28608499999973,"latencyMs":88.28970999999729,"launchUs":289.7099999972852}
+    at runChaseTests (file:///home/thl/Git/dub-techno/engine/tests/chase-wasm.mjs:104:5)
+    at file:///home/thl/Git/dub-techno/engine/tests/wasm.mjs:831:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+13:52:06 up 11 days, 14:10,  1 user,  load average: 3.46, 6.26, 6.30
+
+===== m11-optimized-membrane.log =====
+ 13:52:47 up 11 days, 14:11,  1 user,  load average: 2.18, 5.57, 6.07
+M11 host: load 2.18 / 5.57 / 6.07; 16 logical CPUs
+M11 membrane: 910.58 us / 128 frames; 32 voices + 32 tails asserted every sample, six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 900 us; load 2.17 / 5.51 / 6.04
+Preroll timing host: load averages 2.17, 5.51, 6.04; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1512.15 us (render, callback 273, rows 6->6), gate 2000 us; prefix 131.03 us, initialization 658.74 us, render 1512.15 us, launch 697.98 us; 420 warm-up callbacks; load 2.17 / 5.51 / 6.04
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1194.42 us (render, callback 369, rows 19->18), gate 2000 us; prefix 55.43 us, initialization 654.12 us, render 1194.42 us, launch 669.65 us; 822 warm-up callbacks; load 2.17 / 5.51 / 6.04
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 745.54 us (request/render), gate 1000 us; prefix 71.28 us, initialization 707.51 us, render 653.59 us, launch 701.44 us; 1610 warm-up callbacks; load 2.17 / 5.51 / 6.04
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 746.91 us (request/render), gate 1000 us; prefix 85.81 us, initialization 704.53 us, render 687.98 us, launch 697.44 us; 3217 warm-up callbacks; load 2.07 / 5.43 / 6.02
+Preroll timing final load averages: 2.07, 5.43, 6.02
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 910.58 us
+    at file:///home/thl/Git/dub-techno/engine/tests/m11-wasm.mjs:38:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.1
+ 13:52:57 up 11 days, 14:11,  1 user,  load average: 2.07, 5.43, 6.02
+
+===== m11-quiet-baseline-song-lanes.log =====
+ 13:52:57 up 11 days, 14:11,  1 user,  load average: 2.07, 5.43, 6.02
+M9 song lanes (distinct exponential, legacy): 836.67 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 2.07 / 5.43 / 6.02
+M9 song lanes (distinct exponential, modern): 839.87 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.99 / 5.36 / 5.99
+M9 song lanes (distinct exponential, reversals): 862.41 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.99 / 5.36 / 5.99
+M9 song lanes (distinct exponential, warm copies): 846.20 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.99 / 5.36 / 5.99
+M9 song lanes (distinct mixed curves, legacy): 827.98 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.99 / 5.36 / 5.99
+M9 song lanes (distinct mixed curves, modern): 827.33 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.99 / 5.36 / 5.99
+M9 song lanes (distinct mixed curves, reversals): 852.06 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.99 / 5.36 / 5.99
+M9 song lanes (distinct mixed curves, warm copies): 834.00 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.91 / 5.28 / 5.96
+M9 worst warmed song-lane stress: 862.41 us / 128 frames (900 us gate); load 1.91 / 5.28 / 5.96
+ 13:53:04 up 11 days, 14:11,  1 user,  load average: 1.91, 5.28, 5.96
+
+===== m11-optimized-song-lanes.log =====
+ 13:53:04 up 11 days, 14:11,  1 user,  load average: 1.91, 5.28, 5.96
+M9 song lanes (distinct exponential, legacy): 839.59 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.91 / 5.28 / 5.96
+M9 song lanes (distinct exponential, modern): 837.63 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.91 / 5.28 / 5.96
+M9 song lanes (distinct exponential, reversals): 862.48 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.91 / 5.28 / 5.96
+M9 song lanes (distinct exponential, warm copies): 844.32 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.91 / 5.28 / 5.96
+M9 song lanes (distinct mixed curves, legacy): 828.83 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.92 / 5.23 / 5.94
+M9 song lanes (distinct mixed curves, modern): 825.45 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.92 / 5.23 / 5.94
+M9 song lanes (distinct mixed curves, reversals): 851.98 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.92 / 5.23 / 5.94
+M9 song lanes (distinct mixed curves, warm copies): 834.24 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 1.92 / 5.23 / 5.94
+M9 worst warmed song-lane stress: 862.48 us / 128 frames (900 us gate); load 1.92 / 5.23 / 5.94
+ 13:53:12 up 11 days, 14:11,  1 user,  load average: 1.92, 5.23, 5.94
+
+===== m11-optimized2-membrane.log =====
+ 13:54:11 up 11 days, 14:12,  1 user,  load average: 0.97, 4.35, 5.59
+M11 host: load 0.97 / 4.35 / 5.59; 16 logical CPUs
+M11 membrane: 872.72 us / 128 frames; 32 voices + 32 tails asserted (every warm-up sample / every timed block), six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 900 us; load 0.97 / 4.35 / 5.59
+Preroll timing host: load averages 0.97, 4.35, 5.59; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1179.07 us (render, callback 369, rows 3->2), gate 2000 us; prefix 116.46 us, initialization 651.16 us, render 1179.07 us, launch 647.50 us; 420 warm-up callbacks; load 0.97 / 4.35 / 5.59
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1170.64 us (render, callback 369, rows 19->18), gate 2000 us; prefix 49.45 us, initialization 643.12 us, render 1170.64 us, launch 642.66 us; 822 warm-up callbacks; load 0.97 / 4.30 / 5.57
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 934.89 us (request/render), gate 1000 us; prefix 122.33 us, initialization 829.87 us, render 700.43 us, launch 682.46 us; 1610 warm-up callbacks; load 0.97 / 4.30 / 5.57
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 743.02 us (request/render), gate 1000 us; prefix 80.06 us, initialization 699.82 us, render 678.30 us, launch 679.73 us; 3217 warm-up callbacks; load 0.97 / 4.24 / 5.54
+Preroll timing final load averages: 0.97, 4.24, 5.54
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+ 13:54:20 up 11 days, 14:12,  1 user,  load average: 0.97, 4.24, 5.54
+
+===== m11-quiet-full-wasm.log =====
+ 13:55:08 up 11 days, 14:13,  1 user,  load average: 0.48, 3.60, 5.25
+WASM timing host: load 0.48 / 3.60 / 5.25; 16 logical CPUs
+wasm kick: -5.20 dBFS (target -6, tolerance 2 dB)
+wasm sub: -5.19 dBFS (target -6, tolerance 2 dB)
+wasm stab m9: -8.00 dBFS (target -8, tolerance 2 dB)
+wasm rim: -9.69 dBFS (target -10, tolerance 2 dB)
+wasm hat: -10.94 dBFS (target -12, tolerance 2 dB)
+wasm atmos: -17.95 dBFS (target -18, tolerance 2 dB)
+wasm: 331063 bytes; no imports; empty-object instantiation; all 22 ABI exports; stable memory/pointers; bit-identical 4s partitions including 5 ms stab filter decay; default peak calibration; 22050/192000 Hz smoke passed; load 0.48 / 3.60 / 5.25
+wasm sampler + M8 (limiter=false): 752.55 us / 128 frames, 28.22% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 0.48 / 3.60 / 5.25
+wasm sampler + M8 (limiter=true): 736.24 us / 128 frames, 27.61% of 48 kHz deadline; 32 stereo voices + 32 tails, 8 lanes, effects, 4096-float upload, 128 retriggers; load 0.48 / 3.60 / 5.25
+sampler exports under ABI 3: chunked PCM, failures, high slots, status ack, stereo, partition invariance and stable memory passed
+M8 blob 3: v2 legacy equality; every new eligible lane; exact partitions with live changes; stable wasm memory passed
+wasm M8 articulated stabs (legacy, limiter=false): 567.93 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.52 / 3.56 / 5.23
+wasm M8 articulated stabs (modern, limiter=false): 568.89 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.52 / 3.56 / 5.23
+wasm M8 articulated stabs (reversals, limiter=false): 593.71 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.52 / 3.56 / 5.23
+wasm M8 articulated stabs (warm copies, limiter=false): 574.51 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.52 / 3.56 / 5.23
+wasm M8 articulated stabs (legacy, limiter=true): 577.15 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.52 / 3.56 / 5.23
+wasm M8 articulated stabs (modern, limiter=true): 577.13 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.52 / 3.56 / 5.23
+wasm M8 articulated stabs (reversals, limiter=true): 603.50 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.56 / 3.51 / 5.21
+wasm M8 articulated stabs (warm copies, limiter=true): 582.51 us / 128 frames; 32 voices, steal tails, 8 lanes; load 0.56 / 3.51 / 5.21
+M8 slice 2: pre-slice v3 zeros, articulation and calibrated plate partition invariance, model crossfades and stable memory passed
+M8 slice 3: exact delay, latched enable, ack/panic/replace latency, square-wave ceiling, partitions and stable memory passed
+M8 slice 5: v3/v4 exact renders, v4 zeros, malformed loads, since lanes, four-rate tap partitions and stable memory passed
+M8 slice 6: v5 validation, legacy bypass, lane versions, 22.05/48/192 kHz edit/reset/ramp partitions and stable memory passed
+wasm shaped atmos (legacy, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 581.35 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.56 / 3.51 / 5.21
+wasm shaped atmos (modern, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 587.17 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (reversals, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 608.72 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (warm copies, limiter, taps=false, glue=false, 2x=false, zeroDrive=false): 589.75 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (legacy, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 591.02 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (modern, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 592.29 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (reversals, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 617.49 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (warm copies, limiter, taps=true, glue=false, 2x=false, zeroDrive=false): 596.12 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.60 / 3.47 / 5.19
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 593.29 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 593.54 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 620.10 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=false, zeroDrive=false): 600.00 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 664.64 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 665.78 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 691.88 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=false): 670.94 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.63 / 3.43 / 5.16
+wasm shaped atmos (legacy, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 623.16 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.82 / 3.42 / 5.15
+wasm shaped atmos (modern, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 618.49 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.82 / 3.42 / 5.15
+wasm shaped atmos (reversals, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 647.25 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.82 / 3.42 / 5.15
+wasm shaped atmos (warm copies, limiter, taps=true, glue=true, 2x=true, zeroDrive=true): 626.69 us / 128 frames; 32 voices + 32 tails, 8 lanes, 128 retriggers; load 0.82 / 3.42 / 5.15
+M8 slice 4: reserved migration, four-rate edit/model-switch partitions, memory stability; worst wasm stress 608.72 us / block; load 0.82 / 3.42 / 5.15
+M8 slice 5: worst warmed wasm stress 617.49 us / 128 frames (800 us gate); load 0.82 / 3.42 / 5.15
+M8 slice 6: worst warmed wasm stress 620.10 us / 128 frames (800 us gate); load 0.82 / 3.42 / 5.15
+M8 slice 7: v6/legacy validation, G54 lane rejection, applied latency, edit/reset partitions and stable memory passed
+M8 slice 7 CPU: moving drives 691.88, zero drives 647.25, silence 181.15 us / 128 frames (900 us gate); load 0.82 / 3.42 / 5.15
+M9 memory: 6684672 bytes at 48 kHz with 4096 sample floats; 48 status words; upload 1048576; maximum blob 860736
+M9 16 channels (legacy): 769.83 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 0.82 / 3.42 / 5.15
+M9 16 channels (modern): 773.60 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 0.83 / 3.38 / 5.13
+M9 16 channels (reversals): 798.45 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 0.83 / 3.38 / 5.13
+M9 16 channels (warm copies): 778.61 us / 128 frames; 32 voices + 32 tails, 8 upper lanes, moving drives, 128 retriggers; memory 6684672 bytes; load 0.83 / 3.38 / 5.13
+M9 worst warmed 16-channel stress: 798.45 us / 128 frames (900 us gate); load 0.83 / 3.38 / 5.13
+M9 song lanes maximum 991876 bytes: copy 13.10 us; decode 258.24 us; combined 273.76 us; memory 6684672 bytes (no pool), 73793536 bytes (default pool); load 0.83 / 3.38 / 5.13
+M9 song lanes (distinct exponential, legacy): 852.14 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.83 / 3.38 / 5.13
+M9 song lanes (distinct exponential, modern): 856.93 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.85 / 3.34 / 5.11
+M9 song lanes (distinct exponential, reversals): 878.86 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.85 / 3.34 / 5.11
+M9 song lanes (distinct exponential, warm copies): 859.49 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.85 / 3.34 / 5.11
+M9 song lanes (distinct mixed curves, legacy): 839.45 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.85 / 3.34 / 5.11
+M9 song lanes (distinct mixed curves, modern): 841.05 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.85 / 3.34 / 5.11
+M9 song lanes (distinct mixed curves, reversals): 867.88 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.86 / 3.30 / 5.08
+M9 song lanes (distinct mixed curves, warm copies): 847.23 us / 128 frames; 16 distinct ramps, 8 full tables, 16-channel DSP stress; load 0.86 / 3.30 / 5.08
+M9 worst warmed song-lane stress: 878.86 us / 128 frames (900 us gate); load 0.86 / 3.30 / 5.08
+M9 song lanes: 12 PCM/status partition cases bit-identical
+M9 chase dense: 8191 rows, 32 silent preparation calls + launch; peak 263.47 us, launch 280.67 us; tight-loop total 4.28 ms, 48 kHz callback launch bound 88.28 ms; load 0.88 / 3.23 / 5.04
+M9 chase sparse: 8191 rows, 32 silent preparation calls + launch; peak 161.61 us, launch 233.33 us; tight-loop total 4.62 ms, 48 kHz callback launch bound 88.23 ms; load 0.88 / 3.23 / 5.04
+M9 chase slides: 8191 rows, 32 silent preparation calls + launch; peak 183.28 us, launch 166.93 us; tight-loop total 5.82 ms, 48 kHz callback launch bound 88.17 ms; load 0.88 / 3.23 / 5.04
+M9 chase unique: 8191 rows, 32 silent preparation calls + launch; peak 295.39 us, launch 228.56 us; tight-loop total 8.98 ms, 48 kHz callback launch bound 88.23 ms; load 0.88 / 3.23 / 5.04
+M9 chase ABI/status, races, silence, exact 256-row bound, memory identity and peak gates passed
+Preroll timing host: load averages 0.88, 3.23, 5.04; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 923.57 us (render, callback 141, rows 12->12), gate 2000 us; prefix 96.14 us, initialization 417.60 us, render 923.57 us, launch 459.31 us; 420 warm-up callbacks; load 0.88 / 3.23 / 5.04
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 928.77 us (render, callback 159, rows 27->27), gate 2000 us; prefix 47.33 us, initialization 415.75 us, render 928.77 us, launch 458.05 us; 822 warm-up callbacks; load 0.88 / 3.23 / 5.04
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 533.56 us (render, callback 261, rows 14->14), gate 1000 us; prefix 85.40 us, initialization 439.58 us, render 533.56 us, launch 446.18 us; 1610 warm-up callbacks; load 0.88 / 3.23 / 5.04
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 541.12 us (render, callback 168, rows 31->31), gate 1000 us; prefix 87.40 us, initialization 440.60 us, render 541.12 us, launch 446.11 us; 3217 warm-up callbacks; load 0.89 / 3.19 / 5.02
+Preroll timing final load averages: 0.89, 3.19, 5.02
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+M10 timing host: load 0.89 / 3.19 / 5.02; 16 logical CPUs
+M10 stab pitch envelopes: 803.99 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 0.89 / 3.19 / 5.02
+M10 sampler varying rate: 828.16 us / 128 frames; 32 voices + steal tails, synced random volume/pitch, 16 strips, full lanes and FX; gate 900 us; load 0.90 / 3.15 / 5.00
+M10 enabled-modulation warmed preroll:
+Preroll timing host: load averages 0.90, 3.15, 5.00; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1104.70 us (render, callback 110, rows 13->13), gate 2000 us; prefix 57.04 us, initialization 595.28 us, render 1104.70 us, launch 588.05 us; 420 warm-up callbacks; load 0.90 / 3.15 / 5.00
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1108.05 us (render, callback 369, rows 19->18), gate 2000 us; prefix 46.64 us, initialization 594.61 us, render 1108.05 us, launch 586.65 us; 822 warm-up callbacks; load 0.90 / 3.15 / 5.00
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 675.22 us (request/render), gate 1000 us; prefix 51.06 us, initialization 631.66 us, render 584.02 us, launch 608.98 us; 1610 warm-up callbacks; load 0.90 / 3.15 / 5.00
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 672.62 us (request/render), gate 1000 us; prefix 51.39 us, initialization 631.47 us, render 642.53 us, launch 612.03 us; 3217 warm-up callbacks; load 0.91 / 3.12 / 4.97
+Preroll timing final load averages: 0.91, 3.12, 4.97
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+M10 timing final load: 0.91 / 3.12 / 4.97
+WASM timing final load: 0.91 / 3.12 / 4.97
+ 13:56:17 up 11 days, 14:14,  1 user,  load average: 0.91, 3.12, 4.97

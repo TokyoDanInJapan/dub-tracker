@@ -1,0 +1,4042 @@
+[
+  {
+    "file": "trace-0-after.log",
+    "loadBefore": [
+      1.2,
+      1.24,
+      2.7
+    ],
+    "loadAfter": [
+      1.17,
+      1.23,
+      2.68
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.380924999999934,
+        "peakKind": "edit/restart",
+        "phasePeaks": {
+          "prefix": 0.6053189999998949,
+          "initialization": 0.8024679999999762,
+          "render": 1.4870570000000498,
+          "launch": 0.7634789999999612
+        },
+        "callbackPeaks": {
+          "request": 0.580278999999905,
+          "render": 0.8083779999999479,
+          "edit/restart": 2.380924999999934,
+          "sample/restart": 0.6611679999999751,
+          "request/render": 0.8207889999999907,
+          "panic": 0.24270899999999074,
+          "replace": 0.8558689999999842,
+          "ordinary play": 1.6573959999999488,
+          "newer request": 0.5528690000001006,
+          "cancel/restart": 0.04490999999995893,
+          "preparation/launch": 1.4870570000000498
+        },
+        "load": [
+          1.2,
+          1.24,
+          2.7
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.7620170000000144,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.502969000000121,
+          "initialization": 0.7833390000000691,
+          "render": 1.7620170000000144,
+          "launch": 0.7562090000001263
+        },
+        "callbackPeaks": {
+          "request": 0.48012900000003356,
+          "render": 0.7982379999998557,
+          "edit/restart": 1.1652779999999439,
+          "sample/restart": 0.44693899999992937,
+          "request/render": 0.793217999999797,
+          "panic": 0.1801999999997861,
+          "replace": 0.8517580000002454,
+          "ordinary play": 0.6544389999999112,
+          "newer request": 0.45444899999984045,
+          "cancel/restart": 0.031960000000253785,
+          "preparation/launch": 1.7620170000000144
+        },
+        "load": [
+          1.2,
+          1.24,
+          2.7
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.4898370000000796,
+        "peakKind": "render, callback 131, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.5353079999999864,
+          "initialization": 0.7961390000000392,
+          "render": 1.4898370000000796,
+          "launch": 0.7593579999993381
+        },
+        "callbackPeaks": {
+          "request": 0.5606889999999112,
+          "render": 0.8238580000002003,
+          "edit/restart": 1.3667470000000321,
+          "sample/restart": 0.5013990000002195,
+          "request/render": 0.8208890000000792,
+          "panic": 0.1641989999998259,
+          "replace": 0.9404880000001867,
+          "ordinary play": 0.6608490000003258,
+          "newer request": 0.5486289999998917,
+          "cancel/restart": 0.049399999999877764,
+          "preparation/launch": 1.4898370000000796
+        },
+        "load": [
+          1.18,
+          1.24,
+          2.69
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.2505479999999807,
+        "peakKind": "render, callback 3175, rows 1->1",
+        "phasePeaks": {
+          "prefix": 0.4922390000001542,
+          "initialization": 0.794648999999481,
+          "render": 1.2505479999999807,
+          "launch": 0.761649000000034
+        },
+        "callbackPeaks": {
+          "request": 0.495879000000059,
+          "render": 0.8092280000000756,
+          "edit/restart": 1.1810779999996157,
+          "sample/restart": 0.4336090000006152,
+          "request/render": 0.834538000000066,
+          "panic": 0.1622800000004645,
+          "replace": 0.8781880000005913,
+          "ordinary play": 0.6619479999999385,
+          "newer request": 0.48316799999975046,
+          "cancel/restart": 0.04959999999937281,
+          "preparation/launch": 1.2505479999999807
+        },
+        "load": [
+          1.18,
+          1.24,
+          2.69
+        ]
+      }
+    ],
+    "slowCallbackCount": 9,
+    "gcIntervalCount": 53,
+    "jitIntervalCount": 2500,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 715.385167,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "edit/restart",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2380.924999999934,
+      "cpuUs": 2389.249000000069,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 2,
+      "offCpuUs": -8.324000000135129,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5885,
+          "startMs": 715.3926169433594,
+          "durationMs": 0.013,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5885,
+          "startMs": 715.3996169433593,
+          "durationMs": 0.004,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5885,
+          "startMs": 715.4046169433594,
+          "durationMs": 0.0,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 13.000000000033651,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-0-m15.log",
+    "loadBefore": [
+      1.14,
+      1.23,
+      2.71
+    ],
+    "loadAfter": [
+      1.2,
+      1.24,
+      2.7
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.2500660000000607,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.4384290000000419,
+          "initialization": 0.7750389999999925,
+          "render": 1.525086999999985,
+          "launch": 0.7578080000000682
+        },
+        "callbackPeaks": {
+          "request": 0.42190900000002785,
+          "render": 0.793818999999985,
+          "edit/restart": 1.1417180000000826,
+          "sample/restart": 0.5066289999999753,
+          "request/render": 0.7927379999999857,
+          "panic": 0.30415900000002694,
+          "replace": 0.41033900000002177,
+          "ordinary play": 2.2500660000000607,
+          "newer request": 0.426358999999934,
+          "cancel/restart": 0.0347990000000209,
+          "preparation/launch": 1.525086999999985
+        },
+        "load": [
+          1.14,
+          1.23,
+          2.71
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.904685999999856,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.33239000000003216,
+          "initialization": 0.7679979999998068,
+          "render": 1.904685999999856,
+          "launch": 0.7524579999999332
+        },
+        "callbackPeaks": {
+          "request": 0.3583600000001752,
+          "render": 0.7931789999997818,
+          "edit/restart": 0.5657390000001215,
+          "sample/restart": 0.3172889999996187,
+          "request/render": 0.7645690000003924,
+          "panic": 0.21638899999970818,
+          "replace": 0.38934900000003836,
+          "ordinary play": 0.657408999999916,
+          "newer request": 0.34032899999965593,
+          "cancel/restart": 0.02327000000013868,
+          "preparation/launch": 1.904685999999856
+        },
+        "load": [
+          1.14,
+          1.23,
+          2.71
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.08926799999972,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.4409590000004755,
+          "initialization": 0.7587890000004336,
+          "render": 1.08926799999972,
+          "launch": 0.7472879999995712
+        },
+        "callbackPeaks": {
+          "request": 0.44036899999991874,
+          "render": 0.7686290000001463,
+          "edit/restart": 0.6266780000005383,
+          "sample/restart": 0.37693899999976566,
+          "request/render": 0.7769990000006146,
+          "panic": 0.2006489999994301,
+          "replace": 0.41431899999952293,
+          "ordinary play": 0.657999000000018,
+          "newer request": 0.4062690000000657,
+          "cancel/restart": 0.0381600000000617,
+          "preparation/launch": 1.08926799999972
+        },
+        "load": [
+          1.13,
+          1.23,
+          2.7
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.0629079999998794,
+        "peakKind": "render, callback 7, rows 32->32",
+        "phasePeaks": {
+          "prefix": 0.33142899999984365,
+          "initialization": 0.7709880000002158,
+          "render": 1.0629079999998794,
+          "launch": 0.7360379999990982
+        },
+        "callbackPeaks": {
+          "request": 0.385668999999325,
+          "render": 0.774887999999919,
+          "edit/restart": 0.5700379999998404,
+          "sample/restart": 0.3260200000004261,
+          "request/render": 0.7710879999995086,
+          "panic": 0.20233999999982188,
+          "replace": 0.4203590000006443,
+          "ordinary play": 0.6635079999996378,
+          "newer request": 0.3604189999996379,
+          "cancel/restart": 0.03944000000046799,
+          "preparation/launch": 1.0629079999998794
+        },
+        "load": [
+          1.13,
+          1.23,
+          2.7
+        ]
+      }
+    ],
+    "slowCallbackCount": 3,
+    "gcIntervalCount": 49,
+    "jitIntervalCount": 1936,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 702.53203,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2250.0660000000607,
+      "cpuUs": 2246.2600000000093,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 3.8060000000514265,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5871,
+          "startMs": 702.5399360351563,
+          "durationMs": 0.005,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5871,
+          "startMs": 702.5429360351562,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5871,
+          "startMs": 702.5439360351562,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 4.9999999999954525,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-1-after.log",
+    "loadBefore": [
+      1.17,
+      1.23,
+      2.68
+    ],
+    "loadAfter": [
+      1.14,
+      1.22,
+      2.66
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.3038049999998975,
+        "peakKind": "edit/restart",
+        "phasePeaks": {
+          "prefix": 0.5926190000000133,
+          "initialization": 0.7978480000000445,
+          "render": 1.4960869999999886,
+          "launch": 0.7654190000000654
+        },
+        "callbackPeaks": {
+          "request": 0.551558,
+          "render": 0.8099990000000616,
+          "edit/restart": 2.3038049999998975,
+          "sample/restart": 0.6526189999999588,
+          "request/render": 0.8117490000000771,
+          "panic": 0.2452090000000453,
+          "replace": 0.7677390000000059,
+          "ordinary play": 1.678816999999981,
+          "newer request": 0.548958999999968,
+          "cancel/restart": 0.042579999999929896,
+          "preparation/launch": 1.4960869999999886
+        },
+        "load": [
+          1.17,
+          1.23,
+          2.68
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.7655060000001868,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.4977590000003147,
+          "initialization": 0.7978680000001077,
+          "render": 1.7655060000001868,
+          "launch": 0.7693779999999606
+        },
+        "callbackPeaks": {
+          "request": 0.47167899999976726,
+          "render": 0.7954589999999371,
+          "edit/restart": 1.0819480000000112,
+          "sample/restart": 0.4239189999998416,
+          "request/render": 0.8081280000001243,
+          "panic": 0.18207999999958702,
+          "replace": 0.8181079999999383,
+          "ordinary play": 0.6572580000001835,
+          "newer request": 0.4555689999997412,
+          "cancel/restart": 0.03195999999979904,
+          "preparation/launch": 1.7655060000001868
+        },
+        "load": [
+          1.17,
+          1.23,
+          2.68
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.224807999999939,
+        "peakKind": "render, callback 1057, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.5109489999999823,
+          "initialization": 0.8029280000000654,
+          "render": 1.224807999999939,
+          "launch": 0.7543889999997191
+        },
+        "callbackPeaks": {
+          "request": 0.5594380000002275,
+          "render": 0.8018189999997958,
+          "edit/restart": 1.1856280000001789,
+          "sample/restart": 0.4987290000003668,
+          "request/render": 0.8192180000000917,
+          "panic": 0.16307000000006155,
+          "replace": 0.76667899999984,
+          "ordinary play": 0.6584390000002713,
+          "newer request": 0.5333189999996648,
+          "cancel/restart": 0.04861999999957334,
+          "preparation/launch": 1.224807999999939
+        },
+        "load": [
+          1.16,
+          1.23,
+          2.67
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.5577570000004926,
+        "peakKind": "render, callback 2362, rows 9->9",
+        "phasePeaks": {
+          "prefix": 0.962427999999818,
+          "initialization": 0.9921479999993608,
+          "render": 1.5577570000004926,
+          "launch": 0.7555279999996856
+        },
+        "callbackPeaks": {
+          "request": 0.489238999999543,
+          "render": 0.7998889999998937,
+          "edit/restart": 1.1701180000000022,
+          "sample/restart": 0.43156899999939924,
+          "request/render": 0.8118380000005345,
+          "panic": 0.16506000000026688,
+          "replace": 0.8040179999998145,
+          "ordinary play": 0.661008000000038,
+          "newer request": 0.46658899999965797,
+          "cancel/restart": 0.048669999999219726,
+          "preparation/launch": 1.5577570000004926
+        },
+        "load": [
+          1.16,
+          1.23,
+          2.67
+        ]
+      }
+    ],
+    "slowCallbackCount": 9,
+    "gcIntervalCount": 63,
+    "jitIntervalCount": 2837,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 719.387813,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "edit/restart",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2303.8049999998975,
+      "cpuUs": 2299.5289999999804,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 1,
+      "offCpuUs": 4.275999999917076,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5899,
+          "startMs": 719.3959749755859,
+          "durationMs": 0.013,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5899,
+          "startMs": 719.402974975586,
+          "durationMs": 0.005,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5899,
+          "startMs": 719.407974975586,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 13.000000000033651,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-1-m15.log",
+    "loadBefore": [
+      1.14,
+      1.22,
+      2.66
+    ],
+    "loadAfter": [
+      1.12,
+      1.22,
+      2.64
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.2910849999999527,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.436668999999938,
+          "initialization": 0.7709280000000263,
+          "render": 1.5017269999999598,
+          "launch": 0.7516780000000836
+        },
+        "callbackPeaks": {
+          "request": 0.42440899999996873,
+          "render": 0.780789000000027,
+          "edit/restart": 1.1565580000000182,
+          "sample/restart": 0.5095589999999675,
+          "request/render": 0.7837990000000445,
+          "panic": 0.3063690000000179,
+          "replace": 0.41025999999999385,
+          "ordinary play": 2.2910849999999527,
+          "newer request": 0.42267900000001646,
+          "cancel/restart": 0.035740000000032524,
+          "preparation/launch": 1.5017269999999598
+        },
+        "load": [
+          1.14,
+          1.22,
+          2.66
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.910776000000169,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.3279290000000401,
+          "initialization": 0.766838000000007,
+          "render": 1.910776000000169,
+          "launch": 0.7435390000000552
+        },
+        "callbackPeaks": {
+          "request": 0.3617890000000443,
+          "render": 0.772848999999951,
+          "edit/restart": 0.5677390000000742,
+          "sample/restart": 0.3179289999998218,
+          "request/render": 0.7603990000002341,
+          "panic": 0.21977900000001682,
+          "replace": 0.39327899999989313,
+          "ordinary play": 0.6543590000001132,
+          "newer request": 0.3435400000003028,
+          "cancel/restart": 0.024620000000140863,
+          "preparation/launch": 1.910776000000169
+        },
+        "load": [
+          1.14,
+          1.22,
+          2.66
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.0612780000001294,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.4447600000003149,
+          "initialization": 0.7602280000000974,
+          "render": 1.0612780000001294,
+          "launch": 0.7428780000000188
+        },
+        "callbackPeaks": {
+          "request": 0.4356100000004517,
+          "render": 0.7800979999992705,
+          "edit/restart": 0.6436789999997927,
+          "sample/restart": 0.37509900000077323,
+          "request/render": 0.7823689999995622,
+          "panic": 0.2141590000001088,
+          "replace": 0.41909899999973277,
+          "ordinary play": 0.6641989999998259,
+          "newer request": 0.41709999999966385,
+          "cancel/restart": 0.04195900000013353,
+          "preparation/launch": 1.0612780000001294
+        },
+        "load": [
+          1.13,
+          1.22,
+          2.65
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.091508000000431,
+        "peakKind": "render, callback 1103, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.3789889999998195,
+          "initialization": 0.7661580000003596,
+          "render": 1.091508000000431,
+          "launch": 0.7484079999994719
+        },
+        "callbackPeaks": {
+          "request": 0.386768999999731,
+          "render": 0.7781589999995049,
+          "edit/restart": 0.5814989999998943,
+          "sample/restart": 0.3237490000001344,
+          "request/render": 0.778798999999708,
+          "panic": 0.20580900000004476,
+          "replace": 0.41716900000028545,
+          "ordinary play": 0.665288999999575,
+          "newer request": 0.3576600000005783,
+          "cancel/restart": 0.04175000000032014,
+          "preparation/launch": 1.091508000000431
+        },
+        "load": [
+          1.13,
+          1.22,
+          2.65
+        ]
+      }
+    ],
+    "slowCallbackCount": 4,
+    "gcIntervalCount": 53,
+    "jitIntervalCount": 2583,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 702.110214,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2291.0849999999527,
+      "cpuUs": 2277.390000000014,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 5,
+      "offCpuUs": 13.694999999938773,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5913,
+          "startMs": 702.1175155029297,
+          "durationMs": 0.009,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5913,
+          "startMs": 702.1215155029297,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5913,
+          "startMs": 702.1225155029297,
+          "durationMs": 0.003,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 9.000000000014552,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-2-after.log",
+    "loadBefore": [
+      1.18,
+      1.23,
+      2.63
+    ],
+    "loadAfter": [
+      1.15,
+      1.22,
+      2.61
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.3611249999999018,
+        "peakKind": "edit/restart",
+        "phasePeaks": {
+          "prefix": 0.5958590000000186,
+          "initialization": 0.8007579999999734,
+          "render": 1.4692570000000842,
+          "launch": 0.7683990000000449
+        },
+        "callbackPeaks": {
+          "request": 0.5546390000000656,
+          "render": 0.8060080000000198,
+          "edit/restart": 2.3611249999999018,
+          "sample/restart": 0.6520889999999326,
+          "request/render": 0.8132679999999937,
+          "panic": 0.2530689999999822,
+          "replace": 0.8306580000000849,
+          "ordinary play": 1.6559260000000222,
+          "newer request": 0.5609590000000253,
+          "cancel/restart": 0.04272000000003118,
+          "preparation/launch": 1.4692570000000842
+        },
+        "load": [
+          1.18,
+          1.23,
+          2.63
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.838995999999952,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.5101890000000822,
+          "initialization": 0.7866180000000895,
+          "render": 1.838995999999952,
+          "launch": 0.760389000000032
+        },
+        "callbackPeaks": {
+          "request": 0.4830090000000382,
+          "render": 0.7987190000003466,
+          "edit/restart": 1.1491479999999683,
+          "sample/restart": 0.43615900000031615,
+          "request/render": 0.793547999999646,
+          "panic": 0.18314999999984138,
+          "replace": 0.7909089999998287,
+          "ordinary play": 0.6534090000000106,
+          "newer request": 0.46516899999960515,
+          "cancel/restart": 0.032299999999850115,
+          "preparation/launch": 1.838995999999952
+        },
+        "load": [
+          1.18,
+          1.23,
+          2.63
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.2547770000001037,
+        "peakKind": "render, callback 1057, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.5095389999996769,
+          "initialization": 0.7938289999992776,
+          "render": 1.2547770000001037,
+          "launch": 0.7595780000001469
+        },
+        "callbackPeaks": {
+          "request": 0.5682089999995696,
+          "render": 0.807908000000225,
+          "edit/restart": 1.2281170000001111,
+          "sample/restart": 0.5056989999998223,
+          "request/render": 0.8205979999997908,
+          "panic": 0.16392899999982546,
+          "replace": 0.841827999999623,
+          "ordinary play": 0.661008000000038,
+          "newer request": 0.5473480000000563,
+          "cancel/restart": 0.049390000000130385,
+          "preparation/launch": 1.2547770000001037
+        },
+        "load": [
+          1.16,
+          1.22,
+          2.62
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.5911269999996875,
+        "peakKind": "render, callback 3175, rows 1->1",
+        "phasePeaks": {
+          "prefix": 0.43639900000016496,
+          "initialization": 0.7844679999998334,
+          "render": 1.5911269999996875,
+          "launch": 0.7550080000000889
+        },
+        "callbackPeaks": {
+          "request": 0.49467900000036025,
+          "render": 0.8029690000003029,
+          "edit/restart": 1.2068979999994554,
+          "sample/restart": 0.44009899999946356,
+          "request/render": 0.8270880000000034,
+          "panic": 0.1615799999999581,
+          "replace": 0.8413580000005823,
+          "ordinary play": 0.6599280000000363,
+          "newer request": 0.46413900000061403,
+          "cancel/restart": 0.0444100000004255,
+          "preparation/launch": 1.5911269999996875
+        },
+        "load": [
+          1.16,
+          1.22,
+          2.62
+        ]
+      }
+    ],
+    "slowCallbackCount": 6,
+    "gcIntervalCount": 53,
+    "jitIntervalCount": 2499,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 712.113181,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "edit/restart",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2361.124999999902,
+      "cpuUs": 2365.609999999986,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 1,
+      "offCpuUs": -4.485000000084256,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5941,
+          "startMs": 712.1211799316407,
+          "durationMs": 0.011,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5941,
+          "startMs": 712.1271799316406,
+          "durationMs": 0.003,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5941,
+          "startMs": 712.1311799316406,
+          "durationMs": 0.0,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 10.999999999967258,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-2-m15.log",
+    "loadBefore": [
+      1.12,
+      1.22,
+      2.64
+    ],
+    "loadAfter": [
+      1.18,
+      1.23,
+      2.63
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.3034850000000233,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.4505290000000741,
+          "initialization": 0.7737690000000157,
+          "render": 1.5462870000000066,
+          "launch": 0.7513290000001689
+        },
+        "callbackPeaks": {
+          "request": 0.4600189999999884,
+          "render": 0.7985080000000835,
+          "edit/restart": 1.2657580000000053,
+          "sample/restart": 0.5323980000000574,
+          "request/render": 0.7988389999999299,
+          "panic": 0.31397900000001755,
+          "replace": 0.42499900000007074,
+          "ordinary play": 2.3034850000000233,
+          "newer request": 0.42802900000003774,
+          "cancel/restart": 0.036270000000058644,
+          "preparation/launch": 1.5462870000000066
+        },
+        "load": [
+          1.12,
+          1.22,
+          2.64
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.919495999999981,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.3271389999999883,
+          "initialization": 0.7642080000000533,
+          "render": 1.919495999999981,
+          "launch": 0.7437289999998029
+        },
+        "callbackPeaks": {
+          "request": 0.36831900000015594,
+          "render": 0.7752190000001065,
+          "edit/restart": 0.5695390000000771,
+          "sample/restart": 0.32229899999992995,
+          "request/render": 0.7617489999997815,
+          "panic": 0.21745899999996254,
+          "replace": 0.3962089999999989,
+          "ordinary play": 0.6559890000003179,
+          "newer request": 0.34306000000015047,
+          "cancel/restart": 0.024980000000141445,
+          "preparation/launch": 1.919495999999981
+        },
+        "load": [
+          1.12,
+          1.22,
+          2.64
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.096548000000439,
+        "peakKind": "render, callback 1606, rows 1->1",
+        "phasePeaks": {
+          "prefix": 0.445278999999573,
+          "initialization": 0.773338999999396,
+          "render": 1.096548000000439,
+          "launch": 0.7441779999999198
+        },
+        "callbackPeaks": {
+          "request": 0.44433900000012727,
+          "render": 0.7831489999998666,
+          "edit/restart": 0.6376380000001518,
+          "sample/restart": 0.3814590000001772,
+          "request/render": 0.7927089999998316,
+          "panic": 0.21165900000005422,
+          "replace": 0.42060899999978574,
+          "ordinary play": 0.6670890000000327,
+          "newer request": 0.4162689999993745,
+          "cancel/restart": 0.042709999999715365,
+          "preparation/launch": 1.096548000000439
+        },
+        "load": [
+          1.19,
+          1.23,
+          2.64
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.11504800000057,
+        "peakKind": "render, callback 1103, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.38467899999977817,
+          "initialization": 0.7691079999995054,
+          "render": 1.11504800000057,
+          "launch": 0.7461080000011862
+        },
+        "callbackPeaks": {
+          "request": 0.3885890000001382,
+          "render": 0.778798999999708,
+          "edit/restart": 0.5838180000000648,
+          "sample/restart": 0.3287899999995716,
+          "request/render": 0.7788379999992685,
+          "panic": 0.20679899999959162,
+          "replace": 0.4173190000001341,
+          "ordinary play": 0.6651390000006359,
+          "newer request": 0.36199000000033266,
+          "cancel/restart": 0.04216999999971449,
+          "preparation/launch": 1.11504800000057
+        },
+        "load": [
+          1.19,
+          1.23,
+          2.64
+        ]
+      }
+    ],
+    "slowCallbackCount": 5,
+    "gcIntervalCount": 53,
+    "jitIntervalCount": 2221,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 713.595594,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2303.4850000000233,
+      "cpuUs": 2298.08899999992,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 5.396000000103413,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5927,
+          "startMs": 713.6038848876954,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5927,
+          "startMs": 713.6068848876953,
+          "durationMs": 0.002,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5927,
+          "startMs": 713.6088848876954,
+          "durationMs": 0.0,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-3-after.log",
+    "loadBefore": [
+      1.15,
+      1.22,
+      2.61
+    ],
+    "loadAfter": [
+      1.13,
+      1.21,
+      2.59
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.3198549999999614,
+        "peakKind": "edit/restart",
+        "phasePeaks": {
+          "prefix": 0.6045589999999947,
+          "initialization": 0.8008980000000747,
+          "render": 1.4849470000000338,
+          "launch": 0.7672579999998561
+        },
+        "callbackPeaks": {
+          "request": 0.5574689999999691,
+          "render": 0.8057980000000953,
+          "edit/restart": 2.3198549999999614,
+          "sample/restart": 0.6492979999999307,
+          "request/render": 0.8096289999999726,
+          "panic": 0.2368389999999181,
+          "replace": 0.776128999999969,
+          "ordinary play": 1.6474470000000565,
+          "newer request": 0.5513290000000097,
+          "cancel/restart": 0.0422800000000052,
+          "preparation/launch": 1.4849470000000338
+        },
+        "load": [
+          1.15,
+          1.22,
+          2.61
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.8072369999999864,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.5080790000001798,
+          "initialization": 0.7829179999998814,
+          "render": 1.8072369999999864,
+          "launch": 0.7540579999999864
+        },
+        "callbackPeaks": {
+          "request": 0.47381899999982124,
+          "render": 0.7907380000001467,
+          "edit/restart": 1.087336999999934,
+          "sample/restart": 0.42669999999998254,
+          "request/render": 0.7904280000002473,
+          "panic": 0.1794299999996838,
+          "replace": 0.777407999999923,
+          "ordinary play": 0.656977999999981,
+          "newer request": 0.4604190000000017,
+          "cancel/restart": 0.03231999999979962,
+          "preparation/launch": 1.8072369999999864
+        },
+        "load": [
+          1.15,
+          1.22,
+          2.61
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.4695769999998447,
+        "peakKind": "render, callback 1058, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.49947900000006484,
+          "initialization": 0.8040080000000671,
+          "render": 1.4695769999998447,
+          "launch": 0.7582689999999275
+        },
+        "callbackPeaks": {
+          "request": 0.5590689999999086,
+          "render": 0.8136680000002343,
+          "edit/restart": 1.1899880000000849,
+          "sample/restart": 0.49437899999975343,
+          "request/render": 0.8312479999995048,
+          "panic": 0.1634700000004159,
+          "replace": 0.7924590000002354,
+          "ordinary play": 0.6588289999999688,
+          "newer request": 0.5367489999998725,
+          "cancel/restart": 0.04886999999962427,
+          "preparation/launch": 1.4695769999998447
+        },
+        "load": [
+          1.14,
+          1.21,
+          2.6
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.5919670000002952,
+        "peakKind": "render, callback 3175, rows 1->1",
+        "phasePeaks": {
+          "prefix": 0.431669000000511,
+          "initialization": 0.7852279999997336,
+          "render": 1.5919670000002952,
+          "launch": 0.7527179999997315
+        },
+        "callbackPeaks": {
+          "request": 0.4866990000000442,
+          "render": 0.7986080000000584,
+          "edit/restart": 1.1016579999995884,
+          "sample/restart": 0.42381900000054884,
+          "request/render": 0.813958000000639,
+          "panic": 0.1634090000006836,
+          "replace": 0.7873380000000907,
+          "ordinary play": 0.6567780000004859,
+          "newer request": 0.46399899999960326,
+          "cancel/restart": 0.0488999999997759,
+          "preparation/launch": 1.5919670000002952
+        },
+        "load": [
+          1.14,
+          1.21,
+          2.6
+        ]
+      }
+    ],
+    "slowCallbackCount": 7,
+    "gcIntervalCount": 54,
+    "jitIntervalCount": 2562,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 714.68465,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "edit/restart",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2319.8549999999614,
+      "cpuUs": 2325.0999999999767,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 2,
+      "offCpuUs": -5.245000000015352,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5955,
+          "startMs": 714.6917921142579,
+          "durationMs": 0.014,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5955,
+          "startMs": 714.6987921142578,
+          "durationMs": 0.003,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5955,
+          "startMs": 714.7017921142578,
+          "durationMs": 0.004,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 14.000000000010004,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-3-m15.log",
+    "loadBefore": [
+      1.13,
+      1.21,
+      2.59
+    ],
+    "loadAfter": [
+      1.26,
+      1.24,
+      2.59
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.2809949999999617,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.43440899999995963,
+          "initialization": 0.7837490000000571,
+          "render": 1.5013159999999743,
+          "launch": 0.7510179999999309
+        },
+        "callbackPeaks": {
+          "request": 0.42766900000003716,
+          "render": 0.7811080000000175,
+          "edit/restart": 1.1920270000000528,
+          "sample/restart": 0.5014089999999669,
+          "request/render": 0.789258000000018,
+          "panic": 0.3076899999999796,
+          "replace": 0.42945899999995163,
+          "ordinary play": 2.2809949999999617,
+          "newer request": 0.4217989999999645,
+          "cancel/restart": 0.035909999999944375,
+          "preparation/launch": 1.5013159999999743
+        },
+        "load": [
+          1.13,
+          1.21,
+          2.59
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.9337460000001556,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.32342900000003283,
+          "initialization": 0.767468000000008,
+          "render": 1.9337460000001556,
+          "launch": 0.7448080000003756
+        },
+        "callbackPeaks": {
+          "request": 0.36025900000004185,
+          "render": 0.77388800000017,
+          "edit/restart": 0.5687990000001264,
+          "sample/restart": 0.31455899999991743,
+          "request/render": 0.7624489999998332,
+          "panic": 0.21374900000000707,
+          "replace": 0.3947090000001481,
+          "ordinary play": 0.6603789999999208,
+          "newer request": 0.33933999999999287,
+          "cancel/restart": 0.026489999999739666,
+          "preparation/launch": 1.9337460000001556
+        },
+        "load": [
+          1.13,
+          1.21,
+          2.59
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.101897999999892,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.4358790000001136,
+          "initialization": 0.7639280000003055,
+          "render": 1.101897999999892,
+          "launch": 0.7436879999995654
+        },
+        "callbackPeaks": {
+          "request": 0.4301900000000387,
+          "render": 0.7704779999999118,
+          "edit/restart": 0.6368280000001505,
+          "sample/restart": 0.3718100000000959,
+          "request/render": 0.7913480000001982,
+          "panic": 0.20626999999967666,
+          "replace": 0.41821900000013557,
+          "ordinary play": 0.6637179999997898,
+          "newer request": 0.4147589999997763,
+          "cancel/restart": 0.04228000000011889,
+          "preparation/launch": 1.101897999999892
+        },
+        "load": [
+          1.2,
+          1.22,
+          2.59
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.1192969999992783,
+        "peakKind": "render, callback 856, rows 24->24",
+        "phasePeaks": {
+          "prefix": 0.3786099999997532,
+          "initialization": 0.77618799999982,
+          "render": 1.1192969999992783,
+          "launch": 0.7339090000004944
+        },
+        "callbackPeaks": {
+          "request": 0.383998999999676,
+          "render": 0.7800579999993715,
+          "edit/restart": 0.5835689999994429,
+          "sample/restart": 0.3200489999999263,
+          "request/render": 0.784219000000121,
+          "panic": 0.21346900000025926,
+          "replace": 0.4161389999999301,
+          "ordinary play": 0.6683890000003885,
+          "newer request": 0.3555900000001202,
+          "cancel/restart": 0.04233900000053836,
+          "preparation/launch": 1.1192969999992783
+        },
+        "load": [
+          1.2,
+          1.22,
+          2.59
+        ]
+      }
+    ],
+    "slowCallbackCount": 4,
+    "gcIntervalCount": 51,
+    "jitIntervalCount": 2094,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 704.841865,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2280.9949999999617,
+      "cpuUs": 2275.118999999948,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 5.876000000013846,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5969,
+          "startMs": 704.8503859863281,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5969,
+          "startMs": 704.8543859863281,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5969,
+          "startMs": 704.8553859863281,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-4-after.log",
+    "loadBefore": [
+      1.22,
+      1.23,
+      2.57
+    ],
+    "loadAfter": [
+      1.26,
+      1.24,
+      2.56
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.35062599999992,
+        "peakKind": "edit/restart",
+        "phasePeaks": {
+          "prefix": 0.6014790000000403,
+          "initialization": 0.8122589999999263,
+          "render": 1.5213970000000927,
+          "launch": 0.766168000000107
+        },
+        "callbackPeaks": {
+          "request": 0.5540690000000268,
+          "render": 0.8078279999999722,
+          "edit/restart": 2.35062599999992,
+          "sample/restart": 0.6558890000000019,
+          "request/render": 0.8102880000000141,
+          "panic": 0.2428500000000895,
+          "replace": 0.8275290000000268,
+          "ordinary play": 1.6590869999999995,
+          "newer request": 0.5510889999999335,
+          "cancel/restart": 0.04197999999996682,
+          "preparation/launch": 1.5213970000000927
+        },
+        "load": [
+          1.22,
+          1.23,
+          2.57
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.9333960000003572,
+        "peakKind": "render, callback 709, rows 5->5",
+        "phasePeaks": {
+          "prefix": 0.4955690000001596,
+          "initialization": 0.7838090000000193,
+          "render": 1.9333960000003572,
+          "launch": 0.7618179999999484
+        },
+        "callbackPeaks": {
+          "request": 0.4763990000001286,
+          "render": 0.7989590000001954,
+          "edit/restart": 1.1158280000004197,
+          "sample/restart": 0.4250489999999445,
+          "request/render": 0.7900279999998929,
+          "panic": 0.18029999999998836,
+          "replace": 0.7906590000002325,
+          "ordinary play": 0.6634389999999257,
+          "newer request": 0.4537789999999404,
+          "cancel/restart": 0.03234000000020387,
+          "preparation/launch": 1.9333960000003572
+        },
+        "load": [
+          1.22,
+          1.23,
+          2.57
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.4927470000002359,
+        "peakKind": "render, callback 131, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.5202589999998963,
+          "initialization": 0.7943380000001525,
+          "render": 1.4927470000002359,
+          "launch": 0.7587379999995392
+        },
+        "callbackPeaks": {
+          "request": 0.5646480000000338,
+          "render": 0.8028189999999995,
+          "edit/restart": 1.196538000000146,
+          "sample/restart": 0.49801899999965826,
+          "request/render": 0.8153489999999692,
+          "panic": 0.16564900000003036,
+          "replace": 0.7799780000000283,
+          "ordinary play": 0.6622879999999896,
+          "newer request": 0.5359090000001743,
+          "cancel/restart": 0.04997999999977765,
+          "preparation/launch": 1.4927470000002359
+        },
+        "load": [
+          1.28,
+          1.24,
+          2.57
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.554377000000386,
+        "peakKind": "render, callback 3175, rows 1->1",
+        "phasePeaks": {
+          "prefix": 0.48587900000075024,
+          "initialization": 0.7972579999996015,
+          "render": 1.554377000000386,
+          "launch": 0.7546689999999217
+        },
+        "callbackPeaks": {
+          "request": 0.4980490000007194,
+          "render": 0.8069079999995665,
+          "edit/restart": 1.1239470000000438,
+          "sample/restart": 0.43213899999955174,
+          "request/render": 0.817019000000073,
+          "panic": 0.16482900000028167,
+          "replace": 0.7630179999996471,
+          "ordinary play": 0.675228000000061,
+          "newer request": 0.47649900000033085,
+          "cancel/restart": 0.05180000000018481,
+          "preparation/launch": 1.554377000000386
+        },
+        "load": [
+          1.28,
+          1.24,
+          2.57
+        ]
+      }
+    ],
+    "slowCallbackCount": 9,
+    "gcIntervalCount": 52,
+    "jitIntervalCount": 2613,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 715.396419,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "edit/restart",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2350.62599999992,
+      "cpuUs": 2345.2789999999804,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 1,
+      "offCpuUs": 5.346999999939726,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5997,
+          "startMs": 715.4051510009766,
+          "durationMs": 0.024,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5997,
+          "startMs": 715.4171510009766,
+          "durationMs": 0.008,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5997,
+          "startMs": 715.4261510009766,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 24.00000000000091,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-4-m15.log",
+    "loadBefore": [
+      1.26,
+      1.24,
+      2.59
+    ],
+    "loadAfter": [
+      1.22,
+      1.23,
+      2.57
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.280104999999935,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.440988999999945,
+          "initialization": 0.7820480000000316,
+          "render": 1.5290469999999914,
+          "launch": 0.7622479999999996
+        },
+        "callbackPeaks": {
+          "request": 0.42108999999993557,
+          "render": 0.7975589999999784,
+          "edit/restart": 1.1609280000000126,
+          "sample/restart": 0.5108590000000959,
+          "request/render": 0.7968690000000151,
+          "panic": 0.3164590000000089,
+          "replace": 0.4177990000000591,
+          "ordinary play": 2.280104999999935,
+          "newer request": 0.41687899999999445,
+          "cancel/restart": 0.03803000000004886,
+          "preparation/launch": 1.5290469999999914
+        },
+        "load": [
+          1.26,
+          1.24,
+          2.59
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.9357059999997546,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.32109900000023117,
+          "initialization": 0.7750590000000557,
+          "render": 1.9357059999997546,
+          "launch": 0.749239000000216
+        },
+        "callbackPeaks": {
+          "request": 0.3610800000001291,
+          "render": 0.7828879999997298,
+          "edit/restart": 0.573229000000083,
+          "sample/restart": 0.31498899999996866,
+          "request/render": 0.7686789999997927,
+          "panic": 0.22798899999997957,
+          "replace": 0.4045189999997092,
+          "ordinary play": 0.6618779999998878,
+          "newer request": 0.33930899999995745,
+          "cancel/restart": 0.024829999999838037,
+          "preparation/launch": 1.9357059999997546
+        },
+        "load": [
+          1.26,
+          1.24,
+          2.59
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.0934870000000956,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.4269990000002508,
+          "initialization": 0.7771579999998721,
+          "render": 1.0934870000000956,
+          "launch": 0.7579490000007354
+        },
+        "callbackPeaks": {
+          "request": 0.4325589999998556,
+          "render": 0.7824490000002697,
+          "edit/restart": 0.6298389999992651,
+          "sample/restart": 0.3742389999997613,
+          "request/render": 0.796687999999449,
+          "panic": 0.21374999999989086,
+          "replace": 0.4262989999997444,
+          "ordinary play": 0.6721880000004603,
+          "newer request": 0.41003900000032445,
+          "cancel/restart": 0.0421200000000681,
+          "preparation/launch": 1.0934870000000956
+        },
+        "load": [
+          1.24,
+          1.23,
+          2.58
+        ]
+      },
+      {
+        "family": "preroll",
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.0864279999996143,
+        "peakKind": "render, callback 1107, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.3729690000000119,
+          "initialization": 0.7876790000000256,
+          "render": 1.0864279999996143,
+          "launch": 0.7460690000007162
+        },
+        "callbackPeaks": {
+          "request": 0.3794690000004266,
+          "render": 0.7924679999996442,
+          "edit/restart": 0.589509000000362,
+          "sample/restart": 0.3195689999993192,
+          "request/render": 0.7927380000000994,
+          "panic": 0.21252999999978783,
+          "replace": 0.42423000000053435,
+          "ordinary play": 0.6729189999996379,
+          "newer request": 0.35620900000049005,
+          "cancel/restart": 0.0419000000001688,
+          "preparation/launch": 1.0864279999996143
+        },
+        "load": [
+          1.24,
+          1.23,
+          2.58
+        ]
+      }
+    ],
+    "slowCallbackCount": 4,
+    "gcIntervalCount": 50,
+    "jitIntervalCount": 1880,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 712.541461,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2280.104999999935,
+      "cpuUs": 2276.7299999999814,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 3.3749999999536158,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 5983,
+          "startMs": 712.5489600830078,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 5983,
+          "startMs": 712.5529600830079,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 5983,
+          "startMs": 712.5539600830078,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-m13-0-after.log",
+    "loadBefore": [
+      1.32,
+      1.25,
+      2.55
+    ],
+    "loadAfter": [
+      1.35,
+      1.26,
+      2.54
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 1.5800669999999855,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.22219000000006872,
+          "initialization": 0.5858990000000404,
+          "render": 1.3481979999999112,
+          "launch": 0.5084789999999657
+        },
+        "callbackPeaks": {
+          "request": 0.17345000000000255,
+          "render": 0.5875889999999799,
+          "edit/restart": 1.4927069999999958,
+          "sample/restart": 0.2608790000000454,
+          "request/render": 0.6273390000000063,
+          "panic": 0.19072899999991932,
+          "replace": 0.3235300000000052,
+          "ordinary play": 1.5800669999999855,
+          "newer request": 0.16531900000006772,
+          "cancel/restart": 0.04139999999995325,
+          "preparation/launch": 1.3481979999999112
+        },
+        "load": [
+          1.32,
+          1.25,
+          2.55
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.4289269999999306,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.148569999999836,
+          "initialization": 0.567538999999897,
+          "render": 1.4289269999999306,
+          "launch": 0.5114589999998316
+        },
+        "callbackPeaks": {
+          "request": 0.13375900000005458,
+          "render": 0.5814890000001469,
+          "edit/restart": 0.30749999999989086,
+          "sample/restart": 0.10423900000000685,
+          "request/render": 0.5981090000000222,
+          "panic": 0.13437999999996464,
+          "replace": 0.2986190000001443,
+          "ordinary play": 0.5798989999998412,
+          "newer request": 0.12635000000000218,
+          "cancel/restart": 0.032719999999926586,
+          "preparation/launch": 1.4289269999999306
+        },
+        "load": [
+          1.29,
+          1.25,
+          2.55
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.268587000000025,
+        "peakKind": "render, callback 133, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.18310900000005859,
+          "initialization": 0.592478999999912,
+          "render": 1.268587000000025,
+          "launch": 0.4821790000000874
+        },
+        "callbackPeaks": {
+          "request": 0.17063999999982116,
+          "render": 0.592808999999761,
+          "edit/restart": 0.34667899999976726,
+          "sample/restart": 0.11954999999989013,
+          "request/render": 0.6315789999998742,
+          "panic": 0.15102999999999156,
+          "replace": 0.3132999999997992,
+          "ordinary play": 0.5817980000001626,
+          "newer request": 0.1550999999999476,
+          "cancel/restart": 0.047919999999976426,
+          "preparation/launch": 1.268587000000025
+        },
+        "load": [
+          1.29,
+          1.25,
+          2.55
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.3584670000000187,
+        "peakKind": "render, callback 2932, rows 4->4",
+        "phasePeaks": {
+          "prefix": 0.11781999999948312,
+          "initialization": 0.5806589999992866,
+          "render": 1.3584670000000187,
+          "launch": 0.5100480000000971
+        },
+        "callbackPeaks": {
+          "request": 0.1544899999998961,
+          "render": 0.5964590000003227,
+          "edit/restart": 0.3344489999999496,
+          "sample/restart": 0.10655000000042492,
+          "request/render": 0.6277680000002874,
+          "panic": 0.15468999999939115,
+          "replace": 0.3116599999993923,
+          "ordinary play": 0.5947690000002694,
+          "newer request": 0.1433999999999287,
+          "cancel/restart": 0.04930899999999383,
+          "preparation/launch": 1.3584670000000187
+        },
+        "load": [
+          1.29,
+          1.25,
+          2.55
+        ]
+      }
+    ],
+    "slowCallbackCount": 3,
+    "gcIntervalCount": 417,
+    "jitIntervalCount": 2250,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 6336.909602,
+      "sr": 96000,
+      "rows": 32,
+      "kind": "preparation/launch",
+      "callback": 2932,
+      "remaining": 4,
+      "afterRows": 4,
+      "wallUs": 1358.4670000000187,
+      "cpuUs": 490.44799999985844,
+      "voluntary": 0,
+      "involuntary": 2,
+      "minorFaults": 0,
+      "offCpuUs": 868.0190000001603,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.MarkCandidatesForOptimization",
+          "tid": 6026,
+          "startMs": 6337.323133544922,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeCode",
+          "tid": 6026,
+          "startMs": 6337.339133544921,
+          "durationMs": 0.886,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentPrepare",
+          "tid": 6026,
+          "startMs": 6337.343133544922,
+          "durationMs": 0.882,
+          "mainThread": true
+        },
+        {
+          "name": "V8.TurbofanTask",
+          "tid": 6028,
+          "startMs": 6337.361133544922,
+          "durationMs": 0.859,
+          "mainThread": false
+        },
+        {
+          "name": "V8.OptimizeBackground",
+          "tid": 6028,
+          "startMs": 6337.363133544922,
+          "durationMs": 0.854,
+          "mainThread": false
+        },
+        {
+          "name": "V8.InstallOptimizedFunctions",
+          "tid": 6026,
+          "startMs": 6338.227133544922,
+          "durationMs": 0.038,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentFinalize",
+          "tid": 6026,
+          "startMs": 6338.227133544922,
+          "durationMs": 0.036,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 925.0000000001819,
+    "backgroundJitOverlapUs": 859.0000000003783
+  },
+  {
+    "file": "trace-m13-0-m15.log",
+    "loadBefore": [
+      1.26,
+      1.24,
+      2.56
+    ],
+    "loadAfter": [
+      1.32,
+      1.25,
+      2.55
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.191554999999994,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.12455899999997655,
+          "initialization": 0.5977189999999837,
+          "render": 1.3365369999999075,
+          "launch": 0.5268790000000081
+        },
+        "callbackPeaks": {
+          "request": 0.10594900000000962,
+          "render": 0.6016390000000911,
+          "edit/restart": 0.747737999999913,
+          "sample/restart": 0.18732999999997446,
+          "request/render": 0.6707880000000159,
+          "panic": 0.2676400000000285,
+          "replace": 0.33813899999995556,
+          "ordinary play": 2.191554999999994,
+          "newer request": 0.10766999999998461,
+          "cancel/restart": 0.03536000000008244,
+          "preparation/launch": 1.3365369999999075
+        },
+        "load": [
+          1.26,
+          1.24,
+          2.56
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.569937000000209,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.06392000000005282,
+          "initialization": 0.584378999999899,
+          "render": 1.569937000000209,
+          "launch": 0.524869000000308
+        },
+        "callbackPeaks": {
+          "request": 0.08739999999988868,
+          "render": 0.5939780000001065,
+          "edit/restart": 0.257808999999952,
+          "sample/restart": 0.05930999999986852,
+          "request/render": 0.6041589999999815,
+          "panic": 0.17589999999995598,
+          "replace": 0.3342600000000857,
+          "ordinary play": 0.583328000000165,
+          "newer request": 0.07729999999992287,
+          "cancel/restart": 0.02391999999986183,
+          "preparation/launch": 1.569937000000209
+        },
+        "load": [
+          1.26,
+          1.24,
+          2.56
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 0.9736280000001898,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.1338989999999285,
+          "initialization": 0.5983390000001236,
+          "render": 0.9736280000001898,
+          "launch": 0.5040490000001228
+        },
+        "callbackPeaks": {
+          "request": 0.12591999999995096,
+          "render": 0.6185179999997672,
+          "edit/restart": 0.28359999999975116,
+          "sample/restart": 0.06876899999997477,
+          "request/render": 0.6435989999999947,
+          "panic": 0.19497999999975946,
+          "replace": 0.3591400000000249,
+          "ordinary play": 0.5978690000001734,
+          "newer request": 0.10246999999981199,
+          "cancel/restart": 0.04142999999976382,
+          "preparation/launch": 0.9736280000001898
+        },
+        "load": [
+          1.26,
+          1.24,
+          2.56
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 0.9439480000000913,
+        "peakKind": "render, callback 1103, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.10833000000002357,
+          "initialization": 0.5981489999994665,
+          "render": 0.9439480000000913,
+          "launch": 0.5208290000000488
+        },
+        "callbackPeaks": {
+          "request": 0.10678999999981897,
+          "render": 0.6092889999999898,
+          "edit/restart": 0.2638790000000881,
+          "sample/restart": 0.06221000000005006,
+          "request/render": 0.6388790000000881,
+          "panic": 0.19572900000002846,
+          "replace": 0.34458899999935966,
+          "ordinary play": 0.5980589999999211,
+          "newer request": 0.09430999999949563,
+          "cancel/restart": 0.042859000000134984,
+          "preparation/launch": 0.9439480000000913
+        },
+        "load": [
+          1.32,
+          1.25,
+          2.55
+        ]
+      }
+    ],
+    "slowCallbackCount": 1,
+    "gcIntervalCount": 413,
+    "jitIntervalCount": 2016,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 549.746615,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2191.554999999994,
+      "cpuUs": 2178.1300000000047,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 13.424999999989268,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 6012,
+          "startMs": 549.7542390136718,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 6012,
+          "startMs": 549.7572390136719,
+          "durationMs": 0.002,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 6012,
+          "startMs": 549.7592390136718,
+          "durationMs": 0.0,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-m13-1-after.log",
+    "loadBefore": [
+      1.35,
+      1.26,
+      2.54
+    ],
+    "loadAfter": [
+      1.32,
+      1.25,
+      2.53
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 1.5702770000000328,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.21508000000005723,
+          "initialization": 0.5805889999999181,
+          "render": 1.330116999999973,
+          "launch": 0.5007689999999911
+        },
+        "callbackPeaks": {
+          "request": 0.15989000000001852,
+          "render": 0.5850880000000416,
+          "edit/restart": 1.4568869999999379,
+          "sample/restart": 0.25719900000001417,
+          "request/render": 0.6174290000000155,
+          "panic": 0.19551899999999023,
+          "replace": 0.316838999999959,
+          "ordinary play": 1.5702770000000328,
+          "newer request": 0.16236900000001242,
+          "cancel/restart": 0.042760000000043874,
+          "preparation/launch": 1.330116999999973
+        },
+        "load": [
+          1.35,
+          1.26,
+          2.54
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.5511469999999008,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.1703899999999976,
+          "initialization": 0.5690979999999399,
+          "render": 1.5511469999999008,
+          "launch": 0.509139000000232
+        },
+        "callbackPeaks": {
+          "request": 0.1378300000001218,
+          "render": 0.5774690000000646,
+          "edit/restart": 0.3198989999998503,
+          "sample/restart": 0.10377999999991516,
+          "request/render": 0.6006190000000515,
+          "panic": 0.1358900000000176,
+          "replace": 0.29930000000013024,
+          "ordinary play": 0.5683779999999388,
+          "newer request": 0.13422000000014123,
+          "cancel/restart": 0.03152000000000044,
+          "preparation/launch": 1.5511469999999008
+        },
+        "load": [
+          1.35,
+          1.26,
+          2.54
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.2474780000002283,
+        "peakKind": "render, callback 131, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.17855999999983396,
+          "initialization": 0.6106979999999567,
+          "render": 1.2474780000002283,
+          "launch": 0.4821590000001379
+        },
+        "callbackPeaks": {
+          "request": 0.1782100000000355,
+          "render": 0.5927280000000792,
+          "edit/restart": 0.361938999999893,
+          "sample/restart": 0.12241999999969266,
+          "request/render": 0.6315079999999398,
+          "panic": 0.1521299999999428,
+          "replace": 0.3274989999999889,
+          "ordinary play": 0.5844390000002022,
+          "newer request": 0.15974000000005617,
+          "cancel/restart": 0.04905000000007931,
+          "preparation/launch": 1.2474780000002283
+        },
+        "load": [
+          1.35,
+          1.26,
+          2.54
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.3989780000001701,
+        "peakKind": "render, callback 2932, rows 4->4",
+        "phasePeaks": {
+          "prefix": 0.15736000000015338,
+          "initialization": 0.5727390000001833,
+          "render": 1.3989780000001701,
+          "launch": 0.5128890000005413
+        },
+        "callbackPeaks": {
+          "request": 0.1540289999993547,
+          "render": 0.5858090000001539,
+          "edit/restart": 0.31910900000002584,
+          "sample/restart": 0.1062500000007276,
+          "request/render": 0.6161889999993946,
+          "panic": 0.1462599999995291,
+          "replace": 0.312949999999546,
+          "ordinary play": 0.5767089999999371,
+          "newer request": 0.1371099999996659,
+          "cancel/restart": 0.04208000000016909,
+          "preparation/launch": 1.3989780000001701
+        },
+        "load": [
+          1.32,
+          1.25,
+          2.53
+        ]
+      }
+    ],
+    "slowCallbackCount": 3,
+    "gcIntervalCount": 417,
+    "jitIntervalCount": 1681,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 6270.819581,
+      "sr": 96000,
+      "rows": 32,
+      "kind": "preparation/launch",
+      "callback": 2932,
+      "remaining": 4,
+      "afterRows": 4,
+      "wallUs": 1398.9780000001701,
+      "cpuUs": 490.7479999996722,
+      "voluntary": 0,
+      "involuntary": 2,
+      "minorFaults": 1,
+      "offCpuUs": 908.230000000498,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.MarkCandidatesForOptimization",
+          "tid": 6040,
+          "startMs": 6271.230269042969,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeCode",
+          "tid": 6040,
+          "startMs": 6271.246269042968,
+          "durationMs": 0.927,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentPrepare",
+          "tid": 6040,
+          "startMs": 6271.252269042969,
+          "durationMs": 0.92,
+          "mainThread": true
+        },
+        {
+          "name": "V8.TurbofanTask",
+          "tid": 6044,
+          "startMs": 6271.2692690429685,
+          "durationMs": 0.898,
+          "mainThread": false
+        },
+        {
+          "name": "V8.OptimizeBackground",
+          "tid": 6044,
+          "startMs": 6271.271269042969,
+          "durationMs": 0.893,
+          "mainThread": false
+        },
+        {
+          "name": "V8.InstallOptimizedFunctions",
+          "tid": 6040,
+          "startMs": 6272.174269042969,
+          "durationMs": 0.044,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentFinalize",
+          "tid": 6040,
+          "startMs": 6272.1752690429685,
+          "durationMs": 0.04,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 971.9999999997526,
+    "backgroundJitOverlapUs": 898.0000000001382
+  },
+  {
+    "file": "trace-m13-1-m15.log",
+    "loadBefore": [
+      1.32,
+      1.25,
+      2.53
+    ],
+    "loadAfter": [
+      1.27,
+      1.25,
+      2.52
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.267304999999965,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.12724000000002889,
+          "initialization": 0.5960890000000063,
+          "render": 1.3524770000000217,
+          "launch": 0.5273389999999836
+        },
+        "callbackPeaks": {
+          "request": 0.10388000000000375,
+          "render": 0.6033280000000332,
+          "edit/restart": 0.7764779999999973,
+          "sample/restart": 0.1938599999999724,
+          "request/render": 0.630888999999911,
+          "panic": 0.26094899999998233,
+          "replace": 0.3463290000000825,
+          "ordinary play": 2.267304999999965,
+          "newer request": 0.1073790000000372,
+          "cancel/restart": 0.03494999999998072,
+          "preparation/launch": 1.3524770000000217
+        },
+        "load": [
+          1.32,
+          1.25,
+          2.53
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.5802570000000742,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.0639099999998507,
+          "initialization": 0.5876889999999548,
+          "render": 1.5802570000000742,
+          "launch": 0.5251989999997022
+        },
+        "callbackPeaks": {
+          "request": 0.08619900000007874,
+          "render": 0.5947790000000168,
+          "edit/restart": 0.25408900000002177,
+          "sample/restart": 0.05858999999986736,
+          "request/render": 0.6073489999998856,
+          "panic": 0.17633999999998196,
+          "replace": 0.33575900000005277,
+          "ordinary play": 0.5957280000000083,
+          "newer request": 0.07654999999999745,
+          "cancel/restart": 0.026959999999917272,
+          "preparation/launch": 1.5802570000000742
+        },
+        "load": [
+          1.3,
+          1.25,
+          2.53
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.0338669999996455,
+        "peakKind": "request/render",
+        "phasePeaks": {
+          "prefix": 0.16792999999961467,
+          "initialization": 0.9110380000001896,
+          "render": 0.9425780000001396,
+          "launch": 0.5076790000002802
+        },
+        "callbackPeaks": {
+          "request": 0.2061799999996765,
+          "render": 0.9944080000000213,
+          "edit/restart": 0.5182890000000953,
+          "sample/restart": 0.11785999999983687,
+          "request/render": 1.0338669999996455,
+          "panic": 0.33253899999999703,
+          "replace": 0.6440290000000459,
+          "ordinary play": 0.9369980000001306,
+          "newer request": 0.14031999999997424,
+          "cancel/restart": 0.04165999999986525,
+          "preparation/launch": 0.9425780000001396
+        },
+        "load": [
+          1.3,
+          1.25,
+          2.53
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 0.9345680000005814,
+        "peakKind": "render, callback 7, rows 32->32",
+        "phasePeaks": {
+          "prefix": 0.06771000000026106,
+          "initialization": 0.5968490000004749,
+          "render": 0.9345680000005814,
+          "launch": 0.5206989999996949
+        },
+        "callbackPeaks": {
+          "request": 0.1184000000002925,
+          "render": 0.610037999999804,
+          "edit/restart": 0.26375000000007276,
+          "sample/restart": 0.06217900000046939,
+          "request/render": 0.6416790000002948,
+          "panic": 0.1974500000005719,
+          "replace": 0.3502889999999752,
+          "ordinary play": 0.6040579999998954,
+          "newer request": 0.09439000000020314,
+          "cancel/restart": 0.04156000000057247,
+          "preparation/launch": 0.9345680000005814
+        },
+        "load": [
+          1.27,
+          1.25,
+          2.52
+        ]
+      }
+    ],
+    "slowCallbackCount": 2,
+    "gcIntervalCount": 390,
+    "jitIntervalCount": 1391,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 558.533484,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2267.304999999965,
+      "cpuUs": 2255.2099999999627,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 12.095000000002074,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 6054,
+          "startMs": 558.5411359863281,
+          "durationMs": 0.019,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 6054,
+          "startMs": 558.5521359863282,
+          "durationMs": 0.004,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 6054,
+          "startMs": 558.5571359863281,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 19.000000000005457,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-m13-2-after.log",
+    "loadBefore": [
+      1.23,
+      1.24,
+      2.5
+    ],
+    "loadAfter": [
+      1.21,
+      1.23,
+      2.49
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 1.5662869999999884,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.20965000000001055,
+          "initialization": 0.5833589999999731,
+          "render": 1.311166999999955,
+          "launch": 0.5020690000000059
+        },
+        "callbackPeaks": {
+          "request": 0.15676999999993768,
+          "render": 0.5851979999999912,
+          "edit/restart": 1.4629070000000866,
+          "sample/restart": 0.2574000000000751,
+          "request/render": 0.6210780000000113,
+          "panic": 0.18734999999992397,
+          "replace": 0.3135389999999916,
+          "ordinary play": 1.5662869999999884,
+          "newer request": 0.170078999999987,
+          "cancel/restart": 0.04268999999999323,
+          "preparation/launch": 1.311166999999955
+        },
+        "load": [
+          1.23,
+          1.24,
+          2.5
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.4397670000000744,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.14628000000016073,
+          "initialization": 0.5753890000000865,
+          "render": 1.4397670000000744,
+          "launch": 0.5043789999999717
+        },
+        "callbackPeaks": {
+          "request": 0.135579000000007,
+          "render": 0.5681489999999485,
+          "edit/restart": 0.3179800000000341,
+          "sample/restart": 0.10450999999989108,
+          "request/render": 0.604959000000008,
+          "panic": 0.1353599999999915,
+          "replace": 0.30112899999994625,
+          "ordinary play": 0.5694289999999,
+          "newer request": 0.12401900000008936,
+          "cancel/restart": 0.03261000000020431,
+          "preparation/launch": 1.4397670000000744
+        },
+        "load": [
+          1.23,
+          1.24,
+          2.5
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.2122880000001715,
+        "peakKind": "render, callback 131, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.17021900000008827,
+          "initialization": 0.5835790000000998,
+          "render": 1.2122880000001715,
+          "launch": 0.4794789999996283
+        },
+        "callbackPeaks": {
+          "request": 0.17588000000023385,
+          "render": 0.587449000000106,
+          "edit/restart": 0.35783900000024005,
+          "sample/restart": 0.12105000000019572,
+          "request/render": 0.629888999999821,
+          "panic": 0.1514999999999418,
+          "replace": 0.32112999999981184,
+          "ordinary play": 0.5785789999999906,
+          "newer request": 0.156840000000102,
+          "cancel/restart": 0.04845000000022992,
+          "preparation/launch": 1.2122880000001715
+        },
+        "load": [
+          1.23,
+          1.24,
+          2.5
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.4216370000003735,
+        "peakKind": "render, callback 2932, rows 4->4",
+        "phasePeaks": {
+          "prefix": 0.1549700000005032,
+          "initialization": 0.5929089999999633,
+          "render": 1.4216370000003735,
+          "launch": 0.5038590000003751
+        },
+        "callbackPeaks": {
+          "request": 0.16573999999945954,
+          "render": 0.5888779999995677,
+          "edit/restart": 0.33820899999955145,
+          "sample/restart": 0.10689000000002125,
+          "request/render": 0.6306580000000395,
+          "panic": 0.1522500000000946,
+          "replace": 0.31857900000068184,
+          "ordinary play": 0.579888999999639,
+          "newer request": 0.14222900000004302,
+          "cancel/restart": 0.048240000000078,
+          "preparation/launch": 1.4216370000003735
+        },
+        "load": [
+          1.21,
+          1.23,
+          2.49
+        ]
+      }
+    ],
+    "slowCallbackCount": 2,
+    "gcIntervalCount": 418,
+    "jitIntervalCount": 1683,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 6264.019568,
+      "sr": 96000,
+      "rows": 32,
+      "kind": "preparation/launch",
+      "callback": 2932,
+      "remaining": 4,
+      "afterRows": 4,
+      "wallUs": 1421.6370000003735,
+      "cpuUs": 487.19799999985844,
+      "voluntary": 0,
+      "involuntary": 2,
+      "minorFaults": 1,
+      "offCpuUs": 934.4390000005151,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.MarkCandidatesForOptimization",
+          "tid": 6082,
+          "startMs": 6264.434299072265,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeCode",
+          "tid": 6082,
+          "startMs": 6264.446299072266,
+          "durationMs": 0.95,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentPrepare",
+          "tid": 6082,
+          "startMs": 6264.452299072265,
+          "durationMs": 0.943,
+          "mainThread": true
+        },
+        {
+          "name": "V8.TurbofanTask",
+          "tid": 6086,
+          "startMs": 6264.466299072265,
+          "durationMs": 0.925,
+          "mainThread": false
+        },
+        {
+          "name": "V8.OptimizeBackground",
+          "tid": 6086,
+          "startMs": 6264.468299072266,
+          "durationMs": 0.919,
+          "mainThread": false
+        },
+        {
+          "name": "V8.InstallOptimizedFunctions",
+          "tid": 6082,
+          "startMs": 6265.397299072266,
+          "durationMs": 0.045,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentFinalize",
+          "tid": 6082,
+          "startMs": 6265.398299072265,
+          "durationMs": 0.042,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 994.9059277341803,
+    "backgroundJitOverlapUs": 925.0000000001819
+  },
+  {
+    "file": "trace-m13-2-m15.log",
+    "loadBefore": [
+      1.27,
+      1.25,
+      2.52
+    ],
+    "loadAfter": [
+      1.25,
+      1.24,
+      2.51
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.179945000000089,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.12297000000000935,
+          "initialization": 0.5929790000000139,
+          "render": 1.3375169999999343,
+          "launch": 0.5265190000000075
+        },
+        "callbackPeaks": {
+          "request": 0.10046999999997297,
+          "render": 0.6033879999999954,
+          "edit/restart": 0.7499490000000151,
+          "sample/restart": 0.1957200000000512,
+          "request/render": 0.6354189999999562,
+          "panic": 0.2637090000000626,
+          "replace": 0.34651899999994384,
+          "ordinary play": 2.179945000000089,
+          "newer request": 0.10852999999997337,
+          "cancel/restart": 0.03489999999999327,
+          "preparation/launch": 1.3375169999999343
+        },
+        "load": [
+          1.27,
+          1.25,
+          2.52
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.5642469999997957,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.06384000000002743,
+          "initialization": 0.5790889999998399,
+          "render": 1.5642469999997957,
+          "launch": 0.5256489999997029
+        },
+        "callbackPeaks": {
+          "request": 0.08843000000001666,
+          "render": 0.5939089999999396,
+          "edit/restart": 0.26381900000001224,
+          "sample/restart": 0.05876999999986765,
+          "request/render": 0.605209000000059,
+          "panic": 0.17771899999979723,
+          "replace": 0.34657900000001973,
+          "ordinary play": 0.583859000000075,
+          "newer request": 0.0770390000000134,
+          "cancel/restart": 0.023570000000063374,
+          "preparation/launch": 1.5642469999997957
+        },
+        "load": [
+          1.27,
+          1.25,
+          2.52
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 0.9805379999997967,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.1297500000000582,
+          "initialization": 0.6074189999999362,
+          "render": 0.9805379999997967,
+          "launch": 0.5062290000000758
+        },
+        "callbackPeaks": {
+          "request": 0.11980999999968844,
+          "render": 0.6152790000001005,
+          "edit/restart": 0.2760490000000573,
+          "sample/restart": 0.0686200000000099,
+          "request/render": 0.6427590000002965,
+          "panic": 0.1957990000000791,
+          "replace": 0.36106900000004316,
+          "ordinary play": 0.6075089999999363,
+          "newer request": 0.10329000000001543,
+          "cancel/restart": 0.04147999999986496,
+          "preparation/launch": 0.9805379999997967
+        },
+        "load": [
+          1.25,
+          1.24,
+          2.51
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 0.9680590000007214,
+        "peakKind": "render, callback 1103, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.11265999999977794,
+          "initialization": 0.5990780000001905,
+          "render": 0.9680590000007214,
+          "launch": 0.5261090000003605
+        },
+        "callbackPeaks": {
+          "request": 0.1156700000001365,
+          "render": 0.6098489999994854,
+          "edit/restart": 0.27256000000033964,
+          "sample/restart": 0.062239999999292195,
+          "request/render": 0.6889689999998154,
+          "panic": 0.1955099999995582,
+          "replace": 0.35567900000023656,
+          "ordinary play": 0.5982379999995828,
+          "newer request": 0.09406999999919208,
+          "cancel/restart": 0.041269999999713036,
+          "preparation/launch": 0.9680590000007214
+        },
+        "load": [
+          1.25,
+          1.24,
+          2.51
+        ]
+      }
+    ],
+    "slowCallbackCount": 1,
+    "gcIntervalCount": 415,
+    "jitIntervalCount": 1930,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 548.736646,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2179.945000000089,
+      "cpuUs": 2176.7299999999814,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 3.215000000107466,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 6068,
+          "startMs": 548.7453000488281,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 6068,
+          "startMs": 548.7483000488281,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 6068,
+          "startMs": 548.7503000488281,
+          "durationMs": 0.0,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-m13-3-after.log",
+    "loadBefore": [
+      1.21,
+      1.23,
+      2.49
+    ],
+    "loadAfter": [
+      1.33,
+      1.26,
+      2.49
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 1.5654470000000629,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.21181000000001404,
+          "initialization": 0.5916189999999233,
+          "render": 1.2531380000000354,
+          "launch": 0.5028389999999945
+        },
+        "callbackPeaks": {
+          "request": 0.1563899999999876,
+          "render": 0.5932480000000169,
+          "edit/restart": 1.4490769999999884,
+          "sample/restart": 0.2550099999999702,
+          "request/render": 0.631509000000051,
+          "panic": 0.19198900000003505,
+          "replace": 0.31872899999996207,
+          "ordinary play": 1.5654470000000629,
+          "newer request": 0.1621189999999615,
+          "cancel/restart": 0.041840000000092914,
+          "preparation/launch": 1.2531380000000354
+        },
+        "load": [
+          1.21,
+          1.23,
+          2.49
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.4473780000000716,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.16678000000001703,
+          "initialization": 0.5685789999999997,
+          "render": 1.4473780000000716,
+          "launch": 0.5087789999997767
+        },
+        "callbackPeaks": {
+          "request": 0.21923000000015236,
+          "render": 0.5877980000000207,
+          "edit/restart": 0.33142899999984365,
+          "sample/restart": 0.10504999999989195,
+          "request/render": 0.6028580000001966,
+          "panic": 0.13596000000006825,
+          "replace": 0.3185889999999745,
+          "ordinary play": 0.579618999999866,
+          "newer request": 0.12602900000001682,
+          "cancel/restart": 0.03399999999987813,
+          "preparation/launch": 1.4473780000000716
+        },
+        "load": [
+          1.21,
+          1.23,
+          2.49
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.2564569999999549,
+        "peakKind": "render, callback 131, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.16075899999987087,
+          "initialization": 0.5800389999999425,
+          "render": 1.2564569999999549,
+          "launch": 0.4811590000003889
+        },
+        "callbackPeaks": {
+          "request": 0.1691200000000208,
+          "render": 0.5931490000002668,
+          "edit/restart": 0.34344899999996414,
+          "sample/restart": 0.11918000000014217,
+          "request/render": 0.6266989999999169,
+          "panic": 0.15184999999974025,
+          "replace": 0.3207999999999629,
+          "ordinary play": 0.589998999999807,
+          "newer request": 0.1598599999997532,
+          "cancel/restart": 0.04912000000012995,
+          "preparation/launch": 1.2564569999999549
+        },
+        "load": [
+          1.35,
+          1.26,
+          2.5
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.4448370000000068,
+        "peakKind": "render, callback 2932, rows 4->4",
+        "phasePeaks": {
+          "prefix": 0.15126000000054773,
+          "initialization": 0.5796389999995881,
+          "render": 1.4448370000000068,
+          "launch": 0.5065290000002278
+        },
+        "callbackPeaks": {
+          "request": 0.1744589999998425,
+          "render": 0.5910489999996571,
+          "edit/restart": 0.3365490000005593,
+          "sample/restart": 0.10707999999976892,
+          "request/render": 0.6283079999993788,
+          "panic": 0.15262999999958993,
+          "replace": 0.3282289999997374,
+          "ordinary play": 0.5846489999994446,
+          "newer request": 0.1420189999998911,
+          "cancel/restart": 0.04873999999927037,
+          "preparation/launch": 1.4448370000000068
+        },
+        "load": [
+          1.35,
+          1.26,
+          2.5
+        ]
+      }
+    ],
+    "slowCallbackCount": 3,
+    "gcIntervalCount": 394,
+    "jitIntervalCount": 1710,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 6297.387501,
+      "sr": 96000,
+      "rows": 32,
+      "kind": "preparation/launch",
+      "callback": 2932,
+      "remaining": 4,
+      "afterRows": 4,
+      "wallUs": 1444.8370000000068,
+      "cpuUs": 498.62900000065565,
+      "voluntary": 0,
+      "involuntary": 2,
+      "minorFaults": 1,
+      "offCpuUs": 946.2079999993512,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.MarkCandidatesForOptimization",
+          "tid": 6096,
+          "startMs": 6297.796917114258,
+          "durationMs": 0.0,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeCode",
+          "tid": 6096,
+          "startMs": 6297.810917114258,
+          "durationMs": 0.967,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentPrepare",
+          "tid": 6096,
+          "startMs": 6297.817917114257,
+          "durationMs": 0.96,
+          "mainThread": true
+        },
+        {
+          "name": "V8.TurbofanTask",
+          "tid": 6098,
+          "startMs": 6297.833917114258,
+          "durationMs": 0.939,
+          "mainThread": false
+        },
+        {
+          "name": "V8.OptimizeBackground",
+          "tid": 6098,
+          "startMs": 6297.836917114258,
+          "durationMs": 0.931,
+          "mainThread": false
+        },
+        {
+          "name": "V8.InstallOptimizedFunctions",
+          "tid": 6096,
+          "startMs": 6298.779917114258,
+          "durationMs": 0.053,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentFinalize",
+          "tid": 6096,
+          "startMs": 6298.780917114258,
+          "durationMs": 0.049,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 1019.4208857419653,
+    "backgroundJitOverlapUs": 939.0000000003056
+  },
+  {
+    "file": "trace-m13-3-m15.log",
+    "loadBefore": [
+      1.33,
+      1.26,
+      2.49
+    ],
+    "loadAfter": [
+      1.3,
+      1.25,
+      2.48
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.2195950000000266,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.12819899999999507,
+          "initialization": 0.5927790000000641,
+          "render": 1.358746999999994,
+          "launch": 0.5276689999999462
+        },
+        "callbackPeaks": {
+          "request": 0.10494999999991705,
+          "render": 0.6046479999999974,
+          "edit/restart": 0.7778990000000476,
+          "sample/restart": 0.1896790000000692,
+          "request/render": 0.6365389999999707,
+          "panic": 0.2596489999999676,
+          "replace": 0.34807899999998426,
+          "ordinary play": 2.2195950000000266,
+          "newer request": 0.11122000000000298,
+          "cancel/restart": 0.03508999999996831,
+          "preparation/launch": 1.358746999999994
+        },
+        "load": [
+          1.33,
+          1.26,
+          2.49
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.5703370000001087,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.06277000000000044,
+          "initialization": 0.5811290000001463,
+          "render": 1.5703370000001087,
+          "launch": 0.5256279999998696
+        },
+        "callbackPeaks": {
+          "request": 0.08767899999998008,
+          "render": 0.5924889999998868,
+          "edit/restart": 0.259949000000006,
+          "sample/restart": 0.057979999999815846,
+          "request/render": 0.6115589999999429,
+          "panic": 0.17671999999993204,
+          "replace": 0.336659999999938,
+          "ordinary play": 0.5865190000001803,
+          "newer request": 0.07704999999987194,
+          "cancel/restart": 0.024089999999887368,
+          "preparation/launch": 1.5703370000001087
+        },
+        "load": [
+          1.33,
+          1.26,
+          2.49
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 0.9940179999998691,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.12206900000001042,
+          "initialization": 0.5992989999999736,
+          "render": 0.9940179999998691,
+          "launch": 0.5074290000002293
+        },
+        "callbackPeaks": {
+          "request": 0.12502900000026784,
+          "render": 0.614379000000099,
+          "edit/restart": 0.28561900000022433,
+          "sample/restart": 0.06869000000006054,
+          "request/render": 0.6527289999999084,
+          "panic": 0.1987290000001849,
+          "replace": 0.37171900000021196,
+          "ordinary play": 0.6010489999998754,
+          "newer request": 0.10294999999996435,
+          "cancel/restart": 0.042339999999967404,
+          "preparation/launch": 0.9940179999998691
+        },
+        "load": [
+          1.33,
+          1.26,
+          2.49
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 0.9674279999999271,
+        "peakKind": "render, callback 1103, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.11186999999972613,
+          "initialization": 0.5934680000000299,
+          "render": 0.9674279999999271,
+          "launch": 0.5193189999999959
+        },
+        "callbackPeaks": {
+          "request": 0.10601000000042404,
+          "render": 0.5985890000001746,
+          "edit/restart": 0.25444900000002235,
+          "sample/restart": 0.06221999999979744,
+          "request/render": 0.6299490000001242,
+          "panic": 0.190270000000055,
+          "replace": 0.3381099999996877,
+          "ordinary play": 0.5948789999993096,
+          "newer request": 0.0880299999998897,
+          "cancel/restart": 0.03623000000061438,
+          "preparation/launch": 0.9674279999999271
+        },
+        "load": [
+          1.3,
+          1.25,
+          2.48
+        ]
+      }
+    ],
+    "slowCallbackCount": 1,
+    "gcIntervalCount": 415,
+    "jitIntervalCount": 1887,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 548.027323,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2219.5950000000266,
+      "cpuUs": 2215.4000000000233,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 4.195000000003347,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 6110,
+          "startMs": 548.034342163086,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 6110,
+          "startMs": 548.038342163086,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 6110,
+          "startMs": 548.039342163086,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  },
+  {
+    "file": "trace-m13-4-after.log",
+    "loadBefore": [
+      1.25,
+      1.24,
+      2.46
+    ],
+    "loadAfter": [
+      1.23,
+      1.24,
+      2.45
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 1.5859470000000329,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.22367900000006102,
+          "initialization": 0.5839989999999489,
+          "render": 1.3128869999999324,
+          "launch": 0.5001989999999523
+        },
+        "callbackPeaks": {
+          "request": 0.16796999999996842,
+          "render": 0.59054900000001,
+          "edit/restart": 1.4911870000000818,
+          "sample/restart": 0.25777900000002774,
+          "request/render": 0.6308689999999615,
+          "panic": 0.19108000000005632,
+          "replace": 0.3282800000000634,
+          "ordinary play": 1.5859470000000329,
+          "newer request": 0.16048000000000684,
+          "cancel/restart": 0.04168000000004213,
+          "preparation/launch": 1.3128869999999324
+        },
+        "load": [
+          1.25,
+          1.24,
+          2.46
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.4366670000001704,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.16186999999990803,
+          "initialization": 0.5666790000000219,
+          "render": 1.4366670000001704,
+          "launch": 0.5065689999996721
+        },
+        "callbackPeaks": {
+          "request": 0.13624000000004344,
+          "render": 0.5749989999999343,
+          "edit/restart": 0.32442999999989297,
+          "sample/restart": 0.10268900000005488,
+          "request/render": 0.5953689999998915,
+          "panic": 0.13456999999993968,
+          "replace": 0.3037689999998747,
+          "ordinary play": 0.5668989999999212,
+          "newer request": 0.12553000000002612,
+          "cancel/restart": 0.03125,
+          "preparation/launch": 1.4366670000001704
+        },
+        "load": [
+          1.25,
+          1.24,
+          2.46
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 1.3045170000000326,
+        "peakKind": "render, callback 131, rows 16->16",
+        "phasePeaks": {
+          "prefix": 0.18178999999963708,
+          "initialization": 0.5847089999997479,
+          "render": 1.3045170000000326,
+          "launch": 0.48286899999993693
+        },
+        "callbackPeaks": {
+          "request": 0.18265999999994165,
+          "render": 0.5962079999999332,
+          "edit/restart": 0.3575989999999365,
+          "sample/restart": 0.12100000000009459,
+          "request/render": 0.6321880000000419,
+          "panic": 0.16335000000026412,
+          "replace": 0.33177900000009686,
+          "ordinary play": 0.5851389999997991,
+          "newer request": 0.15548900000021604,
+          "cancel/restart": 0.0484599999999773,
+          "preparation/launch": 1.3045170000000326
+        },
+        "load": [
+          1.23,
+          1.24,
+          2.45
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 1.481156999999257,
+        "peakKind": "render, callback 2932, rows 4->4",
+        "phasePeaks": {
+          "prefix": 0.15833000000020547,
+          "initialization": 0.574029000000337,
+          "render": 1.481156999999257,
+          "launch": 0.5079590000004828
+        },
+        "callbackPeaks": {
+          "request": 0.17403899999953865,
+          "render": 0.5957489999991594,
+          "edit/restart": 0.3428890000004685,
+          "sample/restart": 0.10938999999962107,
+          "request/render": 0.618109000000004,
+          "panic": 0.14628999999968073,
+          "replace": 0.310579000000871,
+          "ordinary play": 0.5798789999998917,
+          "newer request": 0.13659999999981665,
+          "cancel/restart": 0.04197000000021944,
+          "preparation/launch": 1.481156999999257
+        },
+        "load": [
+          1.23,
+          1.24,
+          2.45
+        ]
+      }
+    ],
+    "slowCallbackCount": 3,
+    "gcIntervalCount": 394,
+    "jitIntervalCount": 1619,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 6281.88233,
+      "sr": 96000,
+      "rows": 32,
+      "kind": "preparation/launch",
+      "callback": 2932,
+      "remaining": 4,
+      "afterRows": 4,
+      "wallUs": 1481.156999999257,
+      "cpuUs": 517.8879999993369,
+      "voluntary": 0,
+      "involuntary": 2,
+      "minorFaults": 0,
+      "offCpuUs": 963.2689999999202,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.MarkCandidatesForOptimization",
+          "tid": 6138,
+          "startMs": 6282.291235961914,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeCode",
+          "tid": 6138,
+          "startMs": 6282.3112359619145,
+          "durationMs": 0.989,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentPrepare",
+          "tid": 6138,
+          "startMs": 6282.318235961914,
+          "durationMs": 0.982,
+          "mainThread": true
+        },
+        {
+          "name": "V8.TurbofanTask",
+          "tid": 6141,
+          "startMs": 6282.3382359619145,
+          "durationMs": 0.957,
+          "mainThread": false
+        },
+        {
+          "name": "V8.OptimizeBackground",
+          "tid": 6141,
+          "startMs": 6282.342235961914,
+          "durationMs": 0.949,
+          "mainThread": false
+        },
+        {
+          "name": "V8.InstallOptimizedFunctions",
+          "tid": 6138,
+          "startMs": 6283.302235961914,
+          "durationMs": 0.059,
+          "mainThread": true
+        },
+        {
+          "name": "V8.OptimizeConcurrentFinalize",
+          "tid": 6138,
+          "startMs": 6283.303235961914,
+          "durationMs": 0.056,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 1048.9999999999782,
+    "backgroundJitOverlapUs": 957.0000000003347
+  },
+  {
+    "file": "trace-m13-4-m15.log",
+    "loadBefore": [
+      1.3,
+      1.25,
+      2.48
+    ],
+    "loadAfter": [
+      1.25,
+      1.24,
+      2.46
+    ],
+    "preroll": [
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 16,
+        "calls": 420,
+        "preparationMs": 1117.3333333333333,
+        "peakMs": 2.2205659999999625,
+        "peakKind": "ordinary play",
+        "phasePeaks": {
+          "prefix": 0.13335000000006403,
+          "initialization": 0.5914290000000619,
+          "render": 1.3986170000000584,
+          "launch": 0.528269000000023
+        },
+        "callbackPeaks": {
+          "request": 0.12253999999995813,
+          "render": 0.6022590000000037,
+          "edit/restart": 0.8210790000000543,
+          "sample/restart": 0.19606899999996585,
+          "request/render": 0.6347389999999677,
+          "panic": 0.26445000000001073,
+          "replace": 0.36293000000000575,
+          "ordinary play": 2.2205659999999625,
+          "newer request": 0.10865999999998621,
+          "cancel/restart": 0.035849999999982174,
+          "preparation/launch": 1.3986170000000584
+        },
+        "load": [
+          1.3,
+          1.25,
+          2.48
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 48000,
+        "rows": 32,
+        "calls": 822,
+        "preparationMs": 2189.3333333333335,
+        "peakMs": 1.593087000000196,
+        "peakKind": "render, callback 502, rows 14->14",
+        "phasePeaks": {
+          "prefix": 0.0654500000000553,
+          "initialization": 0.5769179999999778,
+          "render": 1.593087000000196,
+          "launch": 0.5263490000002093
+        },
+        "callbackPeaks": {
+          "request": 0.08969999999999345,
+          "render": 0.5907790000001114,
+          "edit/restart": 0.2470290000001114,
+          "sample/restart": 0.05776000000014392,
+          "request/render": 0.6042990000000827,
+          "panic": 0.17586000000005697,
+          "replace": 0.32502999999996973,
+          "ordinary play": 0.5914889999999104,
+          "newer request": 0.07724999999982174,
+          "cancel/restart": 0.025660000000016225,
+          "preparation/launch": 1.593087000000196
+        },
+        "load": [
+          1.27,
+          1.25,
+          2.47
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 16,
+        "calls": 1610,
+        "preparationMs": 2145.3333333333335,
+        "peakMs": 0.9883680000002641,
+        "peakKind": "render, callback 1103, rows 6->6",
+        "phasePeaks": {
+          "prefix": 0.12690999999995256,
+          "initialization": 0.5999289999999746,
+          "render": 0.9883680000002641,
+          "launch": 0.509469000000081
+        },
+        "callbackPeaks": {
+          "request": 0.12118000000009488,
+          "render": 0.6056179999995948,
+          "edit/restart": 0.27258000000028915,
+          "sample/restart": 0.06888000000026295,
+          "request/render": 0.6429579999999078,
+          "panic": 0.2060100000003331,
+          "replace": 0.34687899999971705,
+          "ordinary play": 0.6058179999999993,
+          "newer request": 0.10293999999976222,
+          "cancel/restart": 0.042300000000068394,
+          "preparation/launch": 0.9883680000002641
+        },
+        "load": [
+          1.27,
+          1.25,
+          2.47
+        ]
+      },
+      {
+        "family": "preroll",
+        "on": 0,
+        "sr": 96000,
+        "rows": 32,
+        "calls": 3217,
+        "preparationMs": 4288,
+        "peakMs": 0.9459880000003977,
+        "peakKind": "render, callback 1103, rows 22->22",
+        "phasePeaks": {
+          "prefix": 0.1175199999997858,
+          "initialization": 0.5994380000001911,
+          "render": 0.9459880000003977,
+          "launch": 0.5225890000001527
+        },
+        "callbackPeaks": {
+          "request": 0.11860000000069704,
+          "render": 0.6114779999998063,
+          "edit/restart": 0.2714900000000853,
+          "sample/restart": 0.06266899999991438,
+          "request/render": 0.6402190000007977,
+          "panic": 0.19637000000057014,
+          "replace": 0.36140900000009424,
+          "ordinary play": 0.6006980000001931,
+          "newer request": 0.09403999999994994,
+          "cancel/restart": 0.04179999999996653,
+          "preparation/launch": 0.9459880000003977
+        },
+        "load": [
+          1.25,
+          1.24,
+          2.46
+        ]
+      }
+    ],
+    "slowCallbackCount": 1,
+    "gcIntervalCount": 389,
+    "jitIntervalCount": 1844,
+    "worstCallback": {
+      "diagnostic": "slow-callback",
+      "startMs": 550.887419,
+      "sr": 48000,
+      "rows": 16,
+      "kind": "ordinary play",
+      "callback": 1,
+      "remaining": 16,
+      "afterRows": 0,
+      "wallUs": 2220.5659999999625,
+      "cpuUs": 2216.320000000065,
+      "voluntary": 0,
+      "involuntary": 0,
+      "minorFaults": 4,
+      "offCpuUs": 4.245999999897322,
+      "gcOverlaps": [],
+      "jitOverlaps": [
+        {
+          "name": "V8.CompileCode",
+          "tid": 6124,
+          "startMs": 550.8954460449219,
+          "durationMs": 0.006,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnition",
+          "tid": 6124,
+          "startMs": 550.8994460449219,
+          "durationMs": 0.001,
+          "mainThread": true
+        },
+        {
+          "name": "V8.CompileIgnitionFinalization",
+          "tid": 6124,
+          "startMs": 550.9004460449219,
+          "durationMs": 0.001,
+          "mainThread": true
+        }
+      ]
+    },
+    "gcOverlapUs": 0.0,
+    "mainJitOverlapUs": 5.999999999971806,
+    "backgroundJitOverlapUs": 0.0
+  }
+]

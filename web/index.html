@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="tovera">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Dubtracker</title>
+    <!-- Paint the theme's background before the stylesheet and the app load, so that a reload does
+         not flash white. The theme comes from the same localStorage key that main.ts uses. -->
+    <script>
+      try {
+        const theme = localStorage.getItem("dubtracker.theme");
+        if (theme === "dub" || theme === "tovera") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <style>
+      html, body { margin: 0; background: #020202; }
+      html[data-theme="dub"], html[data-theme="dub"] body { background: #0b1114; }
+    </style>
+  </head>
+  <body>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

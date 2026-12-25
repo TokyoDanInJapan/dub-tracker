@@ -1,0 +1,5 @@
+f13a140d688ea9d086a43e0b4418f85d530ae96fb7dbd83e54a554a301c2f267  tests/fixtures/m10/deep-station.dubt
+7f5ae89a7c6cab49690c8d68b1524b29c78116749f37072de486f0a7c8ae9991  tests/fixtures/m10/low-drift.dubt
+a6ecf5535e5300a7f9846c580dc1e93b0a030dcf0c6536ed242581dd814d018c  tests/fixtures/m10/undertow.dubt
+e27a73eab1fe5a9328aa5bd71f6fe364addbfc4bc3227ba4bc8cc482a53359a5  tests/fixtures/m10/v8-lfo-lanes.dubt
+ecd64d8c67171529b851da6a148d84fa701dc36cd35dd5f07297d2eae957c9ec  tests/fixtures/m10/v8-lfo-lanes.f32le

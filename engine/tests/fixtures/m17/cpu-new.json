@@ -1,0 +1,502 @@
+[
+  {
+    "pair": 0,
+    "kind": "eqQ-default",
+    "build": "m16",
+    "meanUs": 945.7860600000002,
+    "peakUs": 1512.224999999944,
+    "before": "15:56:57 up 11 days,  8:32,  4 users,  load average: 7.70, 8.38, 9.37",
+    "after": "15:56:58 up 11 days,  8:32,  4 users,  load average: 7.70, 8.38, 9.37",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "eqQ-default",
+    "build": "m17",
+    "meanUs": 936.7872780000009,
+    "peakUs": 1934.3330000001515,
+    "before": "15:56:58 up 11 days,  8:32,  4 users,  load average: 7.70, 8.38, 9.37",
+    "after": "15:56:59 up 11 days,  8:32,  4 users,  load average: 7.70, 8.38, 9.37",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "eqQ-4",
+    "build": "m16",
+    "meanUs": 970.4624789999943,
+    "peakUs": 2030.44299999965,
+    "before": "15:56:59 up 11 days,  8:32,  4 users,  load average: 7.70, 8.38, 9.37",
+    "after": "15:57:00 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "eqQ-4",
+    "build": "m17",
+    "meanUs": 940.2005879999947,
+    "peakUs": 2098.211999999876,
+    "before": "15:57:00 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "after": "15:57:01 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "eqQ-ramp",
+    "build": "m16",
+    "meanUs": 935.8348059999953,
+    "peakUs": 2240.9920000000056,
+    "before": "15:57:01 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "after": "15:57:02 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "eqQ-ramp",
+    "build": "m17",
+    "meanUs": 926.5148420000132,
+    "peakUs": 3273.7690000003568,
+    "before": "15:57:02 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "after": "15:57:03 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "toneDecay-0",
+    "build": "m16",
+    "meanUs": 620.861767999987,
+    "peakUs": 1028.1560000003083,
+    "before": "15:57:03 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "after": "15:57:04 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "toneDecay-0",
+    "build": "m17",
+    "meanUs": 625.1488440000012,
+    "peakUs": 935.6970000008005,
+    "before": "15:57:04 up 11 days,  8:32,  4 users,  load average: 7.41, 8.30, 9.34",
+    "after": "15:57:05 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "toneDecay-0.08",
+    "build": "m16",
+    "meanUs": 623.1549029999942,
+    "peakUs": 941.2769999999,
+    "before": "15:57:05 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "after": "15:57:05 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 0,
+    "kind": "toneDecay-0.08",
+    "build": "m17",
+    "meanUs": 672.8467580000088,
+    "peakUs": 1010.2270000006683,
+    "before": "15:57:05 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "after": "15:57:06 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "eqQ-default",
+    "build": "m17",
+    "meanUs": 940.6285129999906,
+    "peakUs": 1212.1659999993426,
+    "before": "15:57:06 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "after": "15:57:07 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "eqQ-default",
+    "build": "m16",
+    "meanUs": 937.8132640000276,
+    "peakUs": 1231.854999999996,
+    "before": "15:57:07 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "after": "15:57:08 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "eqQ-4",
+    "build": "m17",
+    "meanUs": 958.9164229999642,
+    "peakUs": 1236.2749999992957,
+    "before": "15:57:08 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "after": "15:57:09 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "eqQ-4",
+    "build": "m16",
+    "meanUs": 936.2247239999524,
+    "peakUs": 1213.716000000204,
+    "before": "15:57:09 up 11 days,  8:32,  4 users,  load average: 7.05, 8.21, 9.31",
+    "after": "15:57:10 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "eqQ-ramp",
+    "build": "m17",
+    "meanUs": 993.7450849999859,
+    "peakUs": 2048.862999999983,
+    "before": "15:57:10 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "after": "15:57:11 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "eqQ-ramp",
+    "build": "m16",
+    "meanUs": 939.063740000016,
+    "peakUs": 1263.4560000005877,
+    "before": "15:57:11 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "after": "15:57:12 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "toneDecay-0",
+    "build": "m17",
+    "meanUs": 734.577392999965,
+    "peakUs": 984.2070000013337,
+    "before": "15:57:12 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "after": "15:57:13 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "toneDecay-0",
+    "build": "m16",
+    "meanUs": 685.7519150000771,
+    "peakUs": 979.7470000012254,
+    "before": "15:57:13 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "after": "15:57:14 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "toneDecay-0.08",
+    "build": "m17",
+    "meanUs": 701.7362510000057,
+    "peakUs": 987.5270000011369,
+    "before": "15:57:14 up 11 days,  8:32,  4 users,  load average: 6.73, 8.13, 9.27",
+    "after": "15:57:15 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 1,
+    "kind": "toneDecay-0.08",
+    "build": "m16",
+    "meanUs": 656.394782000003,
+    "peakUs": 956.966999998258,
+    "before": "15:57:15 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "after": "15:57:16 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "eqQ-default",
+    "build": "m16",
+    "meanUs": 942.7575069999657,
+    "peakUs": 1242.5860000003013,
+    "before": "15:57:16 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "after": "15:57:17 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "eqQ-default",
+    "build": "m17",
+    "meanUs": 891.6913289999466,
+    "peakUs": 1227.12600000159,
+    "before": "15:57:17 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "after": "15:57:18 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "eqQ-4",
+    "build": "m16",
+    "meanUs": 889.9519180000134,
+    "peakUs": 1228.0859999991662,
+    "before": "15:57:18 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "after": "15:57:19 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "eqQ-4",
+    "build": "m17",
+    "meanUs": 908.2912269999724,
+    "peakUs": 1232.3859999996785,
+    "before": "15:57:19 up 11 days,  8:32,  4 users,  load average: 6.67, 8.09, 9.26",
+    "after": "15:57:20 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "eqQ-ramp",
+    "build": "m16",
+    "meanUs": 885.9909369999805,
+    "peakUs": 1243.0549999990035,
+    "before": "15:57:20 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "after": "15:57:21 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "eqQ-ramp",
+    "build": "m17",
+    "meanUs": 930.487551999995,
+    "peakUs": 2585.7409999989613,
+    "before": "15:57:21 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "after": "15:57:22 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "toneDecay-0",
+    "build": "m16",
+    "meanUs": 644.0326060000189,
+    "peakUs": 982.017000002088,
+    "before": "15:57:22 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "after": "15:57:22 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "toneDecay-0",
+    "build": "m17",
+    "meanUs": 682.8056719999404,
+    "peakUs": 14077.780999999959,
+    "before": "15:57:22 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "after": "15:57:23 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "toneDecay-0.08",
+    "build": "m16",
+    "meanUs": 668.0643069999642,
+    "peakUs": 912.4170000031882,
+    "before": "15:57:23 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "after": "15:57:24 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "occupancy": 8224
+  },
+  {
+    "pair": 2,
+    "kind": "toneDecay-0.08",
+    "build": "m17",
+    "meanUs": 728.6466260000198,
+    "peakUs": 1011.5069999992556,
+    "before": "15:57:24 up 11 days,  8:32,  4 users,  load average: 7.50, 8.24, 9.30",
+    "after": "15:57:25 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "eqQ-default",
+    "build": "m17",
+    "meanUs": 935.7320239999899,
+    "peakUs": 1203.4260000000359,
+    "before": "15:57:25 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "after": "15:57:26 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "eqQ-default",
+    "build": "m16",
+    "meanUs": 929.9665269999277,
+    "peakUs": 1200.2959999990708,
+    "before": "15:57:26 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "after": "15:57:27 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "eqQ-4",
+    "build": "m17",
+    "meanUs": 936.1595179999713,
+    "peakUs": 1204.1759999992792,
+    "before": "15:57:27 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "after": "15:57:28 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "eqQ-4",
+    "build": "m16",
+    "meanUs": 934.3691660000259,
+    "peakUs": 1195.185999997193,
+    "before": "15:57:28 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "after": "15:57:29 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "eqQ-ramp",
+    "build": "m17",
+    "meanUs": 972.691054999992,
+    "peakUs": 2533.2019999987097,
+    "before": "15:57:29 up 11 days,  8:32,  4 users,  load average: 7.54, 8.24, 9.29",
+    "after": "15:57:30 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "eqQ-ramp",
+    "build": "m16",
+    "meanUs": 931.3856519999608,
+    "peakUs": 1181.1260000031325,
+    "before": "15:57:30 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "after": "15:57:31 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "toneDecay-0",
+    "build": "m17",
+    "meanUs": 671.3712370001012,
+    "peakUs": 970.2170000018668,
+    "before": "15:57:31 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "after": "15:57:32 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "toneDecay-0",
+    "build": "m16",
+    "meanUs": 661.0223339999866,
+    "peakUs": 916.8070000014268,
+    "before": "15:57:32 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "after": "15:57:32 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "toneDecay-0.08",
+    "build": "m17",
+    "meanUs": 715.0063599999994,
+    "peakUs": 966.216999993776,
+    "before": "15:57:32 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "after": "15:57:33 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 3,
+    "kind": "toneDecay-0.08",
+    "build": "m16",
+    "meanUs": 664.1405360000354,
+    "peakUs": 914.4359999991138,
+    "before": "15:57:33 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "after": "15:57:34 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "eqQ-default",
+    "build": "m16",
+    "meanUs": 927.4300249997541,
+    "peakUs": 1207.776000002923,
+    "before": "15:57:34 up 11 days,  8:32,  4 users,  load average: 7.17, 8.15, 9.26",
+    "after": "15:57:35 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "eqQ-default",
+    "build": "m17",
+    "meanUs": 937.4695320000901,
+    "peakUs": 1193.5059999959776,
+    "before": "15:57:35 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "after": "15:57:36 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "eqQ-4",
+    "build": "m16",
+    "meanUs": 937.9642629999144,
+    "peakUs": 1195.9760000027018,
+    "before": "15:57:36 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "after": "15:57:37 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "eqQ-4",
+    "build": "m17",
+    "meanUs": 944.7074130000692,
+    "peakUs": 1210.345999999845,
+    "before": "15:57:37 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "after": "15:57:38 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "eqQ-ramp",
+    "build": "m16",
+    "meanUs": 941.2766070000798,
+    "peakUs": 1193.5560000056284,
+    "before": "15:57:38 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "after": "15:57:39 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "eqQ-ramp",
+    "build": "m17",
+    "meanUs": 1030.9323790000635,
+    "peakUs": 1983.8830000007874,
+    "before": "15:57:39 up 11 days,  8:32,  4 users,  load average: 7.32, 8.16, 9.26",
+    "after": "15:57:40 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "toneDecay-0",
+    "build": "m16",
+    "meanUs": 668.0029749999158,
+    "peakUs": 915.3470000019297,
+    "before": "15:57:40 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "after": "15:57:41 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "toneDecay-0",
+    "build": "m17",
+    "meanUs": 674.7370330000558,
+    "peakUs": 941.7570000005071,
+    "before": "15:57:41 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "after": "15:57:42 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "toneDecay-0.08",
+    "build": "m16",
+    "meanUs": 665.3207980001462,
+    "peakUs": 926.9169999970472,
+    "before": "15:57:42 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "after": "15:57:43 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "occupancy": 8224
+  },
+  {
+    "pair": 4,
+    "kind": "toneDecay-0.08",
+    "build": "m17",
+    "meanUs": 719.1880819997314,
+    "peakUs": 961.9170000005397,
+    "before": "15:57:43 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "after": "15:57:43 up 11 days,  8:32,  4 users,  load average: 8.26, 8.34, 9.31",
+    "occupancy": 8224
+  }
+]
