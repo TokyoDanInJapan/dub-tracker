@@ -16,3 +16,7 @@ The five demos are now Slack Water, Glass Meridian, Last Platform, Cold Relay an
 - **Tests:** `web/src/model/testSong.ts` is Deep Station, for the tests only.
 - **Factory presets:** the 142 presets that came from the old demos are now data in `web/src/model/factoryPresets.ts`, with the same ids, names and params.
 - **Engine tests:** most read their fixtures from `engine/tests/fixtures/`, and do not need the old demos. `m16_compat` to `m19_compat`, and one test in `engine_m17_tests.rs`, read inputs from `$TMPDIR` that were made on one machine from earlier versions of this repository, so they fail where those files are missing. The scripts that made them (`m15-inputs.ts` and `*-freeze-inputs.mjs`) load the old demos through `demos.ts`. They no longer run on the current tree, and need the versions from before the history was replaced on 26 December 2026.
+
+### 41.3 Five more demos (27 December 2026)
+
+The picker also has Iron Tide, Far Carrier, Copper Rain, North Signal and Paper Moons, from 126 to 136 BPM. They work in the same way as the first five: a module in `tracks/`, hashes in `tracks/samples/` and a set of 4 to 17 MB in `web/public/demos/`. The header of each module describes its form and parts.

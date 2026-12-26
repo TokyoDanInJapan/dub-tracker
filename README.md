@@ -30,7 +30,7 @@ modelling a track on a recording needs these. See `tools/analysis/README.md`, th
 `track-from-reference` skill in `.claude/skills/`, and the `track-from-reference` workflow in
 `.claude/workflows/`.
 
-The app opens with an empty song. To hear one, open the **Song** tab, choose a demo and press Space. Each demo is a set of 15 to 22 MB, and the app fetches it when you choose it. The **Keys** tab lists every shortcut.
+The app opens with an empty song. To hear one, open the **Song** tab, choose a demo and press Space. Each demo is a set of 4 to 22 MB, and the app fetches it when you choose it. The **Keys** tab lists every shortcut.
 
 ## Commands
 

@@ -276,6 +276,16 @@ export const JA_PANELS: Record<string, string> = {
     "174 BPM、Fマイナー。乾いたドラムの上で弦楽オーケストラがひとつのコードを保ち、その下でベースが動く。",
   "174 BPM in B flat minor. A chamber group in half time that opens into a two-step after 96 bars.":
     "174 BPM、B♭マイナー。ハーフタイムの室内楽が、96小節を過ぎて2ステップへ開ける。",
+  "128 BPM in E minor. Struck iron plates, a gong and a prepared string, whose ringing is the harmony and grows into one long chord.":
+    "128 BPM、Eマイナー。鉄板、ゴング、プリペアドピアノの弦を打ち、その余韻がハーモニーとなって、やがてひとつの長いコードに溶け合う。",
+  "136 BPM in A phrygian. One open note moves a 16th later every 16 bars against a kick that never moves.":
+    "136 BPM、Aフリジアン。動かないキックに対して、開いたひとつの音が16小節ごとに16分音符ずつ遅れていく。",
+  "126 BPM in D minor. A thumb piano riff in five against four grows from dry drops to a downpour, and back.":
+    "126 BPM、Dマイナー。5対4で刻む親指ピアノのリフが、乾いたしずくから土砂降りへと育ち、またしずくに戻る。",
+  "131 BPM in F sharp minor. A narrow resonance walks over the overtones of one low, held voice, with bowed glass and slow pads.":
+    "131 BPM、F♯マイナー。低く伸びるひとつの声の倍音の上を細いレゾナンスが歩き、こすったグラスとゆったりしたパッドが重なる。",
+  "130 BPM in B flat minor. Wide chords lose their notes one by one, plucked away by a harp with paper between its strings.":
+    "130 BPM、B♭マイナー。広いコードの音が、弦に紙をはさんだハープにはじかれて、ひとつずつ消えていく。",
   "Fetching {name}…": "{name} を取得中…",
   // Param labels: contract keys as ui/dom.ts paramName() spells them.
   "master gain": "マスターゲイン",
