@@ -51,7 +51,7 @@ The app is a static site, so it needs no server and no environment variables. `v
 1. In Vercel, choose **Add New**, then **Project**, and import this repository.
 2. Keep the settings as they are, and choose **Deploy**.
 
-Vercel then deploys `main` to production after each push, and gives every other branch a preview address.
+Vercel then deploys `main` to production after each push. Other branches get no preview, because `vercel.json` turns previews off.
 
 Import the repository rather than deploy with `vercel` from your machine. The demo sets come to about 140 MB, and the Hobby plan limits a command-line upload to 100 MB.
 
