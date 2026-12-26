@@ -348,6 +348,31 @@ try {
   console.log("grid: headers moved", (x0 - x1).toFixed(0), "px, cursor", cursorAfter.ch, cursorAfter.row, "zoom", zoomed, "after fit", fitted, "row after wheel", rowAfterWheel);
   if (!(x0 - x1 > 100) || cursorAfter.ch !== 0 || cursorAfter.row !== 10 || !zoomed || fitted !== null || !(rowAfterWheel > 10)) { console.error("FAIL: grid scroll and zoom"); failed = true; }
 
+  // The getting-started checklist: each "Show me" has a real effect on an empty song. A new page has empty storage.
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1600, height: 900 } });
+    const tour = await ctx.newPage();
+    await tour.goto(`http://localhost:${port}/`);
+    const showMe = (i: number) => tour.locator(".checklist li").nth(i).locator("button").click();
+    const ticked = (i: number) => tour.locator(".checklist li").nth(i).and(tour.locator(".done")).waitFor({ timeout: 15_000 });
+    try {
+      for (const i of [0, 1, 2]) { await showMe(i); await ticked(i); }
+      const kept = await tour.evaluate(() => { const a = (window as any).app; return { notes: a.pattern.cells.filter((c: any) => c.note).length, playing: !!a.status?.playing }; });
+      await showMe(3);
+      const knob = (await tour.locator(".panel .g-handle").first().boundingBox())!;
+      await tour.mouse.move(knob.x + 4, knob.y + 4);
+      await tour.mouse.down();
+      await tour.mouse.move(knob.x + 30, knob.y + 30, { steps: 4 });
+      await tour.mouse.up();
+      await ticked(3);
+      await showMe(4);
+      await tour.locator(".panel .demo-picker.pointed").waitFor({ timeout: 5_000 });
+      console.log("checklist", kept);
+      if (!kept.notes || !kept.playing) { console.error("FAIL: checklist"); failed = true; }
+    } catch (e) { console.error("FAIL: checklist", String(e)); failed = true; }
+    await ctx.close();
+  }
+
   // Demo picker: load Slack Water, with its samples, from the Song panel, then undo back to the song before it.
   const nameBefore = await page.evaluate(() => (window as any).app.song.name);
   await openPanel("Song");

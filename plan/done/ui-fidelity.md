@@ -103,6 +103,7 @@ computed from the params, not from the engine.
   the song plays and the page is visible, and a stereo meter with a dB scale and peak hold.
 - **First-run checklist:** play a demo, pick a channel, shape its sound, generate a pattern, accept
   it. Each step ticks itself. It can be dismissed and comes back from Settings.
+  Changed on 27 December 2026, because the app now opens with an empty song and the old steps played nothing. The steps are now: make a beat (`web/src/gen/firstBeat.ts` writes ghosts for the starter song's sounds), play it, keep the ghosts, shape a sound while it plays, and hear a finished song. "Play it" ticks only when a channel sounds.
 
 ### 36.7 Checks
 

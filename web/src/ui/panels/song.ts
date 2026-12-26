@@ -122,7 +122,7 @@ function prerollPicker(app: App): HTMLElement {
 }
 
 function demoPicker(app: App, state: HTMLElement): HTMLElement {
-  const sel = h("select", { class: "pselect", title: t("Load a demo song. Undo brings your song back.") },
+  const sel = h("select", { class: "pselect demo-picker", title: t("Load a demo song. Undo brings your song back.") },
     h("option", { value: "" }, t("load demo…")),
     ...DEMOS.map((d) => h("option", { value: d.key, title: t(d.description) }, d.name)));
   sel.addEventListener("change", async () => {
