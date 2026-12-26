@@ -9,3 +9,5 @@ input/
 __pycache__/
 *.f32
 tracks/out/
+
+.vercel/

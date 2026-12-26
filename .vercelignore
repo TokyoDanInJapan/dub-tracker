@@ -1,0 +1,16 @@
+# What a deployment does not need. This also keeps local files, such as recordings and unfinished tracks, off Vercel when
+# somebody deploys from their own machine with the CLI.
+/input
+/tracks
+/plan
+/dist
+/engine/target
+/engine/tests
+/web/public/engine.wasm
+.claude
+node_modules
+__pycache__
+.env*
+*.wav
+*.m4a
+*.f32

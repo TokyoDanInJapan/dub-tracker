@@ -44,6 +44,17 @@ The app opens with an empty song. To hear one, open the **Song** tab, choose a d
 | `node tools/smoke.ts` | Browser smoke test of the production build (needs `npm run build`) |
 | `npm run gen` | Regenerate `engine/src/contract.rs` and `web/src/contract.gen.ts` |
 
+## Deploy to Vercel
+
+The app is a static site, so it needs no server and no environment variables. `vercel.json` holds the settings, and `scripts/vercel-build.sh` installs Rust on Vercel's build machine before the normal build.
+
+1. In Vercel, choose **Add New**, then **Project**, and import this repository.
+2. Keep the settings as they are, and choose **Deploy**.
+
+Vercel then deploys `main` to production after each push, and gives every other branch a preview address.
+
+Import the repository rather than deploy with `vercel` from your machine. The demo sets come to about 140 MB, and the Hobby plan limits a command-line upload to 100 MB.
+
 ## How it fits together
 
 - `spec/contract.json` is the single source of truth for the engine interface: the binary
