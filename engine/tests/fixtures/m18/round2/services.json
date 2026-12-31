@@ -1,0 +1,706 @@
+[
+  {
+    "label": "service/48000/1/same-type",
+    "kind": "service",
+    "meanUs": 140.37740000000153,
+    "peaks": {
+      "r1": 278.5790000000077,
+      "r2": 188.46899999999778
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9487915644411323,
+    "pairedMeanRatio": 0.9673155270385837,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/1/type-edit",
+    "kind": "service",
+    "meanUs": 137.63352000000384,
+    "peaks": {
+      "r1": 232.68899999993664,
+      "r2": 193.57899999999972
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9596506156778083,
+    "pairedMeanRatio": 0.9206029521240232,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/1/invalid-final",
+    "kind": "service",
+    "meanUs": 122.16615000000053,
+    "peaks": {
+      "r1": 163.80999999989854,
+      "r2": 164.3900000000258
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9902631416782092,
+    "pairedMeanRatio": 0.9993512207177715,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/1/maximum-small-maximum",
+    "kind": "service",
+    "meanUs": 153.73291000000563,
+    "peaks": {
+      "r1": 220.76900000001842,
+      "r2": 216.57900000013797
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9834373988254794,
+    "pairedMeanRatio": 0.9852090070482996,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/16/same-type",
+    "kind": "service",
+    "meanUs": 582.0899499999902,
+    "peaks": {
+      "r1": 835.2780000000166,
+      "r2": 791.7989999998554
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9786798805506988,
+    "pairedMeanRatio": 0.9730624460695205,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/16/type-edit",
+    "kind": "service",
+    "meanUs": 637.3702199999975,
+    "peaks": {
+      "r1": 1079.287000000022,
+      "r2": 866.2580000000162
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 1.0009794125388525,
+    "pairedMeanRatio": 0.9699633925955671,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/16/invalid-final",
+    "kind": "service",
+    "meanUs": 510.680139999995,
+    "peaks": {
+      "r1": 691.2879999999859,
+      "r2": 686.2489999998616
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9927107081272575,
+    "pairedMeanRatio": 0.9822852302470783,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/16/maximum-small-maximum",
+    "kind": "service",
+    "meanUs": 798.1254899999885,
+    "peaks": {
+      "r1": 851.2489999998252,
+      "r2": 895.4690000000483
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 1.0494439466734664,
+    "pairedMeanRatio": 1.3543151054710114,
+    "pairedTotalRatio": null,
+    "load": "7.21\u20137.21"
+  },
+  {
+    "label": "service/48000/64/same-type",
+    "kind": "service",
+    "meanUs": 1591.534079999974,
+    "peaks": {
+      "r1": 1999.61600000006,
+      "r2": 2092.985999999655
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9840247959216527,
+    "pairedMeanRatio": 0.9932504285686986,
+    "pairedTotalRatio": null,
+    "load": "7.03\u20137.21"
+  },
+  {
+    "label": "service/48000/64/type-edit",
+    "kind": "service",
+    "meanUs": 1687.303129999973,
+    "peaks": {
+      "r1": 2314.9160000002666,
+      "r2": 2306.775000000016
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 1.0119331032610588,
+    "pairedMeanRatio": 0.9951327126994601,
+    "pairedTotalRatio": null,
+    "load": "7.03\u20137.03"
+  },
+  {
+    "label": "service/48000/64/invalid-final",
+    "kind": "service",
+    "meanUs": 1233.3674499999324,
+    "peaks": {
+      "r1": 1838.0660000002536,
+      "r2": 1772.4160000016127
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9916079972437825,
+    "pairedMeanRatio": 0.9747215294717131,
+    "pairedTotalRatio": null,
+    "load": "7.03\u20137.03"
+  },
+  {
+    "label": "service/48000/64/maximum-small-maximum",
+    "kind": "service",
+    "meanUs": 1391.3377299998683,
+    "peaks": {
+      "r1": 2301.854999999705,
+      "r2": 2223.755999999412
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 2666.6666666666665,
+    "pairedPeakRatio": 0.9879776934230298,
+    "pairedMeanRatio": 0.9859642270584552,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20137.03"
+  },
+  {
+    "label": "service/96000/1/same-type",
+    "kind": "service",
+    "meanUs": 130.3808200000276,
+    "peaks": {
+      "r1": 632.1989999996731,
+      "r2": 192.66999999854306
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9141274238321112,
+    "pairedMeanRatio": 0.9080712881408174,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/1/type-edit",
+    "kind": "service",
+    "meanUs": 136.94582000009177,
+    "peaks": {
+      "r1": 497.10899999990943,
+      "r2": 197.74899999902118
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9818136272582694,
+    "pairedMeanRatio": 0.9691736061951604,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/1/invalid-final",
+    "kind": "service",
+    "meanUs": 118.27368999996906,
+    "peaks": {
+      "r1": 163.69999999915308,
+      "r2": 161.6200000007666
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9965572202799269,
+    "pairedMeanRatio": 0.9939623724057342,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/1/maximum-small-maximum",
+    "kind": "service",
+    "meanUs": 140.46645000002172,
+    "peaks": {
+      "r1": 223.5690000015893,
+      "r2": 210.10000000023865
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9617761501485353,
+    "pairedMeanRatio": 0.9457620053505884,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/16/same-type",
+    "kind": "service",
+    "meanUs": 547.9392200000439,
+    "peaks": {
+      "r1": 796.078999999736,
+      "r2": 794.1490000011981
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9975756174970845,
+    "pairedMeanRatio": 0.9835732211852087,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/16/type-edit",
+    "kind": "service",
+    "meanUs": 610.3823599998577,
+    "peaks": {
+      "r1": 855.1279999992403,
+      "r2": 865.1480000007723
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 1.0062425935314978,
+    "pairedMeanRatio": 0.9979770270623564,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/16/invalid-final",
+    "kind": "service",
+    "meanUs": 476.70128000005207,
+    "peaks": {
+      "r1": 713.5890000008658,
+      "r2": 685.9779999995226
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9836969840135581,
+    "pairedMeanRatio": 0.9855442323141846,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/16/maximum-small-maximum",
+    "kind": "service",
+    "meanUs": 534.6112300000459,
+    "peaks": {
+      "r1": 868.5380000006262,
+      "r2": 837.5189999987924
+    },
+    "totalMs": null,
+    "passGate": true,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9716785321656499,
+    "pairedMeanRatio": 0.9768711696618347,
+    "pairedTotalRatio": null,
+    "load": "6.79\u20136.79"
+  },
+  {
+    "label": "service/96000/64/same-type",
+    "kind": "service",
+    "meanUs": 1583.176310000036,
+    "peaks": {
+      "r1": 2120.934999999008,
+      "r2": 2111.5549999994982
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9581042199149638,
+    "pairedMeanRatio": 0.9870287456099697,
+    "pairedTotalRatio": null,
+    "load": "6.73\u20136.79"
+  },
+  {
+    "label": "service/96000/64/type-edit",
+    "kind": "service",
+    "meanUs": 1741.0346900000884,
+    "peaks": {
+      "r1": 2288.405999999668,
+      "r2": 2314.2159999988507
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 1.121458677853433,
+    "pairedMeanRatio": 0.9733449023217611,
+    "pairedTotalRatio": null,
+    "load": "6.73\u20136.73"
+  },
+  {
+    "label": "service/96000/64/invalid-final",
+    "kind": "service",
+    "meanUs": 1282.1580999999787,
+    "peaks": {
+      "r1": 1646.987000000081,
+      "r2": 1762.375999998767
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 1.0370013626623673,
+    "pairedMeanRatio": 0.9305543535965207,
+    "pairedTotalRatio": null,
+    "load": "6.73\u20136.73"
+  },
+  {
+    "label": "service/96000/64/maximum-small-maximum",
+    "kind": "service",
+    "meanUs": 1507.06538000024,
+    "peaks": {
+      "r1": 2256.105000000389,
+      "r2": 1965.6959999992978
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1333.3333333333333,
+    "pairedPeakRatio": 0.9738079121620923,
+    "pairedMeanRatio": 0.9957636751866663,
+    "pairedTotalRatio": null,
+    "load": "6.73\u20137.79"
+  },
+  {
+    "label": "prefix/16/64/512/0",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 996.7779999969935,
+      "r2": 845.3779999981634
+    },
+    "totalMs": 16.65847699999722,
+    "passGate": true,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.836824518316941,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.914094716244594,
+    "load": "7.79\u20137.79"
+  },
+  {
+    "label": "prefix/16/64/512/1",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1069.6479999969597,
+      "r2": 894.3289999988338
+    },
+    "totalMs": 25.263080000000627,
+    "passGate": true,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8360965476506063,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9038218335256647,
+    "load": "7.41\u20137.79"
+  },
+  {
+    "label": "prefix/16/8/4096/0",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1010.4979999996431,
+      "r2": 819.9180000010529
+    },
+    "totalMs": 11.05729899999642,
+    "passGate": true,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8358060633974785,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.8938741326348503,
+    "load": "7.41\u20137.41"
+  },
+  {
+    "label": "prefix/16/8/4096/1",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1007.4679999997898,
+      "r2": 831.2780000014754
+    },
+    "totalMs": 13.489023999998608,
+    "passGate": true,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8251160334637417,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9144502905323042,
+    "load": "7.41\u20137.41"
+  },
+  {
+    "label": "prefix/16/64/0/0",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 970.2980000001844,
+      "r2": 857.5779999991937
+    },
+    "totalMs": 12.874904000000242,
+    "passGate": true,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.823754185100007,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.8482473398440032,
+    "load": "7.05\u20137.41"
+  },
+  {
+    "label": "prefix/16/64/0/1",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1040.0579999986803,
+      "r2": 831.358999999793
+    },
+    "totalMs": 15.55254000000059,
+    "passGate": true,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.7993390753216146,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.8862248051071301,
+    "load": "7.05\u20137.05"
+  },
+  {
+    "label": "prefix/32/64/512/0",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1307.766999998421,
+      "r2": 1067.5480000027164
+    },
+    "totalMs": 16.55022800000006,
+    "passGate": false,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8753715549467974,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9160045373421926,
+    "load": "7.05\u20137.05"
+  },
+  {
+    "label": "prefix/32/64/512/1",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1326.7179999966174,
+      "r2": 1095.7180000041262
+    },
+    "totalMs": 20.892238999993424,
+    "passGate": false,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8397348942988831,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9281263386155987,
+    "load": "7.05\u20138.01"
+  },
+  {
+    "label": "prefix/32/8/4096/0",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1235.8880000028876,
+      "r2": 1083.3780000029947
+    },
+    "totalMs": 11.621236999999383,
+    "passGate": false,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8108056114569596,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.8935535414622324,
+    "load": "8.01\u20138.01"
+  },
+  {
+    "label": "prefix/32/8/4096/1",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1295.8679999937885,
+      "r2": 1133.3880000020145
+    },
+    "totalMs": 15.905499000000418,
+    "passGate": false,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.9134936383619563,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9314575206011463,
+    "load": "7.93\u20138.01"
+  },
+  {
+    "label": "prefix/32/64/0/0",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1361.1180000007153,
+      "r2": 1237.3779999979888
+    },
+    "totalMs": 19.02280400000018,
+    "passGate": false,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8277665859947894,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9186470523384277,
+    "load": "7.93\u20137.93"
+  },
+  {
+    "label": "prefix/32/64/0/1",
+    "kind": "prefix",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1277.9870000013034,
+      "r2": 1155.4879999966943
+    },
+    "totalMs": 16.938277000001108,
+    "passGate": false,
+    "limitUs": 900,
+    "pairedPeakRatio": 0.8024242947680915,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": 0.9023311367107842,
+    "load": "7.62\u20137.93"
+  },
+  {
+    "label": "preroll/16/48000/16",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 56193.132999993395,
+      "r2": 3695.753000007244
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 2000,
+    "pairedPeakRatio": 0.5770351148420074,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "6.54\u20138.65"
+  },
+  {
+    "label": "preroll/16/48000/32",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 3723.9909999771044,
+      "r2": 27200.325000012526
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 2000,
+    "pairedPeakRatio": 3.00880131022489,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "7.68\u201310.40"
+  },
+  {
+    "label": "preroll/16/96000/16",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 1977.9819999821484,
+      "r2": 1817.142000014428
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1000,
+    "pairedPeakRatio": 0.9158028295321047,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "5.51\u20138.35"
+  },
+  {
+    "label": "preroll/16/96000/32",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 17771.536999964155,
+      "r2": 2395.4319999320433
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1000,
+    "pairedPeakRatio": 0.6446364029539551,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "3.83\u20139.59"
+  },
+  {
+    "label": "preroll/32/48000/16",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 4156.608999939635,
+      "r2": 70504.7800000757
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 2000,
+    "pairedPeakRatio": 1.1554606170561745,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "6.15\u201310.85"
+  },
+  {
+    "label": "preroll/32/48000/32",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 4031.470000045374,
+      "r2": 5731.715000001714
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 2000,
+    "pairedPeakRatio": 1.0899067981297417,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "8.29\u201310.86"
+  },
+  {
+    "label": "preroll/32/96000/16",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 12969.459000043571,
+      "r2": 16541.752999881282
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1000,
+    "pairedPeakRatio": 0.7955253148157876,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "3.98\u201312.02"
+  },
+  {
+    "label": "preroll/32/96000/32",
+    "kind": "preroll",
+    "meanUs": null,
+    "peaks": {
+      "r1": 15417.915999889374,
+      "r2": 17974.84100004658
+    },
+    "totalMs": null,
+    "passGate": false,
+    "limitUs": 1000,
+    "pairedPeakRatio": 1.1563457713453489,
+    "pairedMeanRatio": null,
+    "pairedTotalRatio": null,
+    "load": "3.58\u20137.76"
+  }
+]

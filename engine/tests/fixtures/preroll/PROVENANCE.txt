@@ -1,0 +1,12 @@
+slice5.json: captured 15 November 2026, BEFORE rebuilding the release wasm for
+audio preroll, from target/wasm32-unknown-unknown/release/dubtracker_engine.wasm.
+The captured binary reported ABI 4; SHA-256:
+60468af1d0095e988800ddbb2afb1a6909b0d93493c37076caeae7d88763d40a
+
+Generator: zeroPrerollHashes(module, contract) in tests/preroll-wasm.mjs,
+using the unchanged ABI-4 binary and the regenerated contract's parameter
+defaults. Twelve 240-callback runs hash interleaved callback output planes
+and all status words except word 0 (the intentionally changed status version).
+Each run includes the silent preparation callbacks, launch, and playback.
+Rates: 22050/48000/96000; destinations: 0/63/64/191; partitions: 1/37/128/79.
+No pre-existing frozen fixture was regenerated or edited.

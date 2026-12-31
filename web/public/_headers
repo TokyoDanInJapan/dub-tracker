@@ -1,0 +1,12 @@
+# Read by Cloudflare. The dev server ignores this file.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Search engines must list dubtracker.hebberd.com only.
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex

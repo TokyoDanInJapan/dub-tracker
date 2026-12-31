@@ -1,0 +1,50 @@
+[
+  {
+    "name": "v12-kick-tail",
+    "frames": 393216,
+    "sha256": "0e16581c5b4169a9b5104f88c9f5fadab6e6e5ae8739d55d960fb138728acfe4",
+    "trace": "5218805d521a3a26c69774088e38dc4ca79ff43874625178e4b296cc5f6b6352"
+  },
+  {
+    "name": "v12-sub-drive",
+    "frames": 393216,
+    "sha256": "e558d9962b277e43dc13543ee526c8f21574c8fb2092763a2de77797bfe1aadd",
+    "trace": "00cd5ea146676b598c8a801b54d832d945c42d0cacf315587dd4c6127a7e20e5"
+  },
+  {
+    "name": "v12-mixed-chase-preroll",
+    "frames": 393216,
+    "sha256": "6bffc629100803a725a8e27003ccbb218960e35b3f00aaa9b13f7ccb9ebdc8ae",
+    "trace": "b73d164b3bf081d0cd08dbb93c2aa28b05a3795e57f2f3756cb7f3afa305fc5e"
+  },
+  {
+    "name": "v12-lanes-routing",
+    "frames": 393216,
+    "sha256": "6bffc629100803a725a8e27003ccbb218960e35b3f00aaa9b13f7ccb9ebdc8ae",
+    "trace": "b73d164b3bf081d0cd08dbb93c2aa28b05a3795e57f2f3756cb7f3afa305fc5e"
+  },
+  {
+    "name": "v12-low-drift-2026-11-26",
+    "frames": 17606400,
+    "sha256": "1380def251878e41751447c1def6448ab2b1bc9ee349becabd44d20b77542ebd",
+    "trace": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "v12-halflight-2026-11-26",
+    "frames": 14084572,
+    "sha256": "da53c8d6d532e0cf4a3a5ba2dfbc08c208605cbfe6774519a32081ccbeaac6d2",
+    "trace": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "v12-undertow-2026-11-26",
+    "frames": 21490286,
+    "sha256": "a76c47e532cb045b493264b3c1e75af56dbf07a0895cb9b342a9bf0881c0becd",
+    "trace": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "v12-deep-station-2026-11-26",
+    "frames": 23526509,
+    "sha256": "cf59d86ad131756e8b6aa63c10417e1d3c57b19089296e38806910550c934441",
+    "trace": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

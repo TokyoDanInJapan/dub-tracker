@@ -1,0 +1,22 @@
+[
+  {
+    "name": "deep-station",
+    "frames": 23526509,
+    "sha256": "232f48c3d8d3f878f0f42d42db612812f8cde33e8d1f600398912e7397dec11d"
+  },
+  {
+    "name": "undertow",
+    "frames": 21901715,
+    "sha256": "d4f28f4ae621dc79a5cd6534f40241b15726b74c1140efe793c20b85ea113bef"
+  },
+  {
+    "name": "low-drift",
+    "frames": 17606400,
+    "sha256": "9e130ee93659179f3f92b6a2d0d8ca84c9d83bb22bafe5c4fd39542962397e14"
+  },
+  {
+    "name": "v8-lfo-lanes",
+    "frames": 1097740,
+    "sha256": "f1b5a527156a691051476e239c805efb768e2f3879cbd38aeb10840f0582e31f"
+  }
+]

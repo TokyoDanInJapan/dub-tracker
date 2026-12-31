@@ -1,0 +1,34 @@
+Captured 2026-11-16 before M11 engine behavior changes.
+HEAD: 2a7b1b874bc7eaf4b354ddae1173c46acfd02657 (M10).
+All baseline engine, web, spec and tools sources were extracted with git archive
+under engine/target/m11-baseline, without stashing or changing the shared tree.
+The generated version-10 contract present at task start was not used by the
+baseline build and was never hand-edited.
+
+Baseline build:
+cargo build --release --target wasm32-unknown-unknown \
+  --manifest-path target/m11-baseline/engine/Cargo.toml
+node tests/m11-goldens.mjs --capture
+
+v1..v6 reuse the immutable M9 inputs, v7 the song-lanes input, and v8 the M10
+lfoTarget-lane input. v9 is the M10 shaping/maximum-lane fixture with swing,
+sub legato, N with empty and explicit volumes, ratchets, both RNG domains,
+preview steals and tails, live controls, edit loads, wrap, chase and preroll.
+The three demos were encoded from the archived HEAD web sources, NOT the
+concurrently edited worktree demos. Their frozen bytes never change on verify.
+
+wasm.json hashes interleaved f32le L/R for 393216 frames per version, and each
+complete demo duration plus two seconds at 48 kHz. Capture uses 128-frame
+callbacks. Ordinary audio is also checked with 1/37/79/11-frame partitions.
+Asynchronous chase/preroll preparation retains its 128-frame callback schedule:
+its launch latency is explicitly callback-count bounded. Varying that schedule
+would intentionally change wall-clock PCM even on the HEAD implementation.
+Native v9.f32le contains 393216 interleaved frames from the untouched HEAD Rust
+engine, with no host intervention. capture.rs.txt records that capture program.
+Native fixtures for versions 1..8 also remain in their original fixture folders.
+
+Verification compares every native legacy input with an explicitly decoded and
+re-encoded neutral version 10 equivalent. WASM verification also compares the
+16-channel fixtures and all demos with neutral version 10 equivalents.
+SHA256SUMS freezes all inputs/renders. BASELINE_SHA256SUMS records the archived
+HEAD engine sources and its wasm artifact before implementation started.

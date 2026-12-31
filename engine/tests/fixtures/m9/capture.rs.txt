@@ -1,0 +1,22 @@
+mod common;
+use common::Blob;
+#[test]
+fn capture() {
+    let root = "/home/thl/Git/dub-techno/engine/tests/fixtures/m9";
+    for version in 1..=6 {
+        let mut b = match version {1=>common::dense(),2=>common::dense_lanes(),_=>{let mut b=common::dense_lanes(); b.promote_v3(); b.u16(4,version); b}};
+        // Exercise random LFO wraps, stochastic voices, throws and each version's DSP.
+        for ch in 0..8 {b.channel(ch,9,3.7+ch as f32*0.1);b.channel(ch,12,2.);}
+        b.global(15,8.);
+        if version>=2 {b.lane(0,7,15,0,&[(0,65534),(1,32767),(2,0),(3,65534)]);}
+        if version>=4 {b.global(42,0.4);b.global(44,0.2);}
+        if version>=5 {b.global(49,1.);}
+        if version>=6 {b.global(54,1.);}
+        let mut e=b.engine(); e.play(0,0);
+        let mut pcm=Vec::new();
+        for _ in 0..1125 {assert_eq!(e.process(128),0);for i in 0..128 {pcm.extend(e.out_l[i].to_le_bytes());pcm.extend(e.out_r[i].to_le_bytes());}}
+        std::fs::write(format!("{root}/v{version}.dubt"),b.bytes).unwrap();
+        std::fs::write(format!("{root}/v{version}.f32le"),pcm).unwrap();
+    }
+    let _ = Blob::new;
+}

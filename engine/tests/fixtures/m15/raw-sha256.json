@@ -1,0 +1,14 @@
+{
+  "deep-station.wasm.f32le": "cf59d86ad131756e8b6aa63c10417e1d3c57b19089296e38806910550c934441",
+  "deep-station.native.f32le": "b64b4b30a11d537a30ad4399a53d5a2f857c569b45f2bb81b49f89a34aa4a823",
+  "undertow.native.f32le": "7f01c02701e1a3fc115310f5e329327677bbdaeb1861ddb7758d4980e3cdde4a",
+  "undertow.wasm.f32le": "a76c47e532cb045b493264b3c1e75af56dbf07a0895cb9b342a9bf0881c0becd",
+  "low-drift.native.f32le": "9fa8e7cb4c49eb5e3f844a52bbea8622063c6f688bbecddd3b2bc8851d2de244",
+  "low-drift.wasm.f32le": "1380def251878e41751447c1def6448ab2b1bc9ee349becabd44d20b77542ebd",
+  "halflight.native.f32le": "6dd1facc3068d213c34dea3728da3de0db27b6ff17713548efb56f1b4e7a13c0",
+  "halflight.wasm.f32le": "eeae39e1f0c5f7dabd7132bf4f49294149624826b812703955498eee7feba7bd",
+  "pale-harbour.native.f32le": "62ed10fadb4487160bd5b4aeb469e0508bd4a5f1294046ce6c50385082ff2275",
+  "pale-harbour.wasm.f32le": "78d7de3f5145e5841b10866d62cf15cae20e91e3ce7787075592c65b439f294d",
+  "sweep.native.f32le": "1600348f1678f96282d8f28eaeded539e007a27f5fa4b98fe4e1043ba564a1b1",
+  "sweep.wasm.f32le": "49a1e6ac562e53dbfca36c4016dffcb09d8d770c8f79a728f6b2876e1022c96d"
+}

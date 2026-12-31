@@ -1,0 +1,40 @@
+gate,limit,worst_failure,load
+lanes/A32/0/64/64/distinct/meanUs,<950.000 µs,1041.588,1.08–1.51 / 1.26–1.45 / 3.05–3.61
+lanes/A32/2/64/64/distinct/meanUs,<950.000 µs,1065.887,1.06–1.36 / 1.26–1.42 / 3.01–3.55
+service/96000/64/maximum/0/false/peakUs,<1333.333 µs,1469.337,1.12–1.38 / 1.23–1.30 / 2.64–2.80
+service/96000/64/maximum/1/true/peakUs,<1333.333 µs,2362.437,1.35–1.35 / 1.29–1.29 / 2.79–2.79
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 0, 'sr': 48000, 'rows': 16}/peakUs",<2000.000 µs,5658.274,1.13–1.39 / 1.21–1.30 / 1.84–2.33
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 0, 'sr': 48000, 'rows': 32}/peakUs",<2000.000 µs,2730.862,1.12–1.39 / 1.21–1.30 / 1.83–2.33
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 0, 'sr': 96000, 'rows': 16}/peakUs",<1000.000 µs,1835.415,1.12–1.35 / 1.21–1.29 / 1.83–2.33
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 0, 'sr': 96000, 'rows': 32}/peakUs",<1000.000 µs,2790.302,1.12–1.35 / 1.21–1.29 / 1.83–2.33
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 1, 'sr': 48000, 'rows': 16}/peakUs",<2000.000 µs,6741.632,1.18–1.30 / 1.22–1.28 / 1.83–2.31
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 1, 'sr': 48000, 'rows': 32}/peakUs",<2000.000 µs,2736.271,1.16–1.35 / 1.21–1.29 / 1.83–2.31
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 1, 'sr': 96000, 'rows': 16}/peakUs",<1000.000 µs,3734.930,1.16–1.35 / 1.21–1.29 / 1.83–2.31
+"{'family': 'launch-service', 'busyCount': 16, 'chase': 1, 'sr': 96000, 'rows': 32}/peakUs",<1000.000 µs,6805.886,1.14–1.35 / 1.20–1.29 / 1.82–2.31
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 0, 'sr': 48000, 'rows': 16}/peakUs",<2000.000 µs,7281.654,1.14–1.38 / 1.20–1.30 / 1.82–2.30
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 0, 'sr': 48000, 'rows': 32}/peakUs",<2000.000 µs,2840.943,1.13–1.38 / 1.20–1.30 / 1.81–2.30
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 0, 'sr': 96000, 'rows': 16}/peakUs",<1000.000 µs,1769.705,1.13–1.35 / 1.21–1.30 / 1.81–2.29
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 0, 'sr': 96000, 'rows': 32}/peakUs",<1000.000 µs,5423.205,1.11–1.35 / 1.20–1.30 / 1.80–2.29
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 1, 'sr': 48000, 'rows': 16}/peakUs",<2000.000 µs,2374.814,1.11–1.30 / 1.20–1.29 / 1.80–2.28
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 1, 'sr': 48000, 'rows': 32}/peakUs",<2000.000 µs,2765.163,1.10–1.30 / 1.20–1.29 / 1.80–2.28
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 1, 'sr': 96000, 'rows': 16}/peakUs",<1000.000 µs,1760.376,1.09–1.27 / 1.19–1.28 / 1.79–2.27
+"{'family': 'launch-service', 'busyCount': 32, 'chase': 1, 'sr': 96000, 'rows': 32}/peakUs",<1000.000 µs,5341.353,1.08–1.27 / 1.19–1.28 / 1.79–2.27
+retained-cold/dense/cold=True/peakUs,<900.000 µs,11077.184,1.13–1.13 / 1.23–1.23 / 2.46–2.46
+retained-cold/dense/cold=True/latencyMs,<100.000 ms,121.704,1.13–1.13 / 1.23–1.23 / 2.46–2.46
+retained-cold/dense/cold=False/peakUs,<900.000 µs,951.758,1.12–1.12 / 1.23–1.23 / 2.45–2.45
+retained/m13-wasm/7/preroll/peakUs,<1000.000 µs,1376.868,1.18–3.40 / 1.49–7.04 / 4.50–11.58
+retained/m14-wasm/26/audio/meanUs,<950.000 µs,996.605,1.18–3.27 / 1.40–6.10 / 3.79–10.84
+retained/m14-wasm/34/prefix/peakUs,<900.000 µs,1429.669,1.15–3.38 / 1.41–6.03 / 3.77–10.77
+retained/m14-wasm/36/prefix/peakUs,<900.000 µs,1302.400,1.15–3.38 / 1.40–6.03 / 3.75–10.77
+retained/m14-wasm/38/prefix/peakUs,<900.000 µs,1289.899,1.14–3.38 / 1.40–6.03 / 3.75–10.77
+retained/m14-wasm/42/preroll/peakUs,<2000.000 µs,4265.918,1.32–3.14 / 1.77–5.84 / 5.23–10.63
+retained/m14-wasm/43/preroll/peakUs,<1000.000 µs,5006.603,1.31–3.14 / 1.46–5.84 / 3.72–10.63
+retained/m14-wasm/44/preroll/peakUs,<1000.000 µs,6015.193,1.11–3.14 / 1.45–5.84 / 4.14–10.63
+retained/m14-wasm/69/service/servicePeakUs,<1333.333 µs,1459.417,1.15–2.96 / 1.42–5.67 / 3.68–10.50
+retained/m13-wasm/8/preroll/peakUs,<1000.000 µs,1447.448,1.17–2.81 / 1.49–5.55 / 4.48–10.41
+retained/m13-wasm/17/preroll/peakUs,<1000.000 µs,1210.859,1.25–2.60 / 1.50–5.28 / 4.42–10.19
+retained/m14-wasm/76/service/servicePeakUs,<1333.333 µs,1370.739,2.18–2.20 / 4.33–4.37 / 9.29–9.33
+retained/m14-wasm/72/service/servicePeakUs,<1333.333 µs,1642.949,2.30–2.30 / 3.54–3.54 / 8.27–8.27
+retained/m13-wasm/15/preroll/peakUs,<2000.000 µs,2071.388,1.34–1.34 / 2.34–2.34 / 6.34–6.34
+retained/m14-wasm/41/preroll/peakUs,<2000.000 µs,6248.213,1.26–1.26 / 2.05–2.05 / 5.88–5.88
+retained/m13-wasm/5/preroll/peakUs,<2000.000 µs,3275.096,1.20–1.20 / 1.50–1.50 / 4.51–4.51

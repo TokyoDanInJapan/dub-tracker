@@ -1,0 +1,20 @@
+M9 slice 2 frozen native references, captured before behavior changes, 2026-11-15.
+
+Baseline: git 143d778cc094ea22d28db899ec57157b29285c36, engine sources copied
+unchanged into /tmp/dub-m9-baseline; its generated contract restored from that
+commit to retain the original 8-channel layout. The workspace contract was not
+modified. capture.rs.txt records the exact capture test; common/mod.rs at that
+commit supplies the genuine v1-v6 encoders. No file here was built by editing a
+v7 header. Versions 1-6 all have the original 8-channel strides/offsets.
+
+Rust 1.99.1 (58cf8f9c3 2026-10-13), release profile, x86_64 Linux,
+AMD Ryzen 7 9800X3D. Each .f32le is 144000 stereo frames (3 seconds at 48 kHz),
+interleaved little-endian f32. Render from replace load, then play(0,0), in
+1125 calls of 128 frames. Random LFOs run at 3.7-4.4 Hz, crossing multiple wraps.
+Fixtures include mixed instruments, noise, throws, probabilistic notes, lanes
+(v2+), old duckSource none/value transitions, taps (v4+), glue (v5+) and 2x drive
+(v6). Existing older multi-rate golden hashes remain in their original tests.
+
+These are immutable regression artifacts. channels16.rs compares every sample
+bit, and also compares a migrated v7 song with empty/default upper channels.
+SHA256SUMS verifies both original blobs and PCM files.

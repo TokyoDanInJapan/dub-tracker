@@ -1,0 +1,4 @@
+# Initialization constructs large fallible engine/parameter/voice values.
+# M20's additional voice state exceeds the linker's default 1 MiB stack.
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "link-arg=-zstack-size=2097152"]

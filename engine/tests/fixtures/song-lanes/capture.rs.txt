@@ -1,0 +1,27 @@
+mod common;
+use common::Blob;
+#[test]
+fn capture() {
+    let root = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fixtures/song-lanes");
+    for version in 1..=7 {
+        let b = if version < 7 {
+            Blob { bytes: std::fs::read(format!("tests/fixtures/m9/v{version}.dubt")).unwrap(), cells: 5448, patterns: 3 }
+        } else {
+            let mut b = common::dense_lanes();
+            common::enable_mix(&mut b);
+            b.u16(4,6); b.global(54,1.); b.promote_v7();
+            for ch in 8..16 {
+                b.channel(ch,4,0.35); b.channel(ch,5,0.3); b.channel(ch,13,0.5);
+                for p in 0..3 { for r in (0..64).step_by(4) { b.note(p,r,ch,48+ch as u8,if ch%2==0 {5} else {6}); }
+                    b.lane(p,ch-8,(258+ch*32) as u16,1,&[(0,0),(31,65534),(63,0)]);
+                }
+            }
+            b
+        };
+        std::fs::write(format!("{root}/v{version}.dubt"), &b.bytes).unwrap();
+        let mut e=b.engine(); e.play(0,0);
+        let mut pcm=Vec::new();
+        for _ in 0..1125 { e.process(128); for i in 0..128 { pcm.extend(e.out_l[i].to_le_bytes()); pcm.extend(e.out_r[i].to_le_bytes()); } }
+        std::fs::write(format!("{root}/v{version}.f32le"),pcm).unwrap();
+    }
+}

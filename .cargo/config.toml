@@ -1,0 +1,4 @@
+# Unoptimised tests build several engines on one stack, which needs more than a test thread's default 2 MiB.
+# Here and not in engine/.cargo, because npm test runs cargo from this folder.
+[env]
+RUST_MIN_STACK = "16777216"

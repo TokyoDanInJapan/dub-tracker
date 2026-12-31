@@ -1,0 +1,2818 @@
+M13 RAW VALIDATION AND BENCHMARK FIGURES
+$ date -Is
+2026-11-25T21:02:42+09:00
+$ rustc --version
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+$ cargo --version
+cargo 1.99.1 (5f94df478 2026-08-27)
+$ node --version
+v26.12.0
+$ uname -a
+Linux adelice 7.2.15-1-omarchy #1 SMP PREEMPT_DYNAMIC Mon, 02 Nov 2026 10:32:17 +0000 x86_64 GNU/Linux
+$ uptime
+ 21:02:42 up 8 days, 13:37,  1 user,  load average: 13.29, 11.24, 8.56
+
+All 24 external engine/src files match effa102 git objects.
+
+--- m13-native-capture.txt ---
+   Compiling typenum v1.20.1
+   Compiling const-oid v0.10.2
+   Compiling cpufeatures v0.3.1
+   Compiling cfg-if v1.0.5
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine/target/m13-baseline)
+   Compiling hybrid-array v0.4.15
+   Compiling block-buffer v0.12.1
+   Compiling crypto-common v0.2.2
+   Compiling digest v0.11.3
+   Compiling sha2 v0.11.1
+    Finished `release` profile [optimized] target(s) in 6.38s
+     Running tests/m13_compat.rs (target/m13-baseline/target/release/deps/m13_compat-ab9985d834885c13)
+
+running 1 test
+v1 393216 a98e459a13a3e9742659f847742fd41320c82d5f1094706b32f96f4c09803a4b
+v2 393216 402710437ae42203387f04adf22f2cd33fa50abae9f98aa26efb4370b95fb2b5
+v3 393216 109a2f1245c20ca5dde81f9bf7d1133a72675c26b786e825068101e5e34d9285
+v4 393216 42b5ade110b4a27587bb8a93c12497e25a95bf723477d9d37ef800716a975b2d
+v5 393216 d1dcd65923bc827845b96a43b92830a84e97194496ef64b37176c2f128310d3f
+v6 393216 0438089ba6ad304649fc904bac663023436d9fd153d6b6413d5313ddd0240ffa
+v7 393216 75e3a4d36674aaa6b5e2d4cc50ee708948bd05326756c785b012093dc595d6d1
+v8 393216 126fc130782fea543d557d0e899b9931dbedd879b3d4f08aaca57629cdd39c6e
+v9 393216 8503943690128038dd1e10c9c1d5528eba0491bdba7a14a2769698231b146f8b
+v10 393216 d10f3348c05d27af5c785403baf9cc140e73abfeb7c6c84980f7d03e650ca211
+v11 393216 10da73e82f93c89459b58eae8a53bf943439e8576eef9fc3ebd93a70b2d81543
+deep-station 23526509 d0ca47fb564774b9f46444910b875f919e9aecf7e16763392353f5dfb7c60de3
+test frozen_m13_native_versions_demos_neutral_and_partitions has been running for over 60 seconds
+undertow 21490286 642ebd651d43f130fac7abf4c6a90f69a3248dbc1c7db0e05211ec431138b822
+low-drift 17606400 297d0000657d2941e5f5b8d3c2a5a67af011eb4b20b8d83cd7786b2eb557078d
+halflight 14084572 e6e10d60f262780429063bd8e75c388d15e7e9d3b1ec8eb2c27608a0cb2f0e30
+test frozen_m13_native_versions_demos_neutral_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 161.19s
+
+
+--- m13-wasm-capture.txt ---
+{
+  name: 'v1',
+  frames: 393216,
+  sha256: '84461a7a18b0c88e467410c3f018feaeb815de021854b65227af3bd9e2d4b16c'
+}
+{
+  name: 'v2',
+  frames: 393216,
+  sha256: '91ec5f3ddfe14f6888e007b8555174ec22b075a4aeadb324b7d7104e2b8e83dc'
+}
+{
+  name: 'v3',
+  frames: 393216,
+  sha256: '10bab32a58b61c12acf361f9010128493ac0dbb787d5a711ac4b222e5b32b8a7'
+}
+{
+  name: 'v4',
+  frames: 393216,
+  sha256: '53d388c6345466cc58f8de4f549afd8f1e78e1c27e0d0d1e94f7a66fc54d118b'
+}
+{
+  name: 'v5',
+  frames: 393216,
+  sha256: '479ba755224e787f7435e9d6708bd7e30f6273a6c2f3116fb4ee7b4bd37e3978'
+}
+{
+  name: 'v6',
+  frames: 393216,
+  sha256: 'f6590331206f83490b0660dbb9f25cfd96b2643ed5fd18e5610ce89838a75dc5'
+}
+{
+  name: 'v7',
+  frames: 393216,
+  sha256: '86fce0a56623295247b21d2d0ecc18158d7891a5cedc89d6ea1c8c2ea7d1de27'
+}
+{
+  name: 'v8',
+  frames: 393216,
+  sha256: '06af994307f01b437645198b20d10e79cb3833578dca9af6bd73d6b85a005e51'
+}
+{
+  name: 'v9',
+  frames: 393216,
+  sha256: 'd419d7df3b3430073e1d53df7e1cf9f58b608f9ca358475a1844d7a8db281885'
+}
+{
+  name: 'v10',
+  frames: 393216,
+  sha256: '13f17bca0349c7f6d8ef57e3bd9e827e28ffc50021f0526bb1eb9ca11d1790ce'
+}
+{
+  name: 'v11',
+  frames: 393216,
+  sha256: '78f6e8617cf6ec1cf8ec745f6bd3590784863a1f357b1836828ee71536619f89'
+}
+{
+  name: 'deep-station',
+  frames: 23526509,
+  sha256: 'db139bc0afb8dfa5e488f7be51e8af4c6b319798e4f6c7a98a3eeba9a8e13935'
+}
+{
+  name: 'undertow',
+  frames: 21490286,
+  sha256: '318e72fa428f5ed807449fb055e35fd0fedd38773ef06a4581beeaef466d24f1'
+}
+{
+  name: 'low-drift',
+  frames: 17606400,
+  sha256: '97e854e8b9b9e4801a638d50d3125ec1797f2bcfea65f1ca466042b141d81df1'
+}
+{
+  name: 'halflight',
+  frames: 14084572,
+  sha256: 'a167ad07d0ed8ed5e667c95c77fcf8b7a3e43854a46e7ee9327d1deeb0cf8225'
+}
+
+--- m13-native-extra-capture.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine/target/m13-baseline)
+    Finished `release` profile [optimized] target(s) in 4.55s
+     Running tests/m13_compat.rs (target/m13-baseline/target/release/deps/m13_compat-ab9985d834885c13)
+
+running 1 test
+undertow-effa102 21901715 7cbfec7d8dc6490bdbc668b49d2dca285e7af23ec91a87af6b7a396fd98b137b
+test frozen_m13_native_versions_demos_neutral_and_partitions has been running for over 60 seconds
+halflight-effa102 14084572 b96086f0ca5705103d6977dd194a89ed8e9c1d5704fa67927edd712a5576e9d7
+test frozen_m13_native_versions_demos_neutral_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 90.65s
+
+
+--- m13-wasm-extra-capture.txt ---
+{
+  name: 'undertow-effa102',
+  frames: 21901715,
+  sha256: '6bf4ecc396218ddddf9045f902aa1ca7623521aeb2ed706dcbe04b350ccc5bef'
+}
+{
+  name: 'halflight-effa102',
+  frames: 14084572,
+  sha256: '0eb711054444f1738c6a8691697deb7dcb71c4954ac0f1cf4344900f80648ef4'
+}
+
+--- m13-unit.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.33s
+     Running unittests src/lib.rs (target/debug/deps/dubtracker_engine-0ca276930e7bb2a8)
+
+running 8 tests
+test voice::m13_tests::steals_copy_tail_and_blocker_reuse_keeps_state_clear_resets ... ok
+test voice::m13_tests::kick_live_enable_decay_edit_and_single_post_filter_amplitude ... ok
+test voice::m13_tests::kick_tail_zero_keeps_legacy_output_lifetime_and_random_stream ... ok
+test engine::note_chase_tests::m13_kick_effective_sustain_eligibility ... ok
+kick corrected preset at 9600 samples: -20.022486 dB
+kick corrected preset at 18240 samples: -25.023737 dB
+test voice::m13_tests::sub_full_sum_drive_before_lp_and_instantaneous_frequency ... ok
+test voice::m13_tests::kick_parallel_attack_decay_scale_and_corrected_target ... ok
+test voice::m13_tests::kick_weighted_lifetime_effective_sustain_and_releases ... ok
+test engine::note_chase_tests::m13_fresh_tail_and_drive_chase_preroll_sample_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 156 filtered out; finished in 14.23s
+
+
+--- m13-drive-tests.txt ---
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running unittests src/lib.rs (target/debug/deps/dubtracker_engine-0ca276930e7bb2a8)
+
+running 3 tests
+test sub_drive::tests::finite_ramp_retarget_exact_zero_and_creation ... ok
+test sub_drive::tests::blocker_formula_dc_rejection_fade_and_history ... ok
+g_norm worst interpolation error: 0.000738978 dB
+test sub_drive::tests::normalization_table_against_independent_quadrature ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 161 filtered out; finished in 0.41s
+
+
+--- m13-integration.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s
+     Running tests/m13.rs (target/debug/deps/m13-31d4e06d86e30653)
+
+running 3 tests
+test enabled_live_edits_gates_ratchets_steals_and_partitions ... ok
+test older_slots_ignore_junk_and_nan_preserve_note_chase ... ok
+Harmonic | drive 0.25 | drive 0.5 | drive 1 (dB / H1)
+2 | -21.150 | -14.304 | -14.058
+3 | -20.163 | -12.274 | -11.436
+4 | -26.364 | -16.863 | -15.377
+5 | -32.858 | -22.619 | -20.417
+6 | -33.303 | -20.790 | -17.604
+7 | -49.264 | -38.229 | -34.970
+8 | -41.504 | -25.925 | -20.797
+9 | -65.138 | -42.335 | -34.985
+10 | -50.824 | -32.290 | -25.135
+11 | -61.905 | -39.396 | -30.422
+12 | -61.383 | -40.213 | -31.117
+13 | -66.660 | -41.613 | -30.559
+14 | -73.775 | -51.011 | -40.606
+15 | -73.656 | -45.818 | -32.631
+16 | -90.793 | -84.305 | -58.132
+H1 delta drive 0.25: -0.026780 dB
+H1 delta drive 0.5: -0.035743 dB
+H1 delta drive 1: -0.035742 dB
+test built_sub_harmonic_table_55_hz_lp_2000 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.28s
+
+
+--- m13-sub-followup.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.25s
+     Running unittests src/lib.rs (target/debug/deps/dubtracker_engine-0ca276930e7bb2a8)
+
+running 9 tests
+test sub_drive::tests::finite_ramp_retarget_exact_zero_and_creation ... ok
+test voice::shaping_tests::n_overrides_sub_glide_reaches_exact_endpoint_and_note_off_releases ... ok
+test voice::m11_tests::sub_bounce_legato_ratchet_and_n_restart_rules ... ok
+test voice::shaping_tests::sub_legato_keeps_pitch_envelope_ratchet_relatches_and_n_never_restarts ... ok
+test sub_drive::tests::blocker_formula_dc_rejection_fade_and_history ... ok
+fade sr 22050, frequency 344.531: wet-dry RMS 0.139236608
+test voice::m13_tests::sub_drive_live_ramp_and_n_tune_pitch_stages_use_unlimited_frequency ... ok
+fade sr 22050, frequency 516.797: wet-dry RMS 0.061947472
+fade sr 22050, frequency 689.062: wet-dry RMS 0.000000000
+fade sr 22050, frequency 1033.594: wet-dry RMS 0.000000000
+fade sr 48000, frequency 500.000: wet-dry RMS 0.170727334
+fade sr 48000, frequency 750.000: wet-dry RMS 0.081822655
+fade sr 48000, frequency 1000.000: wet-dry RMS 0.000000000
+fade sr 48000, frequency 1500.000: wet-dry RMS 0.000000000
+test voice::m13_tests::sub_full_sum_drive_before_lp_and_instantaneous_frequency ... ok
+fade sr 96000, frequency 500.000: wet-dry RMS 0.232456437
+fade sr 96000, frequency 750.000: wet-dry RMS 0.113388218
+fade sr 96000, frequency 1000.000: wet-dry RMS 0.000000000
+fade sr 96000, frequency 1500.000: wet-dry RMS 0.000000000
+test voice::m13_tests::sub_high_note_fade_is_exact_dry_and_low_frequency_mix_is_continuous ... ok
+g_norm worst interpolation error: 0.000738978 dB
+test sub_drive::tests::normalization_table_against_independent_quadrature ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 157 filtered out; finished in 0.41s
+
+
+--- m13-wasm-artifact.json ---
+{
+  "bytes": 364833,
+  "sha256": "6fe6326658513d727892313480cc9429c2a7727ccfb912086ff3a4515026c20c",
+  "exports": [
+    {
+      "name": "memory",
+      "kind": "memory"
+    },
+    {
+      "name": "dt_abi_version",
+      "kind": "function"
+    },
+    {
+      "name": "dt_init",
+      "kind": "function"
+    },
+    {
+      "name": "dt_load_song",
+      "kind": "function"
+    },
+    {
+      "name": "dt_out_l",
+      "kind": "function"
+    },
+    {
+      "name": "dt_out_r",
+      "kind": "function"
+    },
+    {
+      "name": "dt_panic",
+      "kind": "function"
+    },
+    {
+      "name": "dt_play",
+      "kind": "function"
+    },
+    {
+      "name": "dt_play_chased",
+      "kind": "function"
+    },
+    {
+      "name": "dt_play_chased_preroll",
+      "kind": "function"
+    },
+    {
+      "name": "dt_preview_off",
+      "kind": "function"
+    },
+    {
+      "name": "dt_preview_on",
+      "kind": "function"
+    },
+    {
+      "name": "dt_process",
+      "kind": "function"
+    },
+    {
+      "name": "dt_sample_alloc",
+      "kind": "function"
+    },
+    {
+      "name": "dt_sample_commit",
+      "kind": "function"
+    },
+    {
+      "name": "dt_sample_free",
+      "kind": "function"
+    },
+    {
+      "name": "dt_sample_write",
+      "kind": "function"
+    },
+    {
+      "name": "dt_set_live",
+      "kind": "function"
+    },
+    {
+      "name": "dt_set_loop_pattern",
+      "kind": "function"
+    },
+    {
+      "name": "dt_status",
+      "kind": "function"
+    },
+    {
+      "name": "dt_status_ack",
+      "kind": "function"
+    },
+    {
+      "name": "dt_stop",
+      "kind": "function"
+    },
+    {
+      "name": "dt_upload_ptr",
+      "kind": "function"
+    }
+  ],
+  "imports": []
+}
+
+--- m13-wasm-verify.txt ---
+{
+  name: 'v1',
+  frames: 393216,
+  sha256: '84461a7a18b0c88e467410c3f018feaeb815de021854b65227af3bd9e2d4b16c'
+}
+{
+  name: 'v2',
+  frames: 393216,
+  sha256: '91ec5f3ddfe14f6888e007b8555174ec22b075a4aeadb324b7d7104e2b8e83dc'
+}
+{
+  name: 'v3',
+  frames: 393216,
+  sha256: '10bab32a58b61c12acf361f9010128493ac0dbb787d5a711ac4b222e5b32b8a7'
+}
+{
+  name: 'v4',
+  frames: 393216,
+  sha256: '53d388c6345466cc58f8de4f549afd8f1e78e1c27e0d0d1e94f7a66fc54d118b'
+}
+{
+  name: 'v5',
+  frames: 393216,
+  sha256: '479ba755224e787f7435e9d6708bd7e30f6273a6c2f3116fb4ee7b4bd37e3978'
+}
+{
+  name: 'v6',
+  frames: 393216,
+  sha256: 'f6590331206f83490b0660dbb9f25cfd96b2643ed5fd18e5610ce89838a75dc5'
+}
+{
+  name: 'v7',
+  frames: 393216,
+  sha256: '86fce0a56623295247b21d2d0ecc18158d7891a5cedc89d6ea1c8c2ea7d1de27'
+}
+{
+  name: 'v8',
+  frames: 393216,
+  sha256: '06af994307f01b437645198b20d10e79cb3833578dca9af6bd73d6b85a005e51'
+}
+{
+  name: 'v9',
+  frames: 393216,
+  sha256: 'd419d7df3b3430073e1d53df7e1cf9f58b608f9ca358475a1844d7a8db281885'
+}
+{
+  name: 'v10',
+  frames: 393216,
+  sha256: '13f17bca0349c7f6d8ef57e3bd9e827e28ffc50021f0526bb1eb9ca11d1790ce'
+}
+{
+  name: 'v11',
+  frames: 393216,
+  sha256: '78f6e8617cf6ec1cf8ec745f6bd3590784863a1f357b1836828ee71536619f89'
+}
+{
+  name: 'deep-station',
+  frames: 23526509,
+  sha256: 'db139bc0afb8dfa5e488f7be51e8af4c6b319798e4f6c7a98a3eeba9a8e13935'
+}
+{
+  name: 'undertow',
+  frames: 21490286,
+  sha256: '318e72fa428f5ed807449fb055e35fd0fedd38773ef06a4581beeaef466d24f1'
+}
+{
+  name: 'low-drift',
+  frames: 17606400,
+  sha256: '97e854e8b9b9e4801a638d50d3125ec1797f2bcfea65f1ca466042b141d81df1'
+}
+{
+  name: 'halflight',
+  frames: 14084572,
+  sha256: 'a167ad07d0ed8ed5e667c95c77fcf8b7a3e43854a46e7ee9327d1deeb0cf8225'
+}
+
+--- m13-wasm-extra-verify.txt ---
+{
+  name: 'undertow-effa102',
+  frames: 21901715,
+  sha256: '6bf4ecc396218ddddf9045f902aa1ca7623521aeb2ed706dcbe04b350ccc5bef'
+}
+{
+  name: 'halflight-effa102',
+  frames: 14084572,
+  sha256: '0eb711054444f1738c6a8691697deb7dcb71c4954ac0f1cf4344900f80648ef4'
+}
+
+--- m13-native-extra-verify.txt ---
+   Compiling typenum v1.20.1
+   Compiling const-oid v0.10.2
+   Compiling cfg-if v1.0.5
+   Compiling cpufeatures v0.3.1
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+   Compiling hybrid-array v0.4.15
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling digest v0.11.3
+   Compiling sha2 v0.11.1
+    Finished `release` profile [optimized] target(s) in 9.21s
+     Running tests/m13_compat.rs (target/release/deps/m13_compat-ab9985d834885c13)
+
+running 1 test
+undertow-effa102 21901715 7cbfec7d8dc6490bdbc668b49d2dca285e7af23ec91a87af6b7a396fd98b137b
+test frozen_m13_native_versions_demos_neutral_and_partitions has been running for over 60 seconds
+halflight-effa102 14084572 b96086f0ca5705103d6977dd194a89ed8e9c1d5704fa67927edd712a5576e9d7
+test frozen_m13_native_versions_demos_neutral_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 86.93s
+
+
+--- m13-metadata.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running tests/m13.rs (target/debug/deps/m13-31d4e06d86e30653)
+
+running 1 test
+test v12_metadata_and_version_boundary ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+--- m13-steals.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.32s
+     Running unittests src/lib.rs (target/debug/deps/dubtracker_engine-0ca276930e7bb2a8)
+
+running 1 test
+test voice::m13_tests::steals_copy_tail_and_blocker_reuse_keeps_state_clear_resets ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 165 filtered out; finished in 0.00s
+
+
+--- m13-preroll-edit.txt ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running tests/m13.rs (target/debug/deps/m13-31d4e06d86e30653)
+
+running 1 test
+test enabled_preroll_edit_restart_discards_old_tail_and_drive_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.21s
+
+
+--- final release suite ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `release` profile [optimized] target(s) in 20.08s
+     Running unittests src/lib.rs (target/release/deps/dubtracker_engine-d490bbd7503c87fa)
+
+running 166 tests
+test dsp::delay_tap_tests::queued_tap_fades_latest_target_mode_latch_and_clear ... ok
+test dsp::mix_tests::neutral_eq_width_and_hp_are_bit_exact_even_with_filter_history ... ok
+test dsp::mix_tests::hp_bypass_crossfade_is_finite_and_retargets_without_jumping ... ok
+test dsp::mix_tests::cached_bell_matches_unconditional_coefficients_bit_for_bit ... ok
+test dsp::delay_tap_tests::crossfeed_identity_swap_mid_side_and_legacy_arithmetic ... ok
+test dsp::tests::delay_small_signal_loop_gain_is_independent_of_drive ... ok
+test dsp::delay_tap_tests::tap_glide_uses_400ms_time_constant_at_all_rates ... ok
+test dsp::tests::normalized_bandpass_has_unity_resonant_gain_across_q ... ok
+test dsp::tests::calibrated_damping_corner_from_impulse ... ok
+test dsp::tests::oscillator_fundamentals_add_across_mix_and_pulse_width ... ok
+test dsp::delay_tap_tests::taps_never_enter_feedback_and_zero_gain_keeps_all_state_warm ... ok
+test engine::chase_tests::failed_conditions_and_probabilities_keep_controls_and_match_reserved_passes ... ok
+test engine::chase_tests::monotone_prefix_snapshots_match_normal_row_searches_bit_for_bit ... ok
+test engine::chase_tests::negative_micro_notes_clamp_at_launch_and_prefix_events_are_discarded ... ok
+test dsp::mix_tests::split_width_matches_complementary_bands_and_preserves_mid ... ok
+test dsp::delay_tap_tests::fractional_taps_match_independent_cubic_history_before_writes ... ok
+test engine::chase_tests::request_captures_inheritance_defaults_and_restart_does_not_recapture ... ok
+test engine::chase_tests::long_prefix_preserves_cumulative_rounding_after_host_frame_translation ... ok
+test engine::chase_tests::loop_is_ignored_in_prefix_and_only_changes_launch_lookahead ... ok
+test engine::note_chase_tests::gate_strict_boundary_g00_delayed_off_and_boundary_n ... ok
+test engine::chase_tests::preparation_freezes_random_lfos_voices_smoothers_and_keeps_live_writes ... ok
+test engine::note_chase_tests::m13_kick_effective_sustain_eligibility ... ok
+test dsp::tests::delay_max_feedback_is_bounded_without_master_saturation ... ok
+test engine::note_chase_tests::missing_and_ready_looping_sampler_clear_and_empty_slot_does_nothing ... ok
+test engine::note_chase_tests::metadata_matches_independent_event_reference_all_boundaries ... ok
+test engine::note_chase_tests::ninety_six_members_restore_with_overflow_and_32_steal_tails ... ok
+test engine::note_chase_tests::note_chase_live_latches_and_restart_and_cancellation_clear_metadata ... ok
+test dsp::delay_tap_tests::tap_integer_impulses_exact_at_multiple_tempos_and_rates ... ok
+test dsp::tests::plate_model_changes_crossfade_warm_tails ... ok
+test engine::preroll_tests::mid_block_destination_is_not_rendered_and_remaining_rows_are_exact ... ok
+test dsp::mix_tests::bell_and_butterworth_hp_match_analytic_complex_responses ... ok
+test engine::preroll_tests::negative_destination_note_is_already_sounding_before_launch_without_retrigger ... ok
+test engine::shaping_tests::n_schedule_probability_condition_micro_delay_ratchets_duplicate_empty_and_off ... ok
+test engine::preroll_tests::single_sample_impulse_echo_has_analytic_frame_and_level_and_is_absent_without_preroll ... ok
+test engine::note_chase_tests::metadata_across_callback_budget_and_actual_edit_restart ... ok
+test engine::shaping_tests::pitch_lfo_depth_is_twelve_semitones_and_ignores_unpitched_voices ... ok
+test engine::shaping_tests::phase_automation_is_chased_from_pattern_and_song_lanes ... ok
+test dsp::tests::settled_plate_is_bit_identical_and_inactive_tank_is_frozen ... ok
+test engine::shaping_tests::synced_position_swung_fraction_wraps_and_stopped_hold ... ok
+test dsp::delay_tap_tests::repeated_sine_retargets_have_no_clicks_in_both_modes ... ok
+test engine::shaping_tests::volume_lfo_matches_synced_envelope_uses_smoothed_depth_and_leaves_detector ... ok
+test engine::shaping_tests::wrapped_row_zero_has_same_raw_phase_as_chased_row_zero ... ok
+test engine::tests::glue_coefficients_only_refresh_on_absolute_grid_despite_dirty_edits ... ok
+test engine::preroll_tests::preroll_warmup_budget_restarts_and_respects_sample_rate_boundary ... ok
+test engine::tests::glue_panic_and_nonfinite_output_recovery_clear_all_history ... ok
+test engine::shaping_tests::phase_live_target_applies_on_first_sample_and_free_shadow_is_unchanged ... ok
+test engine::tests::master_drive_has_unity_small_signal_gain_and_post_saturation_trim ... ok
+test engine::tests::master_zero_drive_is_bit_exact_bypass ... ok
+test engine::tests::oversampling_panic_and_nonfinite_recovery_clear_histories_keep_applied_latency ... ok
+test engine::tests::song_ramps_keep_the_absolute_coefficient_grid_without_dirtying ... ok
+test engine::tests::glue_is_after_master_gain_and_before_drive_trim_and_limiter ... ok
+test glue::tests::bypass_is_bit_exact_with_warm_detector_and_linked_asymmetric_gain ... ok
+test engine::tests::upper_lfos_and_voices_do_not_consume_the_legacy_rng ... ok
+test glue::tests::detector_transient_matches_independent_biquad_and_ten_ms_power_reference ... ok
+test glue::tests::injected_reduction_steps_measure_attack_and_release_time_constants ... ok
+test glue::tests::nonfinite_detector_input_rejected_before_history_commit_and_reset_recovers ... ok
+test glue::tests::ramp_has_exact_length_bounded_steps_and_continuous_rapid_reversals ... ok
+test dsp::tests::calibrated_plate_diffusion_extremes_are_stable ... ok
+test limiter::tests::attack_anticipates_peak_and_release_is_smooth_with_requested_time_constant ... ok
+test limiter::tests::bypass_preserves_every_bit_and_enabled_delay_is_exact ... ok
+test limiter::tests::ceiling_holds_for_squares_dc_steps_extremes_and_random_bits ... ok
+test limiter::tests::ceiling_rounding_never_exceeds_the_physical_db_limit ... ok
+test limiter::tests::lowering_ceiling_bounds_already_buffered_audio ... ok
+test engine::chase_tests::control_reference_points_are_bit_exact ... ok
+test membrane::tests::modal_current_phase_strike_and_suppressed_modes_keep_advancing ... ok
+test dsp::tests::calibrated_plate_legacy_equivalent ... ok
+test glue::tests::steady_sines_follow_quadratic_knee_including_boundaries_and_ratio_extremes ... ok
+test membrane::tests::modal_sine_error_bound ... ok
+test noise::tests::endpoint_spectra_at_all_rates ... ok
+test membrane::tests::isolated_modal_partials_with_unity_common_plateau ... ok
+test engine::chase_tests::note_metadata_replay_keeps_control_reference_points_bit_exact ... ok
+test noise::tests::isolated_butterworth_corners_clamps_and_crossed_filters ... ok
+test noise::tests::stereo_colour_matches_independent_channels_bit_for_bit ... ok
+test engine::preroll_tests::live_writes_and_release_during_preroll_follow_the_normal_sample_clock ... ok
+test oversampling::tests::frozen_coefficients_generation_symmetry_zeros_and_frequency_limits ... ok
+test engine::chase_tests::deterministic_retrigger_audio_matches_reset_full_render_reference ... ok
+test oversampling::tests::polyphase_matches_zero_stuff_filter_saturate_filter_keep_even_with_moving_drive ... ok
+test noise::tests::fixed_covariance_normalises_endpoints_and_intermediate_colours ... ok
+test oversampling::tests::zero_drive_impulses_linear_phase_delay_and_two_stage_magnitude ... ok
+test oversampling::tests::small_signal_gain_preserved_within_point_zero_one_db ... ok
+test params::tests::cached_commands_and_slides_match_original_f32_arithmetic ... ok
+test oversampling::tests::long_silence_and_tiny_inputs_never_store_denormals ... ok
+test params::tests::mute_ramps_at_five_ms_slope_including_mid_ramp_retargeting ... ok
+test params::tests::other_toggles_and_enums_still_change_immediately ... ok
+test params::tests::prepared_lanes_match_original_segment_arithmetic_bit_for_bit ... ok
+test oversampling::tests::isolated_aliasing_hann_fft_at_both_rates ... ok
+test engine::shaping_tests::synced_raw_matches_played_chased_and_private_preroll_at_fractional_swung_boundaries ... ok
+test sample::pitched_tests::once_modulated_one_shot_never_snaps_back_to_age_times_increment ... ok
+test noise::tests::private_motion_is_smooth_bounded_and_starts_at_first_target ... ok
+test sample::tests::allocator_matches_independent_occupancy_map_and_all_64_slots ... ok
+test sample::tests::hermite_matches_independent_polynomial_and_stereo ... ok
+test sample::tests::loop_mapping_large_increments_and_crossfade_periods ... ok
+test sample::tests::overlap_is_linear_continuous_and_capped ... ok
+test params::tests::replay_power_cache_is_bit_exact_through_hits_collisions_and_new_curves ... ok
+test sample::tests::subregion_loops_never_read_outside_markers_and_generation_blocks_reuse ... ok
+test sample::tests::tiny_regions_boundaries_reverse_and_slices ... ok
+test sample::tests::unsynced_loop_intro_matches_unwrapped_hermite_at_entry ... ok
+test sample::pitched_tests::varying_rate_integrates_in_all_modes_sync_slices_and_reverse ... ok
+test shaping::phase_tests::phase_one_selects_next_random_cycle_and_fractional_offsets_shift_hashes ... ok
+test shaping::tests::slide_linear_semitones_exact_endpoint_and_retarget ... ok
+test shaping::tests::synced_random_uses_frozen_hash_and_smoothstep_including_high_cycle_bits ... ok
+test sample::tests::rates_sync_durations_and_slice_durations ... ok
+test sub_drive::tests::finite_ramp_retarget_exact_zero_and_creation ... ok
+test sub_drive::tests::blocker_formula_dc_rejection_fade_and_history ... ok
+test params::tests::grouped_lanes_match_two_scope_evaluation_through_mask_and_live_changes ... ok
+test voice::m11_tests::explicit_member_identity_and_release_steal_gain_state ... ok
+test engine::shaping_tests::syncing_and_rim_body_leave_both_shared_rng_streams_unchanged ... ok
+test voice::m11_tests::member_n_ramp_is_independent_of_empty_tracker_volume_and_latches_current_patch ... ok
+test voice::m11_tests::membrane_n_keeps_latched_state_extra_notes_are_fresh_and_ordinary_hits_retrigger ... ok
+test voice::m11_tests::membrane_no_legacy_base_clamp_and_suppressed_modes_recover_after_pitch_drop ... ok
+test shaping::tests::pitch_contour_formula_within_five_cents_at_all_rates ... ok
+test params::tests::prepared_modulation_and_smoothing_match_original_bit_for_bit ... ok
+test voice::m11_tests::membrane_strike_uses_one_noise_draw_including_zero_strike_and_steal_tails ... ok
+test voice::m11_tests::sub_bounce_legato_ratchet_and_n_restart_rules ... ok
+test voice::m11_tests::membrane_trigger_cache_matches_uncached_state_after_each_parameter_edit ... ok
+test voice::m12_tests::bed_gain_refresh_keeps_state_and_does_not_scale_hiss_crackle_or_model_zero ... ok
+test voice::m12_tests::restoration_starts_each_member_at_recorded_pitch_gain_and_envelope_scale ... ok
+test voice::m12_tests::slope_latches_through_refresh_n_and_steals_but_fresh_ratchets_relatch ... ok
+test voice::m12_tests::one_pole_formula_every_sample_and_resonance_independence ... ok
+test voice::m11_tests::member_identity_survives_all_voicings_and_levels_do_not_change_allocation_or_velocity ... ok
+test voice::m13_tests::kick_live_enable_decay_edit_and_single_post_filter_amplitude ... ok
+test voice::m12_tests::second_harmonic_formula_uses_instantaneous_unlimited_frequency ... ok
+test voice::m13_tests::steals_copy_tail_and_blocker_reuse_keeps_state_clear_resets ... ok
+test voice::m13_tests::kick_tail_zero_keeps_legacy_output_lifetime_and_random_stream ... ok
+test voice::m13_tests::sub_drive_live_ramp_and_n_tune_pitch_stages_use_unlimited_frequency ... ok
+test membrane::tests::pitch_recurrence_and_ratio_error_bounds ... ok
+test voice::sampler_tests::free_detaches_voices_and_steal_tails_and_preserves_routes ... ok
+test voice::sampler_tests::free_immediately_after_steal_keeps_last_rendered_output ... ok
+test voice::sampler_tests::overlapping_residuals_end_at_their_own_deadlines ... ok
+test voice::sampler_tests::stereo_filters_and_live_envelope_update_without_retargeting_playback ... ok
+test voice::m13_tests::sub_high_note_fade_is_exact_dry_and_low_frequency_mix_is_continuous ... ok
+test voice::shaping_tests::n_eligibility_slot_preview_held_and_other_instruments ... ok
+test voice::shaping_tests::n_extra_notes_start_fresh_extra_voices_release_and_volume_uses_one_pole ... ok
+test voice::shaping_tests::n_overrides_sub_glide_reaches_exact_endpoint_and_note_off_releases ... ok
+test voice::shaping_tests::n_preserves_state_maps_sorted_pitch_and_allocation_and_retargets ... ok
+test voice::shaping_tests::n_starts_stab_slide_from_current_tuned_pitch_after_instrument_edit ... ok
+test voice::shaping_tests::pitch_envelope_precedes_frequency_cap_and_glide_is_unmodulated ... ok
+test voice::shaping_tests::pitch_lfo_scales_release_and_steal_tail_oscillators_and_caps_final_increment ... ok
+test voice::m13_tests::kick_parallel_attack_decay_scale_and_corrected_target ... ok
+test voice::shaping_tests::sub_legato_keeps_pitch_envelope_ratchet_relatches_and_n_never_restarts ... ok
+test voice::tests::atmos_models_latch_reuse_state_and_consume_identical_shared_draws ... ok
+test voice::shaping_tests::rim_body_exponential_decay_reuses_draw_and_hp_ignores_note_tune ... ok
+test voice::tests::atmos_reuse_requires_held_voice_matching_channel_kind_and_preview ... ok
+test voice::tests::atmos_volume_ramps_from_current_gain_and_reaches_tracker_target ... ok
+test engine::tests::idle_skip_is_bit_exact_through_controls_reactivation_and_detached_tails ... ok
+test voice::m13_tests::sub_full_sum_drive_before_lp_and_instantaneous_frequency ... ok
+test voice::tests::drift_approximation_matches_exp2_across_full_range ... ok
+test voice::shaping_tests::measured_oscillator_pitch_envelope_and_latching_ignore_e ... ok
+test voice::tests::cached_envelopes_match_unconditional_preparation_bit_for_bit ... ok
+test voice::m13_tests::kick_weighted_lifetime_effective_sustain_and_releases ... ok
+test voice::tests::stab_velocity_opens_filter_using_unsquared_volume ... ok
+test voice::tests::atmos_retrigger_preserves_envelope_and_noise_and_refreshes_parameters ... ok
+test voice::tests::fast_stab_envelope_is_independent_of_parameter_refresh ... ok
+test voice::tests::stab_phase_latches_and_drift_stream_is_separate_and_bounded ... ok
+test voice::m11_tests::bounce_measured_contours_latching_e_and_tail_continuity ... ok
+test voice::tests::crackle_bernoulli_counts_white_arrivals_and_isolated_exp_decay ... ok
+test voice::tests::stab_articulation_is_independent_of_other_voices_and_noise_consumption ... ok
+test engine::shaping_tests::volume_target_scales_dry_sends_and_throws_before_independent_duck_gains ... ok
+test oversampling::tests::zero_drive_reference_sines_and_residual_sweep ... ok
+test sub_drive::tests::normalization_table_against_independent_quadrature ... ok
+test membrane::tests::modal_decay_is_within_point_one_db_above_minus_sixty ... ok
+test glue::tests::detector_matches_digital_reference_stereo_levels_and_ten_ms_average ... ok
+test dsp::tests::calibrated_plate_rt60 ... ok
+test engine::note_chase_tests::fresh_voice_audio_oracle_chased_and_preroll_sample_exact ... ok
+test engine::preroll_tests::preroll_matches_independent_sample_oracle_across_clocks_boundaries_and_latency ... ok
+test engine::note_chase_tests::m13_fresh_tail_and_drive_chase_preroll_sample_oracle ... ok
+
+test result: ok. 166 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.10s
+
+     Running tests/automation.rs (target/release/deps/automation-e7c0f427ab87d2ee)
+
+running 18 tests
+test lane_targets_retain_normal_smoothing ... ok
+test live_masks_ramp_stop_panic_play_and_replace_lifetimes ... ok
+test v1_v2_exact_lengths_maximum_and_reused_banks ... ok
+test commands_win_in_channel_fx_order_and_cancel_until_explicit_point ... ok
+test base_edit_cancels_until_explicit_point_even_in_frozen_continuations ... ok
+test repeated_endpoint_edits_preserve_frozen_rows_across_bank_swaps ... ok
+test mid_pattern_play_does_not_chase_and_later_points_arm ... ok
+test point_conversion_and_step_holds_are_distinct_from_commands ... ok
+test ramps_use_absolute_ceil_frames_fractional_rows_and_normalized_curves ... ok
+test cutoff_points_stop_slides_and_later_slide_wins_at_tick_zero ... ok
+test swapping_lane_slots_preserves_target_cancellation_until_explicit_point ... ok
+test removing_first_lane_preserves_compacted_ramp_across_block_partitions ... ok
+test loops_and_pattern_boundaries_cancel_continuations_but_keep_values ... ok
+test removing_retargeting_or_emptying_lane_holds_at_first_unscheduled_row ... ok
+test failed_lane_load_preserves_audio_transport_and_ramps ... ok
+test lane_validation_all_targets_interpolations_and_unused_fields ... ok
+test eight_ramps_and_edits_are_bit_identical_across_block_partitions ... ok
+test eight_exponential_ramps_cpu ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.90s
+
+     Running tests/channels16.rs (target/release/deps/channels16-d3c9692435eba174)
+
+running 10 tests
+test v7_decode_reencode_roundtrip_preserves_upper_channels ... ok
+test upper_notes_lanes_live_ids_preview_bounds_status_and_ack ... ok
+test maximum_v7_and_capacity_plus_one ... ok
+test version_channel_mismatch_and_lane_boundaries_are_transactional ... ok
+test legacy_reuse_clears_all_upper_channels_and_absent_patterns ... ok
+test channel_order_fx_order_and_channel15_lane_cancellation ... ok
+test legacy_duck_source_values_and_all_lane_points_migrate ... ok
+test sixteen_channel_ratchets_gates_overlap_and_drop_newest_deterministically ... ok
+test sixteen_channel_partitions_at_three_rates ... ok
+test genuine_v1_to_v6_frozen_renders_and_v7_padding_are_bit_identical ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.55s
+
+     Running tests/chase.rs (target/release/deps/chase-ab570b6bf2057a46)
+
+running 5 tests
+test empty_prefix_launches_next_call_and_full_frame_halves_survive_ack ... ok
+test newer_requests_restart_ready_or_running_and_status_survives_ack ... ok
+test rejected_loads_and_invalid_calls_leave_preparation_untouched ... ok
+test edit_restarts_latest_revision_clamps_and_keeps_request_defaults_and_live ... ok
+test replace_stop_panic_and_unchased_play_cancel_even_when_ready ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/delay.rs (target/release/deps/delay-26c45ca960938569)
+
+running 6 tests
+test malformed_v4_and_all_old_sentinels_reject_transactionally ... ok
+test v4_zero_group_roundtrip_and_old_reserved_bytes ... ok
+test lanes_enforce_since_for_every_global_and_channel_target ... ok
+test all_tap_lanes_live_edits_modes_tempo_and_mute_are_partition_invariant ... ok
+test v4_neutral_taps_match_v3_at_four_rates ... ok
+test frozen_pre_slice5_references ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.82s
+
+     Running tests/engine.rs (target/release/deps/engine-b20b8d25bc5efcad)
+
+running 29 tests
+test chord_voicings ... ok
+test hash_vectors ... ok
+test default_instrument_live_override_survives_play ... ok
+test blob_validation_and_transactionality ... ok
+test initialization_sample_rate_lower_boundary ... ok
+test instrument_edit_affects_sounding_voice_immediately ... ok
+test inheritance_is_musical_and_previews_do_not_change_it ... ok
+test overflow_is_bounded_and_voice_stealing_releases_oldest ... ok
+test event_trace ... ok
+test edit_snapshots_replace_and_param_lifetimes ... ok
+test status_ack_preview_and_errors ... ok
+test live_zero_master_drive_reaches_exact_bypass ... ok
+test sub_glides_and_preview_volume_uses_tracker_scale ... ok
+test probability_conditions_and_reserved_pass ... ok
+test frozen_clock_edits_and_absolute_restart ... ok
+test tick_slides_commands_and_independent_gates ... ok
+test swing_micro_and_fractional_timing ... ok
+test output_trim_scales_rendered_audio_after_master_saturation ... ok
+test per_sample_nonfinite_recovery ... ok
+test malformed_blobs_never_panic ... ok
+test atmos_volume_changes_are_bit_identical_across_block_partitions ... ok
+test extreme_valid_voice_parameters_at_supported_rates ... ok
+test dynamic_controls_remain_partition_invariant ... ok
+test muted_channel_throws_do_not_reach_delay ... ok
+test block_partition_invariance ... ok
+test dense_timing_benchmark ... ok
+test default_instrument_peak_calibration ... ok
+test looping_atmos_bed_has_no_level_dips_and_note_off_releases ... ok
+test feedback_60_seconds_finite_and_bounded ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.08s
+
+     Running tests/glue.rs (target/release/deps/glue-05661235aaf34c6a)
+
+running 7 tests
+test v5_nonfinite_ranges_reserved_slot_and_zero_groups_reject_transactionally ... ok
+test glue_lanes_enforce_version_and_enabled_is_never_a_lane ... ok
+test v5_defaults_valid_zeros_and_legacy_bytes_roundtrip ... ok
+test edit_load_keeps_detector_envelope_and_ramp_while_replace_resets ... ok
+test glue_all_lanes_live_edits_resets_and_reversals_are_partition_invariant ... ok
+test v5_settled_bypass_matches_all_legacy_versions ... ok
+test frozen_pre_slice6_references ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.46s
+
+     Running tests/limiter.rs (target/release/deps/limiter-357f2e2489713c5d)
+
+running 5 tests
+test reserved_limiter_group_migrates_and_partial_groups_validate ... ok
+test reported_delay_matches_engine_audio_and_replace_discards_buffer ... ok
+test enabled_latches_only_on_successful_replace_and_ack_preserves_latency ... ok
+test deterministic_across_all_block_sizes_and_edits_keep_audio_state ... ok
+test feedback_runaway_is_bounded_after_output_trim_and_metered_after_limiter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.16s
+
+     Running tests/m10.rs (target/release/deps/m10-b7c8bed3b6a36e6c)
+
+running 5 tests
+test lfo_target_migration_rounding_empty_points_and_since_checks ... ok
+test isolated_rim_body_calibration_at_unity ... ok
+test version_eight_lfo_lanes_frozen_pcm ... ok
+test neutral_v9_and_legacy_v8_are_bit_identical_with_both_lane_scopes_and_partitions ... ok
+test modulation_render_partition_invariance_with_swing_wraps_and_notes ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.25s
+
+     Running tests/m11.rs (target/release/deps/m11-246c26229ab2abc7)
+
+running 5 tests
+test type_and_phase_version_gates ... ok
+test membrane_calibration ... ok
+test enabled_m11_partition_invariance_with_wraps_n_ratchets_live_edits_and_both_domains ... ok
+test frozen_m10_native_pcm ... ok
+test every_frozen_legacy_version_matches_neutral_v10_and_block_partitions ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.96s
+
+     Running tests/m12.rs (target/release/deps/m12-a2feb2d029dcda84)
+
+running 4 tests
+test chords_version_gate_and_legacy_parameter_slots ... ok
+test new_chords_all_voicings_and_preview_validation ... ok
+test sub_harmonic2_spectral_ratio ... ok
+test bed_calibration ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.32s
+
+     Running tests/m12_compat.rs (target/release/deps/m12_compat-1daf7b1a08cef301)
+
+running 1 test
+test frozen_native_all_versions_neutral_v11_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.39s
+
+     Running tests/m13.rs (target/release/deps/m13-7e31d3416cfd2c85)
+
+running 5 tests
+test v12_metadata_and_version_boundary ... ok
+test enabled_preroll_edit_restart_discards_old_tail_and_drive_state ... ok
+test enabled_live_edits_gates_ratchets_steals_and_partitions ... ok
+test older_slots_ignore_junk_and_nan_preserve_note_chase ... ok
+test built_sub_harmonic_table_55_hz_lp_2000 ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.33s
+
+     Running tests/m13_compat.rs (target/release/deps/m13_compat-ab9985d834885c13)
+
+running 1 test
+test frozen_m13_native_versions_demos_neutral_and_partitions has been running for over 60 seconds
+test frozen_m13_native_versions_demos_neutral_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 255.89s
+
+     Running tests/mix.rs (target/release/deps/mix-978424891665bdc4)
+
+running 9 tests
+test old_slots_use_legacy_values_and_v3_validates_transactionally ... ok
+test new_neutral_controls_reach_exact_bypass_after_smoothing ... ok
+test v2_pre_m8_reference_render ... ok
+test return_eq_width_are_outside_feedback_and_delay_feed_uses_processed_signal ... ok
+test return_ducking_and_faders_never_change_feedback_or_delay_to_reverb ... ok
+test independent_return_amounts_only_duck_their_own_return ... ok
+test independent_send_and_throw_ducking_and_legacy_routing ... ok
+test v2_matches_explicit_v3_legacy_settings ... ok
+test every_new_lane_is_partition_invariant_with_live_edits_and_failed_loads ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.02s
+
+     Running tests/noise.rs (target/release/deps/noise-5569036aa40a8ee8)
+
+running 6 tests
+test atmos_reserved_migration_and_validation_are_transactional ... ok
+test legacy_ignores_all_shaped_controls ... ok
+test model_zero_pre_change_goldens ... ok
+test shaped_noise_four_rate_partitions_edits_switches_and_determinism ... ok
+test default_held_stereo_rms_calibration ... ok
+test shaped_atmos_stress_cpu ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.16s
+
+     Running tests/oversampling.rs (target/release/deps/oversampling-1d6216c2a6d669cb)
+
+running 5 tests
+test v6_roundtrip_legacy_migration_validation_and_no_lanes ... ok
+test whole_engine_impulse_centre_all_four_latency_states_and_edit_latch ... ok
+test moving_drives_through_zero_edits_panic_and_lanes_partition_equally ... ok
+test frozen_pre_slice7_references ... ok
+test v6_off_matches_frozen_legacy_renders ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.53s
+
+     Running tests/preroll.rs (target/release/deps/preroll-64f0a76f413c0533)
+
+running 6 tests
+test launch_is_source_time_and_listener_position_waits_for_latency ... ok
+test zero_preroll_entry_points_are_byte_identical_and_top_is_immediate_with_preroll ... ok
+test sample_replacement_restarts_and_failed_calls_do_not_touch_preparation ... ok
+test edits_clamp_recompute_window_keep_generation_and_live_and_discard_old_dsp ... ok
+test edit_after_ready_restarts_instead_of_launching_stale_tails ... ok
+test every_cancellation_clears_warmed_audio_running_and_ready ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/realtime.rs (target/release/deps/realtime-45b8244858d0fcb5)
+
+running 15 tests
+test sampler_success_errors_render_detach_and_nonfinite_paths_never_allocate ... ok
+test sixteen_channels_reused_legacy_banks_and_sample_operations_never_allocate ... ok
+test chase_preparation_launch_restarts_and_cancellation_never_allocate ... ok
+test shaped_noise_edits_models_steals_and_resets_never_allocate ... ok
+test no_allocations_after_init ... ok
+test plate_warm_copies_and_fade_reversals_never_allocate ... ok
+test membrane_triggers_edits_steals_and_preroll_do_not_allocate ... ok
+test m10_modulation_slides_steal_tails_and_preroll_never_allocate ... ok
+test m12_metadata_restoration_restart_and_preroll_never_allocate ... ok
+test oversampling_all_stages_moving_zero_silent_edits_and_resets_never_allocate ... ok
+test preroll_dsp_edits_uploads_launch_and_every_cancel_never_allocate ... ok
+test glue_lanes_live_ramps_edits_replaces_and_panic_never_allocate ... ok
+test delay_taps_lanes_queued_fades_glides_and_reset_never_allocate ... ok
+test limiter_replaces_edits_live_changes_and_panic_never_allocate ... ok
+test full_song_tables_load_render_edits_reuse_and_reset_never_allocate ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.79s
+
+     Running tests/sample_abi.rs (target/release/deps/sample_abi-d18a40244dee4a8b)
+
+running 1 test
+test fallible_init_and_every_sample_export_allocate_only_during_init ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/sampler.rs (target/release/deps/sampler-0ef156a7f36bd415)
+
+running 11 tests
+test upload_state_atomic_chunks_and_high_slot_status ... ok
+test pool_first_fit_fragmentation_overflow_and_failed_replacement ... ok
+test stereo_separation_survives_full_render_graph ... ok
+test construction_leaves_the_sample_pool_pristine ... ok
+test transactional_song_loads_and_latched_geometry_live_gain ... ok
+test frozen_beat_swing_microtiming_ratchets_and_tempo_edits ... ok
+test queued_hits_resolve_replacement_and_missed_hits_stay_missed ... ok
+test failed_replacement_and_song_load_preserve_sample_audio_bit_for_bit ... ok
+test sample_actions_at_absolute_frames_are_partition_invariant ... ok
+test sampler_cpu_benchmark ... ok
+test limiter_sampler_cpu_benchmark ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+     Running tests/slice2.rs (target/release/deps/slice2-f4d5949254a03ca8)
+
+running 6 tests
+test reserved_groups_migrate_and_populated_groups_validate_transactionally ... ok
+test b_command_exponential_mapping_and_lane_override ... ok
+test pre_slice_v3_reference_render ... ok
+test articulation_and_plate_are_deterministic_across_partitions_and_edits ... ok
+test articulated_stab_stress_cpu ... ok
+test limiter_articulated_stab_stress_cpu ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.42s
+
+     Running tests/song_lanes.rs (target/release/deps/song_lanes-0b949b845ba62c45)
+
+running 16 tests
+test all_suffix_rejections_are_transactional_and_reads_are_checked ... ok
+test full_table_segment_lookup_covers_every_song_position_and_last_position ... ok
+test every_target_and_interpolation_zero_points_and_scope_overlap ... ok
+test pattern_masks_each_sample_then_song_resumes_at_boundary ... ok
+test frame_exact_segments_across_forward_and_repeated_pattern_boundaries ... ok
+test loop_toggles_only_affect_unscheduled_rows ... ok
+test endpoint_edits_are_frozen_through_reused_banks_and_base_edits_disarm_both ... ok
+test stop_panic_play_replace_and_failed_load_lifetimes ... ok
+test set_commands_cancel_both_scopes_and_each_rearms_at_own_point ... ok
+test slides_cancel_both_scopes_and_either_explicit_cutoff_point_stops_slide ... ok
+test maximum_blob_packed_storage_and_v8_legacy_v8_bank_reuse ... ok
+test no_chase_and_independent_scope_arming ... ok
+test wrap_and_every_loop_transition_cancel_before_destination_points ... ok
+test removal_retarget_emptying_and_compaction_keep_scope_target_identity ... ok
+test exact_pcm_partitions_1_37_128_at_three_rates_across_both_occurrences ... ok
+test frozen_v1_through_v7_and_empty_v8_are_bit_identical ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.16s
+
+   Doc-tests dubtracker_engine
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+--- m13-clippy.txt ---
+    Checking dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+
+--- m13-release-build.txt ---
+    Finished `release` profile [optimized] target(s) in 0.01s
+
+--- initial full debug suite (338 tests; four later tests also passed targeted in debug and in final full release suite) ---
+   Compiling dubtracker_engine v0.1.0 (/home/thl/.cache/dub-techno-sep/wt-m13/engine)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.72s
+     Running unittests src/lib.rs (target/debug/deps/dubtracker_engine-0ca276930e7bb2a8)
+
+running 164 tests
+test dsp::delay_tap_tests::queued_tap_fades_latest_target_mode_latch_and_clear ... ok
+test dsp::mix_tests::hp_bypass_crossfade_is_finite_and_retargets_without_jumping ... ok
+test dsp::mix_tests::neutral_eq_width_and_hp_are_bit_exact_even_with_filter_history ... ok
+test dsp::mix_tests::cached_bell_matches_unconditional_coefficients_bit_for_bit ... ok
+test dsp::tests::calibrated_damping_corner_from_impulse ... ok
+test dsp::tests::normalized_bandpass_has_unity_resonant_gain_across_q ... ok
+test dsp::tests::delay_small_signal_loop_gain_is_independent_of_drive ... ok
+test dsp::delay_tap_tests::tap_glide_uses_400ms_time_constant_at_all_rates ... ok
+test dsp::delay_tap_tests::crossfeed_identity_swap_mid_side_and_legacy_arithmetic ... ok
+test dsp::tests::oscillator_fundamentals_add_across_mix_and_pulse_width ... ok
+test engine::chase_tests::failed_conditions_and_probabilities_keep_controls_and_match_reserved_passes ... ok
+test dsp::delay_tap_tests::taps_never_enter_feedback_and_zero_gain_keeps_all_state_warm ... ok
+test engine::chase_tests::monotone_prefix_snapshots_match_normal_row_searches_bit_for_bit ... ok
+test engine::chase_tests::negative_micro_notes_clamp_at_launch_and_prefix_events_are_discarded ... ok
+test engine::chase_tests::loop_is_ignored_in_prefix_and_only_changes_launch_lookahead ... ok
+test dsp::mix_tests::split_width_matches_complementary_bands_and_preserves_mid ... ok
+test dsp::tests::settled_plate_is_bit_identical_and_inactive_tank_is_frozen ... ok
+test engine::chase_tests::request_captures_inheritance_defaults_and_restart_does_not_recapture ... ok
+test dsp::tests::delay_max_feedback_is_bounded_without_master_saturation ... ok
+test engine::note_chase_tests::gate_strict_boundary_g00_delayed_off_and_boundary_n ... ok
+test engine::chase_tests::long_prefix_preserves_cumulative_rounding_after_host_frame_translation ... ok
+test dsp::mix_tests::bell_and_butterworth_hp_match_analytic_complex_responses ... ok
+test engine::chase_tests::preparation_freezes_random_lfos_voices_smoothers_and_keeps_live_writes ... ok
+test dsp::delay_tap_tests::fractional_taps_match_independent_cubic_history_before_writes ... ok
+test engine::note_chase_tests::m13_kick_effective_sustain_eligibility ... ok
+test engine::note_chase_tests::ninety_six_members_restore_with_overflow_and_32_steal_tails ... ok
+test engine::note_chase_tests::missing_and_ready_looping_sampler_clear_and_empty_slot_does_nothing ... ok
+test engine::note_chase_tests::note_chase_live_latches_and_restart_and_cancellation_clear_metadata ... ok
+test dsp::tests::plate_model_changes_crossfade_warm_tails ... ok
+test engine::preroll_tests::negative_destination_note_is_already_sounding_before_launch_without_retrigger ... ok
+test engine::preroll_tests::mid_block_destination_is_not_rendered_and_remaining_rows_are_exact ... ok
+test engine::note_chase_tests::metadata_matches_independent_event_reference_all_boundaries ... ok
+test engine::shaping_tests::n_schedule_probability_condition_micro_delay_ratchets_duplicate_empty_and_off ... ok
+test engine::note_chase_tests::metadata_across_callback_budget_and_actual_edit_restart ... ok
+test engine::preroll_tests::single_sample_impulse_echo_has_analytic_frame_and_level_and_is_absent_without_preroll ... ok
+test dsp::delay_tap_tests::repeated_sine_retargets_have_no_clicks_in_both_modes ... ok
+test engine::shaping_tests::pitch_lfo_depth_is_twelve_semitones_and_ignores_unpitched_voices ... ok
+test engine::shaping_tests::phase_automation_is_chased_from_pattern_and_song_lanes ... ok
+test engine::preroll_tests::preroll_warmup_budget_restarts_and_respects_sample_rate_boundary ... ok
+test dsp::delay_tap_tests::tap_integer_impulses_exact_at_multiple_tempos_and_rates ... ok
+test engine::shaping_tests::synced_position_swung_fraction_wraps_and_stopped_hold ... ok
+test engine::shaping_tests::wrapped_row_zero_has_same_raw_phase_as_chased_row_zero ... ok
+test dsp::tests::calibrated_plate_legacy_equivalent ... ok
+test engine::tests::glue_coefficients_only_refresh_on_absolute_grid_despite_dirty_edits ... ok
+test engine::tests::glue_panic_and_nonfinite_output_recovery_clear_all_history ... ok
+test engine::shaping_tests::volume_lfo_matches_synced_envelope_uses_smoothed_depth_and_leaves_detector ... ok
+test engine::tests::master_drive_has_unity_small_signal_gain_and_post_saturation_trim ... ok
+test engine::tests::master_zero_drive_is_bit_exact_bypass ... ok
+test engine::tests::oversampling_panic_and_nonfinite_recovery_clear_histories_keep_applied_latency ... ok
+test engine::tests::song_ramps_keep_the_absolute_coefficient_grid_without_dirtying ... ok
+test dsp::tests::calibrated_plate_diffusion_extremes_are_stable ... ok
+test glue::tests::bypass_is_bit_exact_with_warm_detector_and_linked_asymmetric_gain ... ok
+test engine::tests::upper_lfos_and_voices_do_not_consume_the_legacy_rng ... ok
+test glue::tests::detector_transient_matches_independent_biquad_and_ten_ms_power_reference ... ok
+test glue::tests::injected_reduction_steps_measure_attack_and_release_time_constants ... ok
+test glue::tests::nonfinite_detector_input_rejected_before_history_commit_and_reset_recovers ... ok
+test glue::tests::ramp_has_exact_length_bounded_steps_and_continuous_rapid_reversals ... ok
+test engine::tests::glue_is_after_master_gain_and_before_drive_trim_and_limiter ... ok
+test limiter::tests::attack_anticipates_peak_and_release_is_smooth_with_requested_time_constant ... ok
+test limiter::tests::bypass_preserves_every_bit_and_enabled_delay_is_exact ... ok
+test limiter::tests::ceiling_holds_for_squares_dc_steps_extremes_and_random_bits ... ok
+test limiter::tests::ceiling_rounding_never_exceeds_the_physical_db_limit ... ok
+test limiter::tests::lowering_ceiling_bounds_already_buffered_audio ... ok
+test engine::shaping_tests::phase_live_target_applies_on_first_sample_and_free_shadow_is_unchanged ... ok
+test membrane::tests::modal_current_phase_strike_and_suppressed_modes_keep_advancing ... ok
+test glue::tests::steady_sines_follow_quadratic_knee_including_boundaries_and_ratio_extremes ... ok
+test membrane::tests::modal_sine_error_bound ... ok
+test membrane::tests::isolated_modal_partials_with_unity_common_plateau ... ok
+test noise::tests::endpoint_spectra_at_all_rates ... ok
+test membrane::tests::pitch_recurrence_and_ratio_error_bounds ... ok
+test noise::tests::isolated_butterworth_corners_clamps_and_crossed_filters ... ok
+test engine::chase_tests::note_metadata_replay_keeps_control_reference_points_bit_exact ... ok
+test noise::tests::stereo_colour_matches_independent_channels_bit_for_bit ... ok
+test engine::chase_tests::deterministic_retrigger_audio_matches_reset_full_render_reference ... ok
+test oversampling::tests::frozen_coefficients_generation_symmetry_zeros_and_frequency_limits ... ok
+test oversampling::tests::isolated_aliasing_hann_fft_at_both_rates ... ok
+test oversampling::tests::polyphase_matches_zero_stuff_filter_saturate_filter_keep_even_with_moving_drive ... ok
+test engine::preroll_tests::live_writes_and_release_during_preroll_follow_the_normal_sample_clock ... ok
+test oversampling::tests::zero_drive_impulses_linear_phase_delay_and_two_stage_magnitude ... ok
+test oversampling::tests::small_signal_gain_preserved_within_point_zero_one_db ... ok
+test params::tests::cached_commands_and_slides_match_original_f32_arithmetic ... ok
+test engine::chase_tests::control_reference_points_are_bit_exact ... ok
+test params::tests::mute_ramps_at_five_ms_slope_including_mid_ramp_retargeting ... ok
+test params::tests::other_toggles_and_enums_still_change_immediately ... ok
+test engine::shaping_tests::syncing_and_rim_body_leave_both_shared_rng_streams_unchanged ... ok
+test params::tests::prepared_lanes_match_original_segment_arithmetic_bit_for_bit ... ok
+test params::tests::replay_power_cache_is_bit_exact_through_hits_collisions_and_new_curves ... ok
+test sample::pitched_tests::once_modulated_one_shot_never_snaps_back_to_age_times_increment ... ok
+test sample::pitched_tests::varying_rate_integrates_in_all_modes_sync_slices_and_reverse ... ok
+test sample::tests::allocator_matches_independent_occupancy_map_and_all_64_slots ... ok
+test sample::tests::hermite_matches_independent_polynomial_and_stereo ... ok
+test sample::tests::loop_mapping_large_increments_and_crossfade_periods ... ok
+test sample::tests::overlap_is_linear_continuous_and_capped ... ok
+test sample::tests::rates_sync_durations_and_slice_durations ... ok
+test sample::tests::subregion_loops_never_read_outside_markers_and_generation_blocks_reuse ... ok
+test sample::tests::tiny_regions_boundaries_reverse_and_slices ... ok
+test sample::tests::unsynced_loop_intro_matches_unwrapped_hermite_at_entry ... ok
+test shaping::phase_tests::phase_one_selects_next_random_cycle_and_fractional_offsets_shift_hashes ... ok
+test params::tests::prepared_modulation_and_smoothing_match_original_bit_for_bit ... ok
+test shaping::tests::slide_linear_semitones_exact_endpoint_and_retarget ... ok
+test shaping::tests::synced_random_uses_frozen_hash_and_smoothstep_including_high_cycle_bits ... ok
+test shaping::tests::pitch_contour_formula_within_five_cents_at_all_rates ... ok
+test sub_drive::tests::finite_ramp_retarget_exact_zero_and_creation ... ok
+test sub_drive::tests::blocker_formula_dc_rejection_fade_and_history ... ok
+test engine::shaping_tests::synced_raw_matches_played_chased_and_private_preroll_at_fractional_swung_boundaries ... ok
+test voice::m11_tests::explicit_member_identity_and_release_steal_gain_state ... ok
+test params::tests::grouped_lanes_match_two_scope_evaluation_through_mask_and_live_changes ... ok
+test voice::m11_tests::member_n_ramp_is_independent_of_empty_tracker_volume_and_latches_current_patch ... ok
+test voice::m11_tests::membrane_n_keeps_latched_state_extra_notes_are_fresh_and_ordinary_hits_retrigger ... ok
+test voice::m11_tests::membrane_no_legacy_base_clamp_and_suppressed_modes_recover_after_pitch_drop ... ok
+test voice::m11_tests::membrane_strike_uses_one_noise_draw_including_zero_strike_and_steal_tails ... ok
+test voice::m11_tests::membrane_trigger_cache_matches_uncached_state_after_each_parameter_edit ... ok
+test voice::m11_tests::sub_bounce_legato_ratchet_and_n_restart_rules ... ok
+test voice::m12_tests::bed_gain_refresh_keeps_state_and_does_not_scale_hiss_crackle_or_model_zero ... ok
+test voice::m12_tests::one_pole_formula_every_sample_and_resonance_independence ... ok
+test voice::m12_tests::restoration_starts_each_member_at_recorded_pitch_gain_and_envelope_scale ... ok
+test noise::tests::fixed_covariance_normalises_endpoints_and_intermediate_colours ... ok
+test voice::m12_tests::slope_latches_through_refresh_n_and_steals_but_fresh_ratchets_relatch ... ok
+test voice::m11_tests::member_identity_survives_all_voicings_and_levels_do_not_change_allocation_or_velocity ... ok
+test voice::m13_tests::kick_live_enable_decay_edit_and_single_post_filter_amplitude ... ok
+test voice::m12_tests::second_harmonic_formula_uses_instantaneous_unlimited_frequency ... ok
+test noise::tests::private_motion_is_smooth_bounded_and_starts_at_first_target ... ok
+test voice::m13_tests::kick_tail_zero_keeps_legacy_output_lifetime_and_random_stream ... ok
+test voice::m13_tests::steals_copy_tail_and_blocker_reuse_keeps_state_clear_resets ... ok
+test voice::sampler_tests::free_detaches_voices_and_steal_tails_and_preserves_routes ... ok
+test voice::sampler_tests::free_immediately_after_steal_keeps_last_rendered_output ... ok
+test voice::sampler_tests::overlapping_residuals_end_at_their_own_deadlines ... ok
+test voice::sampler_tests::stereo_filters_and_live_envelope_update_without_retargeting_playback ... ok
+test oversampling::tests::long_silence_and_tiny_inputs_never_store_denormals ... ok
+test voice::shaping_tests::n_eligibility_slot_preview_held_and_other_instruments ... ok
+test voice::shaping_tests::n_extra_notes_start_fresh_extra_voices_release_and_volume_uses_one_pole ... ok
+test voice::shaping_tests::n_overrides_sub_glide_reaches_exact_endpoint_and_note_off_releases ... ok
+test voice::shaping_tests::n_preserves_state_maps_sorted_pitch_and_allocation_and_retargets ... ok
+test voice::shaping_tests::n_starts_stab_slide_from_current_tuned_pitch_after_instrument_edit ... ok
+test voice::shaping_tests::pitch_envelope_precedes_frequency_cap_and_glide_is_unmodulated ... ok
+test voice::shaping_tests::pitch_lfo_scales_release_and_steal_tail_oscillators_and_caps_final_increment ... ok
+test voice::shaping_tests::rim_body_exponential_decay_reuses_draw_and_hp_ignores_note_tune ... ok
+test voice::shaping_tests::sub_legato_keeps_pitch_envelope_ratchet_relatches_and_n_never_restarts ... ok
+test voice::tests::atmos_models_latch_reuse_state_and_consume_identical_shared_draws ... ok
+test voice::m13_tests::kick_parallel_attack_decay_scale_and_corrected_target ... ok
+test voice::tests::atmos_reuse_requires_held_voice_matching_channel_kind_and_preview ... ok
+test voice::tests::atmos_volume_ramps_from_current_gain_and_reaches_tracker_target ... ok
+test voice::m13_tests::sub_full_sum_drive_before_lp_and_instantaneous_frequency ... ok
+test voice::tests::cached_envelopes_match_unconditional_preparation_bit_for_bit ... ok
+test voice::tests::drift_approximation_matches_exp2_across_full_range ... ok
+test voice::shaping_tests::measured_oscillator_pitch_envelope_and_latching_ignore_e ... ok
+test voice::tests::atmos_retrigger_preserves_envelope_and_noise_and_refreshes_parameters ... ok
+test voice::m13_tests::kick_weighted_lifetime_effective_sustain_and_releases ... ok
+test voice::tests::fast_stab_envelope_is_independent_of_parameter_refresh ... ok
+test voice::tests::stab_phase_latches_and_drift_stream_is_separate_and_bounded ... ok
+test voice::tests::stab_velocity_opens_filter_using_unsquared_volume ... ok
+test sub_drive::tests::normalization_table_against_independent_quadrature ... ok
+test voice::tests::stab_articulation_is_independent_of_other_voices_and_noise_consumption ... ok
+test engine::tests::idle_skip_is_bit_exact_through_controls_reactivation_and_detached_tails ... ok
+test voice::m11_tests::bounce_measured_contours_latching_e_and_tail_continuity ... ok
+test engine::shaping_tests::volume_target_scales_dry_sends_and_throws_before_independent_duck_gains ... ok
+test voice::tests::crackle_bernoulli_counts_white_arrivals_and_isolated_exp_decay ... ok
+test membrane::tests::modal_decay_is_within_point_one_db_above_minus_sixty ... ok
+test dsp::tests::calibrated_plate_rt60 ... ok
+test oversampling::tests::zero_drive_reference_sines_and_residual_sweep ... ok
+test engine::note_chase_tests::fresh_voice_audio_oracle_chased_and_preroll_sample_exact ... ok
+test glue::tests::detector_matches_digital_reference_stereo_levels_and_ten_ms_average ... ok
+test engine::note_chase_tests::m13_fresh_tail_and_drive_chase_preroll_sample_oracle ... ok
+test engine::preroll_tests::preroll_matches_independent_sample_oracle_across_clocks_boundaries_and_latency ... ok
+
+test result: ok. 164 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.37s
+
+     Running tests/automation.rs (target/debug/deps/automation-cd633b752f2588a2)
+
+running 18 tests
+test lane_targets_retain_normal_smoothing ... ok
+test repeated_endpoint_edits_preserve_frozen_rows_across_bank_swaps ... ok
+test v1_v2_exact_lengths_maximum_and_reused_banks ... ok
+test base_edit_cancels_until_explicit_point_even_in_frozen_continuations ... ok
+test live_masks_ramp_stop_panic_play_and_replace_lifetimes ... ok
+test point_conversion_and_step_holds_are_distinct_from_commands ... ok
+test mid_pattern_play_does_not_chase_and_later_points_arm ... ok
+test commands_win_in_channel_fx_order_and_cancel_until_explicit_point ... ok
+test ramps_use_absolute_ceil_frames_fractional_rows_and_normalized_curves ... ok
+test cutoff_points_stop_slides_and_later_slide_wins_at_tick_zero ... ok
+test swapping_lane_slots_preserves_target_cancellation_until_explicit_point ... ok
+test loops_and_pattern_boundaries_cancel_continuations_but_keep_values ... ok
+test removing_first_lane_preserves_compacted_ramp_across_block_partitions ... ok
+test failed_lane_load_preserves_audio_transport_and_ramps ... ok
+test removing_retargeting_or_emptying_lane_holds_at_first_unscheduled_row ... ok
+test lane_validation_all_targets_interpolations_and_unused_fields ... ok
+test eight_ramps_and_edits_are_bit_identical_across_block_partitions ... ok
+test eight_exponential_ramps_cpu ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.74s
+
+     Running tests/channels16.rs (target/debug/deps/channels16-71221ef8266e878d)
+
+running 10 tests
+test v7_decode_reencode_roundtrip_preserves_upper_channels ... ok
+test upper_notes_lanes_live_ids_preview_bounds_status_and_ack ... ok
+test maximum_v7_and_capacity_plus_one ... ok
+test legacy_reuse_clears_all_upper_channels_and_absent_patterns ... ok
+test version_channel_mismatch_and_lane_boundaries_are_transactional ... ok
+test channel_order_fx_order_and_channel15_lane_cancellation ... ok
+test legacy_duck_source_values_and_all_lane_points_migrate ... ok
+test sixteen_channel_ratchets_gates_overlap_and_drop_newest_deterministically ... ok
+test sixteen_channel_partitions_at_three_rates ... ok
+test genuine_v1_to_v6_frozen_renders_and_v7_padding_are_bit_identical ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.69s
+
+     Running tests/chase.rs (target/debug/deps/chase-b80d6bf31ef23312)
+
+running 5 tests
+test empty_prefix_launches_next_call_and_full_frame_halves_survive_ack ... ok
+test newer_requests_restart_ready_or_running_and_status_survives_ack ... ok
+test rejected_loads_and_invalid_calls_leave_preparation_untouched ... ok
+test edit_restarts_latest_revision_clamps_and_keeps_request_defaults_and_live ... ok
+test replace_stop_panic_and_unchased_play_cancel_even_when_ready ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+
+     Running tests/delay.rs (target/debug/deps/delay-fd4129dd74aa8b9e)
+
+running 6 tests
+test malformed_v4_and_all_old_sentinels_reject_transactionally ... ok
+test v4_zero_group_roundtrip_and_old_reserved_bytes ... ok
+test lanes_enforce_since_for_every_global_and_channel_target ... ok
+test all_tap_lanes_live_edits_modes_tempo_and_mute_are_partition_invariant ... ok
+test v4_neutral_taps_match_v3_at_four_rates ... ok
+test frozen_pre_slice5_references ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.87s
+
+     Running tests/engine.rs (target/debug/deps/engine-509226f5cd466d67)
+
+running 29 tests
+test chord_voicings ... ok
+test hash_vectors ... ok
+test default_instrument_live_override_survives_play ... ok
+test initialization_sample_rate_lower_boundary ... ok
+test blob_validation_and_transactionality ... ok
+test inheritance_is_musical_and_previews_do_not_change_it ... ok
+test instrument_edit_affects_sounding_voice_immediately ... ok
+test overflow_is_bounded_and_voice_stealing_releases_oldest ... ok
+test event_trace ... ok
+test frozen_clock_edits_and_absolute_restart ... ok
+test edit_snapshots_replace_and_param_lifetimes ... ok
+test status_ack_preview_and_errors ... ok
+test sub_glides_and_preview_volume_uses_tracker_scale ... ok
+test probability_conditions_and_reserved_pass ... ok
+test tick_slides_commands_and_independent_gates ... ok
+test live_zero_master_drive_reaches_exact_bypass ... ok
+test swing_micro_and_fractional_timing ... ok
+test output_trim_scales_rendered_audio_after_master_saturation ... ok
+test per_sample_nonfinite_recovery ... ok
+test atmos_volume_changes_are_bit_identical_across_block_partitions ... ok
+test malformed_blobs_never_panic ... ok
+test extreme_valid_voice_parameters_at_supported_rates ... ok
+test dynamic_controls_remain_partition_invariant ... ok
+test muted_channel_throws_do_not_reach_delay ... ok
+test block_partition_invariance ... ok
+test dense_timing_benchmark ... ok
+test default_instrument_peak_calibration ... ok
+test looping_atmos_bed_has_no_level_dips_and_note_off_releases ... ok
+test feedback_60_seconds_finite_and_bounded ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.55s
+
+     Running tests/glue.rs (target/debug/deps/glue-967936e15dbec9f7)
+
+running 7 tests
+test v5_nonfinite_ranges_reserved_slot_and_zero_groups_reject_transactionally ... ok
+test glue_lanes_enforce_version_and_enabled_is_never_a_lane ... ok
+test v5_defaults_valid_zeros_and_legacy_bytes_roundtrip ... ok
+test edit_load_keeps_detector_envelope_and_ramp_while_replace_resets ... ok
+test glue_all_lanes_live_edits_resets_and_reversals_are_partition_invariant ... ok
+test v5_settled_bypass_matches_all_legacy_versions ... ok
+test frozen_pre_slice6_references ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.76s
+
+     Running tests/limiter.rs (target/debug/deps/limiter-3772304399cab3f4)
+
+running 5 tests
+test reserved_limiter_group_migrates_and_partial_groups_validate ... ok
+test reported_delay_matches_engine_audio_and_replace_discards_buffer ... ok
+test enabled_latches_only_on_successful_replace_and_ack_preserves_latency ... ok
+test deterministic_across_all_block_sizes_and_edits_keep_audio_state ... ok
+test feedback_runaway_is_bounded_after_output_trim_and_metered_after_limiter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.02s
+
+     Running tests/m10.rs (target/debug/deps/m10-2b44ebb7f8847cae)
+
+running 5 tests
+test lfo_target_migration_rounding_empty_points_and_since_checks ... ok
+test isolated_rim_body_calibration_at_unity ... ok
+test version_eight_lfo_lanes_frozen_pcm ... ok
+test neutral_v9_and_legacy_v8_are_bit_identical_with_both_lane_scopes_and_partitions ... ok
+test modulation_render_partition_invariance_with_swing_wraps_and_notes ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.96s
+
+     Running tests/m11.rs (target/debug/deps/m11-152a7a6f89a42906)
+
+running 5 tests
+test type_and_phase_version_gates ... ok
+test membrane_calibration ... ok
+test enabled_m11_partition_invariance_with_wraps_n_ratchets_live_edits_and_both_domains ... ok
+test frozen_m10_native_pcm ... ok
+test every_frozen_legacy_version_matches_neutral_v10_and_block_partitions has been running for over 60 seconds
+test every_frozen_legacy_version_matches_neutral_v10_and_block_partitions ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 80.67s
+
+     Running tests/m12.rs (target/debug/deps/m12-44a7532dea0b2711)
+
+running 4 tests
+test chords_version_gate_and_legacy_parameter_slots ... ok
+test new_chords_all_voicings_and_preview_validation ... ok
+test sub_harmonic2_spectral_ratio ... ok
+test bed_calibration ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.67s
+
+     Running tests/m12_compat.rs (target/debug/deps/m12_compat-f25f08d6895ffbcc)
+
+running 1 test
+test frozen_native_all_versions_neutral_v11_and_partitions has been running for over 60 seconds
+test frozen_native_all_versions_neutral_v11_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 95.73s
+
+     Running tests/m13.rs (target/debug/deps/m13-31d4e06d86e30653)
+
+running 3 tests
+test enabled_live_edits_gates_ratchets_steals_and_partitions ... ok
+test older_slots_ignore_junk_and_nan_preserve_note_chase ... ok
+test built_sub_harmonic_table_55_hz_lp_2000 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.11s
+
+     Running tests/m13_compat.rs (target/debug/deps/m13_compat-14bfc5ad4fa6731d)
+
+running 1 test
+test frozen_m13_native_versions_demos_neutral_and_partitions has been running for over 60 seconds
+test frozen_m13_native_versions_demos_neutral_and_partitions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 875.66s
+
+     Running tests/mix.rs (target/debug/deps/mix-6cb057d9cdd71893)
+
+running 9 tests
+test old_slots_use_legacy_values_and_v3_validates_transactionally ... ok
+test new_neutral_controls_reach_exact_bypass_after_smoothing ... ok
+test v2_pre_m8_reference_render ... ok
+test return_eq_width_are_outside_feedback_and_delay_feed_uses_processed_signal ... ok
+test independent_return_amounts_only_duck_their_own_return ... ok
+test return_ducking_and_faders_never_change_feedback_or_delay_to_reverb ... ok
+test v2_matches_explicit_v3_legacy_settings ... ok
+test independent_send_and_throw_ducking_and_legacy_routing ... ok
+test every_new_lane_is_partition_invariant_with_live_edits_and_failed_loads ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.87s
+
+     Running tests/noise.rs (target/debug/deps/noise-e9910070fdeaa649)
+
+running 6 tests
+test atmos_reserved_migration_and_validation_are_transactional ... ok
+test legacy_ignores_all_shaped_controls ... ok
+test model_zero_pre_change_goldens ... ok
+test shaped_noise_four_rate_partitions_edits_switches_and_determinism ... ok
+test default_held_stereo_rms_calibration ... ok
+test shaped_atmos_stress_cpu ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.34s
+
+     Running tests/oversampling.rs (target/debug/deps/oversampling-638949c2f7412136)
+
+running 5 tests
+test v6_roundtrip_legacy_migration_validation_and_no_lanes ... ok
+test whole_engine_impulse_centre_all_four_latency_states_and_edit_latch ... ok
+test moving_drives_through_zero_edits_panic_and_lanes_partition_equally ... ok
+test frozen_pre_slice7_references ... ok
+test v6_off_matches_frozen_legacy_renders ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.56s
+
+     Running tests/preroll.rs (target/debug/deps/preroll-8c0e00a798396380)
+
+running 6 tests
+test launch_is_source_time_and_listener_position_waits_for_latency ... ok
+test zero_preroll_entry_points_are_byte_identical_and_top_is_immediate_with_preroll ... ok
+test sample_replacement_restarts_and_failed_calls_do_not_touch_preparation ... ok
+test edits_clamp_recompute_window_keep_generation_and_live_and_discard_old_dsp ... ok
+test edit_after_ready_restarts_instead_of_launching_stale_tails ... ok
+test every_cancellation_clears_warmed_audio_running_and_ready ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.83s
+
+     Running tests/realtime.rs (target/debug/deps/realtime-3e8c1856d8d05804)
+
+running 15 tests
+test sampler_success_errors_render_detach_and_nonfinite_paths_never_allocate ... ok
+test sixteen_channels_reused_legacy_banks_and_sample_operations_never_allocate ... ok
+test chase_preparation_launch_restarts_and_cancellation_never_allocate ... ok
+test shaped_noise_edits_models_steals_and_resets_never_allocate ... ok
+test membrane_triggers_edits_steals_and_preroll_do_not_allocate ... ok
+test no_allocations_after_init ... ok
+test plate_warm_copies_and_fade_reversals_never_allocate ... ok
+test m10_modulation_slides_steal_tails_and_preroll_never_allocate ... ok
+test m12_metadata_restoration_restart_and_preroll_never_allocate ... ok
+test oversampling_all_stages_moving_zero_silent_edits_and_resets_never_allocate ... ok
+test glue_lanes_live_ramps_edits_replaces_and_panic_never_allocate ... ok
+test preroll_dsp_edits_uploads_launch_and_every_cancel_never_allocate ... ok
+test limiter_replaces_edits_live_changes_and_panic_never_allocate ... ok
+test delay_taps_lanes_queued_fades_glides_and_reset_never_allocate ... ok
+test full_song_tables_load_render_edits_reuse_and_reset_never_allocate ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.45s
+
+     Running tests/sample_abi.rs (target/debug/deps/sample_abi-420f8793fabece66)
+
+running 1 test
+test fallible_init_and_every_sample_export_allocate_only_during_init ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/sampler.rs (target/debug/deps/sampler-ecd185a0a8949f08)
+
+running 11 tests
+test upload_state_atomic_chunks_and_high_slot_status ... ok
+test stereo_separation_survives_full_render_graph ... ok
+test pool_first_fit_fragmentation_overflow_and_failed_replacement ... ok
+test construction_leaves_the_sample_pool_pristine ... ok
+test transactional_song_loads_and_latched_geometry_live_gain ... ok
+test frozen_beat_swing_microtiming_ratchets_and_tempo_edits ... ok
+test queued_hits_resolve_replacement_and_missed_hits_stay_missed ... ok
+test failed_replacement_and_song_load_preserve_sample_audio_bit_for_bit ... ok
+test sample_actions_at_absolute_frames_are_partition_invariant ... ok
+test limiter_sampler_cpu_benchmark ... ok
+test sampler_cpu_benchmark ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.88s
+
+     Running tests/slice2.rs (target/debug/deps/slice2-0648a04b2269b8e6)
+
+running 6 tests
+test b_command_exponential_mapping_and_lane_override ... ok
+test reserved_groups_migrate_and_populated_groups_validate_transactionally ... ok
+test pre_slice_v3_reference_render ... ok
+test articulation_and_plate_are_deterministic_across_partitions_and_edits ... ok
+test articulated_stab_stress_cpu ... ok
+test limiter_articulated_stab_stress_cpu ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.09s
+
+     Running tests/song_lanes.rs (target/debug/deps/song_lanes-b94487c84a4be9d0)
+
+running 16 tests
+test all_suffix_rejections_are_transactional_and_reads_are_checked ... ok
+test full_table_segment_lookup_covers_every_song_position_and_last_position ... ok
+test frame_exact_segments_across_forward_and_repeated_pattern_boundaries ... ok
+test pattern_masks_each_sample_then_song_resumes_at_boundary ... ok
+test every_target_and_interpolation_zero_points_and_scope_overlap ... ok
+test stop_panic_play_replace_and_failed_load_lifetimes ... ok
+test loop_toggles_only_affect_unscheduled_rows ... ok
+test slides_cancel_both_scopes_and_either_explicit_cutoff_point_stops_slide ... ok
+test endpoint_edits_are_frozen_through_reused_banks_and_base_edits_disarm_both ... ok
+test set_commands_cancel_both_scopes_and_each_rearms_at_own_point ... ok
+test no_chase_and_independent_scope_arming ... ok
+test maximum_blob_packed_storage_and_v8_legacy_v8_bank_reuse ... ok
+test wrap_and_every_loop_transition_cancel_before_destination_points ... ok
+test removal_retarget_emptying_and_compaction_keep_scope_target_identity ... ok
+test exact_pcm_partitions_1_37_128_at_three_rates_across_both_occurrences ... ok
+test frozen_v1_through_v7_and_empty_v8_are_bit_identical ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.38s
+
+   Doc-tests dubtracker_engine
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+CPU GATES: machine loaded; other agents rendering audio.
+Our tests, golden renders, and builds have completed before timing.
+No peak discarded, no gate relaxed. Quiet-machine rerun belongs to Claude.
+
+M11: 2026-11-25 21:15:28 +0900
+COMMAND: taskset -c 7 node --no-liftoff tests/m11-wasm.mjs
+DT_WASM=/home/thl/.cache/dub-techno-sep/wt-m13/engine/target/m13-bench/wasm32-unknown-unknown/release/dubtracker_engine.wasm
+ 21:15:28 up 8 days, 13:50,  1 user,  load average: 5.76, 6.79, 7.54
+M11 host: load 5.76 / 6.79 / 7.54; 16 logical CPUs
+M11 membrane: 1023.44 us / 128 frames; 32 voices + 32 tails asserted (every warm-up sample / every timed block), six audible modes, strike, moving envelope/bounce, synced phase/pitch/volume, 16 strips, full lanes and FX; gate 950 us; load 5.76 / 6.79 / 7.54
+Preroll timing host: load averages 5.76, 6.79, 7.54; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1773.69 us (render, callback 168, rows 11->10), gate 2000 us; prefix 131.11 us, initialization 671.36 us, render 1773.69 us, launch 997.66 us; 420 warm-up callbacks; load 5.76 / 6.79 / 7.54
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":92.39,"render":689.74,"edit/restart":1037.99,"sample/restart":173.58,"request/render":747.1,"panic":337.06,"replace":563.26,"ordinary play":672.45,"newer request":74.24,"cancel/restart":31.1,"preparation/launch":1773.69}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1533.81 us (render, callback 65, rows 31->31), gate 2000 us; prefix 50.64 us, initialization 700.11 us, render 1533.81 us, launch 964.82 us; 822 warm-up callbacks; load 5.54 / 6.72 / 7.52
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":80.98,"render":683.49,"edit/restart":499.01,"sample/restart":63.42,"request/render":760.04,"panic":184.14,"replace":583.66,"ordinary play":704.68,"newer request":63.46,"cancel/restart":24.11,"preparation/launch":1533.81}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 13029.90 us (render, callback 327, rows 14->14), gate 1000 us; prefix 96.25 us, initialization 736.78 us, render 13029.90 us, launch 708.82 us; 1610 warm-up callbacks; load 5.54 / 6.72 / 7.52
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":96.45,"render":761.53,"edit/restart":477.3,"sample/restart":50.32,"request/render":814.98,"panic":197.8,"replace":564.04,"ordinary play":717.97,"newer request":83.19,"cancel/restart":40.89,"preparation/launch":13029.9}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1709.07 us (render, callback 2945, rows 4->4), gate 1000 us; prefix 83.10 us, initialization 839.73 us, render 1709.07 us, launch 719.50 us; 3217 warm-up callbacks; load 5.50 / 6.70 / 7.50
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":124.47,"render":877.24,"edit/restart":492.7,"sample/restart":46.81,"request/render":978.61,"panic":268.56,"replace":843.33,"ordinary play":935.8,"newer request":82.31,"cancel/restart":41.68,"preparation/launch":1709.07}
+Preroll timing final load averages: 5.50, 6.70, 7.50
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":96000,"rows":16,"calls":1610,"preparationMs":2145.3333333333335,"peakMs":13.02990200000022,"peakKind":"render, callback 327, rows 14->14","phasePeaks":{"prefix":0.09625000000050932,"initialization":0.7367780000004132,"render":13.02990200000022,"launch":0.7088180000000648},"callbackPeaks":{"request":0.09645000000000437,"render":0.7615269999996599,"edit/restart":0.47729900000013004,"sample/restart":0.05032000000028347,"request/render":0.814976999999999,"panic":0.1977999999999156,"replace":0.5640379999995275,"ordinary play":0.717967999999928,"newer request":0.08318900000085705,"cancel/restart":0.0408900000002177,"preparation/launch":13.02990200000022},"load":[5.54,6.72,7.52]}
+    at runPrerollTests (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/preroll-wasm.mjs:148:26)
+    at runM11Tests (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m11-wasm.mjs:40:5)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m11-wasm.mjs:48:1
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+node:internal/modules/esm/module_job:702
+    return this.module.evaluateSync();
+                       ^
+
+AssertionError [ERR_ASSERTION]: M11 membrane CPU gate: 1023.44 us
+    at runM11Tests (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m11-wasm.mjs:41:1)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m11-wasm.mjs:48:1
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.12.0
+M11 exit code: 1
+ 21:15:39 up 8 days, 13:50,  1 user,  load average: 5.50, 6.70, 7.50
+
+M12: 2026-11-25 21:15:39 +0900
+COMMAND: taskset -c 7 node --no-liftoff tests/m12-wasm.mjs
+DT_WASM=/home/thl/.cache/dub-techno-sep/wt-m13/engine/target/m13-bench/wasm32-unknown-unknown/release/dubtracker_engine.wasm
+ 21:15:39 up 8 days, 13:50,  1 user,  load average: 5.50, 6.70, 7.50
+host load [ 5.5, 6.7, 7.5 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":350.3589999999974,"totalMs":3.4931799999999953,"latencyMs":88.39267799999999,"launchUs":392.6779999999894,"load":[5.5,6.7,7.5]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":114.25900000000411,"totalMs":3.2340309999999874,"latencyMs":88.39088900000002,"launchUs":390.8890000000156,"load":[5.5,6.7,7.5]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":130.87999999999056,"totalMs":3.223280999999986,"latencyMs":88.40896899999998,"launchUs":408.9689999999848,"load":[5.5,6.7,7.5]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":447.91900000001306,"totalMs":9.460672999999986,"latencyMs":88.77058799999998,"launchUs":770.5879999999752,"load":[5.5,6.7,7.5]}
+non-preroll launch, noteChase 0: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":141.3000000000011,"totalMs":3.4570400000000063,"latencyMs":88.61266799999999,"launchUs":612.6679999999851,"load":[5.5,6.7,7.5]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":986.164828,"load":[5.5,6.7,7.5]}
+GATE FAILED: audio 0/5/0 mean 986.16 us
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":1019.395923,"load":[5.5,6.7,7.5]}
+GATE FAILED: audio 0/5/1 mean 1019.40 us
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":961.2840619999997,"load":[5.7,6.72,7.51]}
+GATE FAILED: audio 0/mixed/1 mean 961.28 us
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":888.9493539999994,"load":[5.7,6.72,7.51]}
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":973.1896310000002,"load":[5.7,6.72,7.51]}
+GATE FAILED: audio 0/8/0 mean 973.19 us
+preroll 48000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 5.70, 6.72, 7.51; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1486.46 us (render, callback 137, rows 12->12), gate 2000 us; prefix 168.64 us, initialization 682.23 us, render 1486.46 us, launch 563.25 us; 420 warm-up callbacks; load 5.70 / 6.72 / 7.51
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":95.92,"render":665.41,"edit/restart":1159.28,"sample/restart":78.14,"request/render":711.51,"panic":314.91,"replace":576.17,"ordinary play":667.09,"newer request":73.88,"cancel/restart":33.27,"preparation/launch":1486.46}
+GATE FAILED: preroll 0/48000/32 peak 2078.41 us
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 2078.41 us (render, callback 773, rows 2->2), gate 2000 us; prefix 51.53 us, initialization 716.26 us, render 2078.41 us, launch 841.33 us; 822 warm-up callbacks; load 5.64 / 6.69 / 7.49
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":124.32,"render":773.59,"edit/restart":523.19,"sample/restart":42.34,"request/render":705.46,"panic":174.04,"replace":562.25,"ordinary play":727.3,"newer request":62.61,"cancel/restart":23.83,"preparation/launch":2078.41}
+GATE FAILED: preroll 0/96000/16 peak 1017.92 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1017.92 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 84.69 us, initialization 662.00 us, render 1017.92 us, launch 541.58 us; 1610 warm-up callbacks; load 5.64 / 6.69 / 7.49
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":110.05,"render":661.85,"edit/restart":493.62,"sample/restart":50.5,"request/render":705.83,"panic":191.46,"replace":575.77,"ordinary play":655.59,"newer request":83.57,"cancel/restart":46.45,"preparation/launch":1017.92}
+GATE FAILED: preroll 0/96000/32 peak 1342.65 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1342.65 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 85.19 us, initialization 673.66 us, render 1342.65 us, launch 574.51 us; 3217 warm-up callbacks; load 5.99 / 6.74 / 7.51
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":97.92,"render":675.33,"edit/restart":489.85,"sample/restart":49.38,"request/render":719.26,"panic":192.13,"replace":572.35,"ordinary play":657.99,"newer request":80,"cancel/restart":40.92,"preparation/launch":1342.65}
+Preroll timing final load averages: 5.99, 6.74, 7.51
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":32,"calls":822,"preparationMs":2189.3333333333335,"peakMs":2.0784140000014304,"peakKind":"render, callback 773, rows 2->2","phasePeaks":{"prefix":0.051529999999729625,"initialization":0.7162579999994705,"render":2.0784140000014304,"launch":0.8413280000004306},"callbackPeaks":{"request":0.12432000000080734,"render":0.7735880000000179,"edit/restart":0.5231890000004569,"sample/restart":0.042339999999967404,"request/render":0.7054580000003625,"panic":0.17403899999953865,"replace":0.5622480000001815,"ordinary play":0.727298000000701,"newer request":0.06260999999994965,"cancel/restart":0.023830000000089058,"preparation/launch":2.0784140000014304},"load":[5.64,6.69,7.49]}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":445.0589999996737,"totalMs":12.693982999999207,"latencyMs":88.33142899999984,"launchUs":331.42899999984365,"load":[5.99,6.74,7.51]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":454.26899999984016,"totalMs":12.714552999999796,"latencyMs":88.31247900000017,"launchUs":312.4790000001667,"load":[5.99,6.74,7.51]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":607.6389999998355,"totalMs":14.79457800000091,"latencyMs":88.63214899999912,"launchUs":632.1489999991172,"load":[5.99,6.74,7.51]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":811.3379999995232,"totalMs":18.086268000000928,"latencyMs":88.29077900000084,"launchUs":290.779000000839,"load":[5.99,6.74,7.51]}
+non-preroll launch, noteChase 1: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":852.6079999992362,"totalMs":4.568717000000106,"latencyMs":88.6427879999992,"launchUs":642.7879999992001,"load":[5.99,6.74,7.51]}
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":908.980290999998,"load":[5.99,6.74,7.51]}
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":1257.0003399999987,"load":[5.91,6.72,7.49]}
+GATE FAILED: audio 1/5/1 mean 1257.00 us
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":822.3059530000028,"load":[5.91,6.72,7.49]}
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":861.227562,"load":[5.91,6.72,7.49]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":1012.5785479999977,"load":[5.91,6.72,7.49]}
+GATE FAILED: audio 1/8/0 mean 1012.58 us
+preroll 48000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 5.91, 6.72, 7.49; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1631.79 us (render, callback 333, rows 4->4), gate 2000 us; prefix 309.62 us, initialization 586.70 us, render 1631.79 us, launch 566.60 us; 420 warm-up callbacks; load 5.91 / 6.72 / 7.49
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":364.15,"render":590.26,"edit/restart":741.68,"sample/restart":310.2,"request/render":674.35,"panic":175.78,"replace":563.62,"ordinary play":641.73,"newer request":329.02,"cancel/restart":24.05,"preparation/launch":1631.79}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1860.22 us (render, callback 670, rows 7->6), gate 2000 us; prefix 400.32 us, initialization 886.16 us, render 1860.22 us, launch 873.88 us; 822 warm-up callbacks; load 7.20 / 6.97 / 7.57
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":471.09,"render":913.02,"edit/restart":1203.44,"sample/restart":401.55,"request/render":1032.84,"panic":310.72,"replace":1029.91,"ordinary play":982.33,"newer request":431.01,"cancel/restart":27.46,"preparation/launch":1860.22}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 801.63 us (render, callback 375, rows 13->13), gate 1000 us; prefix 302.44 us, initialization 572.55 us, render 801.63 us, launch 543.01 us; 1610 warm-up callbacks; load 7.20 / 6.97 / 7.57
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":375.6,"render":589.72,"edit/restart":752.9,"sample/restart":307.45,"request/render":697.46,"panic":189.91,"replace":575.1,"ordinary play":646.96,"newer request":341.55,"cancel/restart":40.97,"preparation/launch":801.63}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 839.18 us (render, callback 1265, rows 20->20), gate 1000 us; prefix 255.28 us, initialization 572.70 us, render 839.18 us, launch 558.59 us; 3217 warm-up callbacks; load 6.94 / 6.92 / 7.55
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":339.18,"render":581.93,"edit/restart":708.82,"sample/restart":261.75,"request/render":685.75,"panic":188.79,"replace":567.52,"ordinary play":649.32,"newer request":298.73,"cancel/restart":42.47,"preparation/launch":839.18}
+Preroll timing final load averages: 6.94, 6.92, 7.55
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+host load [ 6.94, 6.92, 7.55 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 350.3589999999974,
+      "totalMs": 3.4931799999999953,
+      "latencyMs": 88.39267799999999,
+      "launchUs": 392.6779999999894,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 114.25900000000411,
+      "totalMs": 3.2340309999999874,
+      "latencyMs": 88.39088900000002,
+      "launchUs": 390.8890000000156,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 130.87999999999056,
+      "totalMs": 3.223280999999986,
+      "latencyMs": 88.40896899999998,
+      "launchUs": 408.9689999999848,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 447.91900000001306,
+      "totalMs": 9.460672999999986,
+      "latencyMs": 88.77058799999998,
+      "launchUs": 770.5879999999752,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 141.3000000000011,
+      "totalMs": 3.4570400000000063,
+      "latencyMs": 88.61266799999999,
+      "launchUs": 612.6679999999851,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 986.164828,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 1019.395923,
+      "load": [
+        5.5,
+        6.7,
+        7.5
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 961.2840619999997,
+      "load": [
+        5.7,
+        6.72,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 888.9493539999994,
+      "load": [
+        5.7,
+        6.72,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 973.1896310000002,
+      "load": [
+        5.7,
+        6.72,
+        7.51
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.4864649999999529,
+      "peakKind": "render, callback 137, rows 12->12",
+      "phasePeaks": {
+        "prefix": 0.16863999999986845,
+        "initialization": 0.6822279999996681,
+        "render": 1.4864649999999529,
+        "launch": 0.5632479999994757
+      },
+      "callbackPeaks": {
+        "request": 0.09591999999975087,
+        "render": 0.6654080000007525,
+        "edit/restart": 1.1592760000003182,
+        "sample/restart": 0.07814000000053056,
+        "request/render": 0.7115080000003218,
+        "panic": 0.3149089999997159,
+        "replace": 0.5761679999995977,
+        "ordinary play": 0.6670880000001489,
+        "newer request": 0.07387999999991735,
+        "cancel/restart": 0.03326999999990221,
+        "preparation/launch": 1.4864649999999529
+      },
+      "load": [
+        5.7,
+        6.72,
+        7.51
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 2.0784140000014304,
+      "peakKind": "render, callback 773, rows 2->2",
+      "phasePeaks": {
+        "prefix": 0.051529999999729625,
+        "initialization": 0.7162579999994705,
+        "render": 2.0784140000014304,
+        "launch": 0.8413280000004306
+      },
+      "callbackPeaks": {
+        "request": 0.12432000000080734,
+        "render": 0.7735880000000179,
+        "edit/restart": 0.5231890000004569,
+        "sample/restart": 0.042339999999967404,
+        "request/render": 0.7054580000003625,
+        "panic": 0.17403899999953865,
+        "replace": 0.5622480000001815,
+        "ordinary play": 0.727298000000701,
+        "newer request": 0.06260999999994965,
+        "cancel/restart": 0.023830000000089058,
+        "preparation/launch": 2.0784140000014304
+      },
+      "load": [
+        5.64,
+        6.69,
+        7.49
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 1.0179169999992155,
+      "peakKind": "render, callback 1103, rows 6->6",
+      "phasePeaks": {
+        "prefix": 0.08468999999968219,
+        "initialization": 0.6619980000014039,
+        "render": 1.0179169999992155,
+        "launch": 0.5415780000002997
+      },
+      "callbackPeaks": {
+        "request": 0.11004900000079942,
+        "render": 0.6618479999997362,
+        "edit/restart": 0.49361900000076275,
+        "sample/restart": 0.05049900000085472,
+        "request/render": 0.7058280000001105,
+        "panic": 0.1914600000000064,
+        "replace": 0.5757680000006076,
+        "ordinary play": 0.655587999999625,
+        "newer request": 0.08356999999887194,
+        "cancel/restart": 0.04644999999982247,
+        "preparation/launch": 1.0179169999992155
+      },
+      "load": [
+        5.64,
+        6.69,
+        7.49
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 1.3426460000009683,
+      "peakKind": "render, callback 1103, rows 22->22",
+      "phasePeaks": {
+        "prefix": 0.08518999999978405,
+        "initialization": 0.6736579999997048,
+        "render": 1.3426460000009683,
+        "launch": 0.574507999999696
+      },
+      "callbackPeaks": {
+        "request": 0.09791899999981979,
+        "render": 0.6753280000011728,
+        "edit/restart": 0.4898490000014135,
+        "sample/restart": 0.04937899999822548,
+        "request/render": 0.7192579999991722,
+        "panic": 0.19212999999945168,
+        "replace": 0.5723479999996925,
+        "ordinary play": 0.6579880000008416,
+        "newer request": 0.07999999999992724,
+        "cancel/restart": 0.04091999999945983,
+        "preparation/launch": 1.3426460000009683
+      },
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 445.0589999996737,
+      "totalMs": 12.693982999999207,
+      "latencyMs": 88.33142899999984,
+      "launchUs": 331.42899999984365,
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 454.26899999984016,
+      "totalMs": 12.714552999999796,
+      "latencyMs": 88.31247900000017,
+      "launchUs": 312.4790000001667,
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 607.6389999998355,
+      "totalMs": 14.79457800000091,
+      "latencyMs": 88.63214899999912,
+      "launchUs": 632.1489999991172,
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 811.3379999995232,
+      "totalMs": 18.086268000000928,
+      "latencyMs": 88.29077900000084,
+      "launchUs": 290.779000000839,
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 852.6079999992362,
+      "totalMs": 4.568717000000106,
+      "latencyMs": 88.6427879999992,
+      "launchUs": 642.7879999992001,
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 908.980290999998,
+      "load": [
+        5.99,
+        6.74,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 1257.0003399999987,
+      "load": [
+        5.91,
+        6.72,
+        7.49
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 822.3059530000028,
+      "load": [
+        5.91,
+        6.72,
+        7.49
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 861.227562,
+      "load": [
+        5.91,
+        6.72,
+        7.49
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 1012.5785479999977,
+      "load": [
+        5.91,
+        6.72,
+        7.49
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.6317850000014005,
+      "peakKind": "render, callback 333, rows 4->4",
+      "phasePeaks": {
+        "prefix": 0.3096189999996568,
+        "initialization": 0.58669799999916,
+        "render": 1.6317850000014005,
+        "launch": 0.5665980000012496
+      },
+      "callbackPeaks": {
+        "request": 0.3641490000009071,
+        "render": 0.5902580000001763,
+        "edit/restart": 0.7416770000018005,
+        "sample/restart": 0.3101989999995567,
+        "request/render": 0.6743490000008023,
+        "panic": 0.17577900000105728,
+        "replace": 0.5636190000004717,
+        "ordinary play": 0.6417279999986931,
+        "newer request": 0.32901899999706075,
+        "cancel/restart": 0.02404999999998836,
+        "preparation/launch": 1.6317850000014005
+      },
+      "load": [
+        5.91,
+        6.72,
+        7.49
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.8602150000006077,
+      "peakKind": "render, callback 670, rows 7->6",
+      "phasePeaks": {
+        "prefix": 0.40031900000030873,
+        "initialization": 0.8861570000008214,
+        "render": 1.8602150000006077,
+        "launch": 0.8738770000018121
+      },
+      "callbackPeaks": {
+        "request": 0.4710880000020552,
+        "render": 0.9130180000029213,
+        "edit/restart": 1.2034360000034212,
+        "sample/restart": 0.40154900000197813,
+        "request/render": 1.0328369999988354,
+        "panic": 0.3107190000009723,
+        "replace": 1.0299080000004324,
+        "ordinary play": 0.9823269999978947,
+        "newer request": 0.4310089999999036,
+        "cancel/restart": 0.027460000001156004,
+        "preparation/launch": 1.8602150000006077
+      },
+      "load": [
+        7.2,
+        6.97,
+        7.57
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.8016270000007353,
+      "peakKind": "render, callback 375, rows 13->13",
+      "phasePeaks": {
+        "prefix": 0.3024389999991399,
+        "initialization": 0.5725480000000971,
+        "render": 0.8016270000007353,
+        "launch": 0.5430080000005546
+      },
+      "callbackPeaks": {
+        "request": 0.3755989999990561,
+        "render": 0.5897179999992659,
+        "edit/restart": 0.7528979999988223,
+        "sample/restart": 0.30744899999990594,
+        "request/render": 0.6974580000023707,
+        "panic": 0.18990999999732594,
+        "replace": 0.5750980000011623,
+        "ordinary play": 0.6469580000011774,
+        "newer request": 0.34154900000066846,
+        "cancel/restart": 0.040970000001834705,
+        "preparation/launch": 0.8016270000007353
+      },
+      "load": [
+        7.2,
+        6.97,
+        7.57
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.8391780000019935,
+      "peakKind": "render, callback 1265, rows 20->20",
+      "phasePeaks": {
+        "prefix": 0.25527900000088266,
+        "initialization": 0.5726979999999458,
+        "render": 0.8391780000019935,
+        "launch": 0.558589000000211
+      },
+      "callbackPeaks": {
+        "request": 0.33917900000233203,
+        "render": 0.5819289999999455,
+        "edit/restart": 0.7088180000027933,
+        "sample/restart": 0.26174900000114576,
+        "request/render": 0.6857479999998759,
+        "panic": 0.18879000000015367,
+        "replace": 0.5675179999998363,
+        "ordinary play": 0.6493179999997665,
+        "newer request": 0.29872899999827496,
+        "cancel/restart": 0.042470000000321306,
+        "preparation/launch": 0.8391780000019935
+      },
+      "load": [
+        6.94,
+        6.92,
+        7.55
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/5/0 mean 986.16 us",
+    "audio 0/5/1 mean 1019.40 us",
+    "audio 0/mixed/1 mean 961.28 us",
+    "audio 0/8/0 mean 973.19 us",
+    "preroll 0/48000/32 peak 2078.41 us",
+    "preroll 0/96000/16 peak 1017.92 us",
+    "preroll 0/96000/32 peak 1342.65 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":48000,\"rows\":32,\"calls\":822,\"preparationMs\":2189.3333333333335,\"peakMs\":2.0784140000014304,\"peakKind\":\"render, callback 773, rows 2->2\",\"phasePeaks\":{\"prefix\":0.051529999999729625,\"initialization\":0.7162579999994705,\"render\":2.0784140000014304,\"launch\":0.8413280000004306},\"callbackPeaks\":{\"request\":0.12432000000080734,\"render\":0.7735880000000179,\"edit/restart\":0.5231890000004569,\"sample/restart\":0.042339999999967404,\"request/render\":0.7054580000003625,\"panic\":0.17403899999953865,\"replace\":0.5622480000001815,\"ordinary play\":0.727298000000701,\"newer request\":0.06260999999994965,\"cancel/restart\":0.023830000000089058,\"preparation/launch\":2.0784140000014304},\"load\":[5.64,6.69,7.49]}",
+    "audio 1/5/1 mean 1257.00 us",
+    "audio 1/8/0 mean 1012.58 us"
+  ]
+}
+M12 exit code: 1
+ 21:16:09 up 8 days, 13:51,  1 user,  load average: 6.94, 6.92, 7.55
+
+Preroll: 2026-11-25 21:16:09 +0900
+COMMAND: node --no-liftoff tests/preroll-wasm.mjs
+ 21:16:09 up 8 days, 13:51,  1 user,  load average: 6.94, 6.92, 7.55
+Preroll timing host: load averages 6.94, 6.92, 7.55; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1828.90 us (ordinary play), gate 2000 us; prefix 115.14 us, initialization 418.60 us, render 993.35 us, launch 465.99 us; 420 warm-up callbacks; load 6.94 / 6.92 / 7.55
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":95.3,"render":477.05,"edit/restart":1009.2,"sample/restart":231.87,"request/render":492.1,"panic":219.27,"replace":563.35,"ordinary play":1828.9,"newer request":86.93,"cancel/restart":31.66,"preparation/launch":993.35}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1026.99 us (render, callback 159, rows 27->27), gate 2000 us; prefix 51.57 us, initialization 412.33 us, render 1026.99 us, launch 461.40 us; 822 warm-up callbacks; load 6.63 / 6.85 / 7.53
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":70.1,"render":441.04,"edit/restart":454.33,"sample/restart":43.68,"request/render":444.47,"panic":163.16,"replace":540.85,"ordinary play":413.29,"newer request":64.37,"cancel/restart":23.02,"preparation/launch":1026.99}
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 644.74 us (render, callback 632, rows 10->10), gate 1000 us; prefix 85.98 us, initialization 440.22 us, render 644.74 us, launch 459.38 us; 1610 warm-up callbacks; load 6.63 / 6.85 / 7.53
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":97.47,"render":463.92,"edit/restart":468.48,"sample/restart":52.49,"request/render":493.21,"panic":181.16,"replace":566.35,"ordinary play":439.99,"newer request":100.98,"cancel/restart":45.96,"preparation/launch":644.74}
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 892.88 us (render, callback 2639, rows 6->6), gate 1000 us; prefix 79.37 us, initialization 443.14 us, render 892.88 us, launch 457.87 us; 3217 warm-up callbacks; load 6.63 / 6.85 / 7.53
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":95.13,"render":460.44,"edit/restart":521.98,"sample/restart":48.05,"request/render":498.46,"panic":183.44,"replace":568.44,"ordinary play":445.06,"newer request":79.15,"cancel/restart":41.3,"preparation/launch":892.88}
+Preroll timing final load averages: 6.63, 6.85, 7.53
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+Preroll exit code: 0
+ 21:16:17 up 8 days, 13:51,  1 user,  load average: 6.50, 6.82, 7.51
+
+M13: 2026-11-25 21:16:17 +0900
+COMMAND: taskset -c 7 node --no-liftoff tests/m13-wasm.mjs
+DT_WASM=/home/thl/.cache/dub-techno-sep/wt-m13/engine/target/m13-bench/wasm32-unknown-unknown/release/dubtracker_engine.wasm
+ 21:16:17 up 8 days, 13:51,  1 user,  load average: 6.50, 6.82, 7.51
+M13 loaded-machine benchmark; quiet-machine confirmation deferred to Claude. Host load [ 6.5, 6.82, 7.51 ]
+node:internal/modules/esm/module_job:702
+    return this.module.evaluateSync();
+                       ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+8208 !== 8224
+
+    at block (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:40:20)
+    at audio (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:45:33)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:76:63
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 8208,
+  expected: 8224,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.12.0
+M13 exit code: 1
+ 21:16:17 up 8 days, 13:51,  1 user,  load average: 6.50, 6.82, 7.51
+
+M13 warm-up correction: the first attempt failed occupancy before any timed block.
+Unrendered monophonic preview replacements released zero envelopes. Priming now
+renders each of its 96 hits; all 100 measured-workload warm-up blocks still assert
+32 voices + 32 steal tails on every sample. No gate or assertion was relaxed.
+COMMAND: taskset -c 7 node --no-liftoff tests/m13-wasm.mjs
+ 21:17:10 up 8 days, 13:52,  1 user,  load average: 6.05, 6.70, 7.44
+M13 loaded-machine benchmark; quiet-machine confirmation deferred to Claude. Host load [ 6.05, 6.7, 7.44 ]
+node:internal/modules/esm/module_job:702
+    return this.module.evaluateSync();
+                       ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+8223 !== 8224
+
+    at block (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:41:20)
+    at audio (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:46:33)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:77:63
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 8223,
+  expected: 8224,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.12.0
+M13 corrected-harness exit code: 1
+ 21:17:10 up 8 days, 13:52,  1 user,  load average: 6.05, 6.70, 7.44
+
+Second M13 setup attempt also failed before timing (31 voices + 32 tails):
+a scheduled same-frame monophonic hit can release the just-created preview at
+zero before it renders. The new audio workload now uses the one-hit-per-sample
+preview train as its sole note source, retaining all 16 strips, controls, lanes
+and FX. Existing M11/M12 workloads are unchanged. Priming, 100 warm-up blocks,
+1000 timed blocks, and exact 32+32 assertions remain; no timing was discarded.
+COMMAND: taskset -c 7 node --no-liftoff tests/m13-wasm.mjs
+ 21:18:07 up 8 days, 13:53,  1 user,  load average: 7.78, 7.04, 7.51
+M13 loaded-machine benchmark; quiet-machine confirmation deferred to Claude. Host load [ 7.78, 7.04, 7.51 ]
+{"kind":"audio","on":0,"voice":"kick","meanUs":839.2422470000016,"peakUs":2338.044000000025,"editMeanUs":0.10408000000177253,"load":[7.78,7.04,7.51]}
+{"kind":"audio","on":0,"voice":"sub","meanUs":895.927183000005,"peakUs":2672.892000000047,"editMeanUs":0.3804790000046978,"load":[7.78,7.04,7.51]}
+{"kind":"audio","on":0,"voice":"ramp","meanUs":904.0459770000061,"peakUs":2882.632000000285,"editMeanUs":420.405890999999,"load":[7.78,7.04,7.51]}
+{"kind":"audio","on":0,"voice":"mixed","meanUs":910.3631150000065,"peakUs":2566.802999999709,"editMeanUs":0.13925900000049296,"load":[7.56,7.01,7.49]}
+{"kind":"audio","on":0,"voice":"mixed-ramp","meanUs":874.0365839999886,"peakUs":3286.8310000003476,"editMeanUs":421.5625050000199,"load":[7.56,7.01,7.49]}
+M13 hidden preroll 48000/0: 32 voices + 32 steal tails asserted
+M13 hidden preroll 96000/0: 32 voices + 32 steal tails asserted
+Preroll timing host: load averages 7.56, 7.01, 7.49; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1632.81 us (render, callback 137, rows 12->12), gate 2000 us; prefix 120.65 us, initialization 658.60 us, render 1632.81 us, launch 604.53 us; 420 warm-up callbacks; load 7.56 / 7.01 / 7.49
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":108.1,"render":702.59,"edit/restart":1298.88,"sample/restart":204.29,"request/render":871.96,"panic":399.81,"replace":620.08,"ordinary play":672.29,"newer request":77.89,"cancel/restart":37.23,"preparation/launch":1632.81}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1903.51 us (render, callback 502, rows 14->14), gate 2000 us; prefix 53.37 us, initialization 644.81 us, render 1903.51 us, launch 639.77 us; 822 warm-up callbacks; load 7.56 / 7.01 / 7.49
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":108.38,"render":795.8,"edit/restart":485.56,"sample/restart":42.17,"request/render":913.35,"panic":203.15,"replace":781.32,"ordinary play":673.28,"newer request":61.14,"cancel/restart":23.39,"preparation/launch":1903.51}
+GATE FAILED: preroll 0/96000/16 peak 1090.29 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1090.29 us (render, callback 1103, rows 6->6), gate 1000 us; prefix 100.98 us, initialization 652.61 us, render 1090.29 us, launch 565.07 us; 1610 warm-up callbacks; load 7.27 / 6.96 / 7.47
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":178.37,"render":1013.35,"edit/restart":735.28,"sample/restart":57.13,"request/render":1010.39,"panic":222.51,"replace":925.96,"ordinary play":789.05,"newer request":91.8,"cancel/restart":41.91,"preparation/launch":1090.29}
+GATE FAILED: preroll 0/96000/32 peak 1102.85 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1102.85 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 88.67 us, initialization 733.25 us, render 1102.85 us, launch 598.61 us; 3217 warm-up callbacks; load 7.25 / 6.96 / 7.47
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":161.89,"render":921.17,"edit/restart":612.36,"sample/restart":51.25,"request/render":771.64,"panic":232.13,"replace":738.11,"ordinary play":695,"newer request":81.2,"cancel/restart":41.63,"preparation/launch":1102.85}
+Preroll timing final load averages: 7.25, 6.96, 7.47
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":96000,"rows":16,"calls":1610,"preparationMs":2145.3333333333335,"peakMs":1.0902869999990799,"peakKind":"render, callback 1103, rows 6->6","phasePeaks":{"prefix":0.10098000000107277,"initialization":0.6526080000003276,"render":1.0902869999990799,"launch":0.5650679999998829},"callbackPeaks":{"request":0.17836999999963155,"render":1.013347000000067,"edit/restart":0.7352780000001076,"sample/restart":0.057129999999233405,"request/render":1.010387999998784,"panic":0.22250899999926332,"replace":0.92595700000129,"ordinary play":0.7890480000005482,"newer request":0.09179900000162888,"cancel/restart":0.04190999999991618,"preparation/launch":1.0902869999990799},"load":[7.27,6.96,7.47]}
+    at runPrerollTests (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/preroll-wasm.mjs:148:26)
+    at preroll (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:71:6)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:79:2
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47
+{"kind":"audio","on":1,"voice":"kick","meanUs":875.440093000012,"peakUs":2523.9929999988817,"editMeanUs":0.11378900000272552,"load":[7.25,6.96,7.47]}
+{"kind":"audio","on":1,"voice":"sub","meanUs":905.7014700000655,"peakUs":1268.647000000783,"editMeanUs":0.10895000005984912,"load":[7.25,6.96,7.47]}
+{"kind":"audio","on":1,"voice":"ramp","meanUs":940.8981299999796,"peakUs":1393.685999999434,"editMeanUs":444.17274499994164,"load":[7.39,6.99,7.48]}
+{"kind":"audio","on":1,"voice":"mixed","meanUs":940.2973880000063,"peakUs":1264.7759999999835,"editMeanUs":0.03604000000996166,"load":[7.39,6.99,7.48]}
+{"kind":"audio","on":1,"voice":"mixed-ramp","meanUs":921.2481270000135,"peakUs":1289.9469999974826,"editMeanUs":457.4914179999287,"load":[7.39,6.99,7.48]}
+node:internal/modules/esm/module_job:702
+    return this.module.evaluateSync();
+                       ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+28 !== 8224
+
+    at preroll (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:68:32)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:79:2
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 28,
+  expected: 8224,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.12.0
+M13 final-harness exit code: 1
+ 21:18:29 up 8 days, 13:53,  1 user,  load average: 7.39, 6.99, 7.48
+
+M13 audio complete: all ten measured means retained above and in
+ target/m13-audio-results.json. The chase-on preroll probe then failed occupancy
+before timing: the supplemental mixed fixture had left stab sustain at zero,
+so those historical chords were ineligible for restoration. Set stab sustain 1
+in preroll only, as in M12. Audio fixtures and all ten audio measurements remain
+unchanged. Repeat both preroll modes with the corrected fixture; keep the four
+earlier chase-off timings and their two deadline failures in this record.
+COMMAND: taskset -c 7 node --no-liftoff tests/m13-wasm.mjs --preroll-only
+ 21:20:05 up 8 days, 13:55,  1 user,  load average: 7.16, 7.00, 7.43
+M13 loaded-machine benchmark; quiet-machine confirmation deferred to Claude. Host load [ 7.16, 7, 7.43 ]
+M13 hidden preroll 48000/0: 32 voices + 32 steal tails asserted
+M13 hidden preroll 96000/0: 32 voices + 32 steal tails asserted
+Preroll timing host: load averages 7.16, 7.00, 7.43; 16 logical CPUs
+GATE FAILED: preroll 0/48000/16 peak 2178.44 us
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2178.44 us (ordinary play), gate 2000 us; prefix 119.64 us, initialization 647.28 us, render 1757.92 us, launch 658.62 us; 420 warm-up callbacks; load 7.16 / 7.00 / 7.43
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":101.77,"render":715.81,"edit/restart":1199.57,"sample/restart":196.9,"request/render":714.83,"panic":244.28,"replace":603.57,"ordinary play":2178.44,"newer request":89.97,"cancel/restart":38.83,"preparation/launch":1757.92}
+GATE FAILED: preroll 0/48000/32 peak 2947.23 us
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 2947.23 us (render, callback 305, rows 21->21), gate 2000 us; prefix 87.07 us, initialization 867.56 us, render 2947.23 us, launch 613.12 us; 822 warm-up callbacks; load 8.19 / 7.22 / 7.50
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":80.63,"render":703.04,"edit/restart":530.82,"sample/restart":43.75,"request/render":815.38,"panic":192.57,"replace":604.23,"ordinary play":665.78,"newer request":94.52,"cancel/restart":25.14,"preparation/launch":2947.23}
+GATE FAILED: preroll 0/96000/16 peak 1198.30 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1198.30 us (render, callback 1551, rows 1->1), gate 1000 us; prefix 92.28 us, initialization 700.53 us, render 1198.30 us, launch 785.97 us; 1610 warm-up callbacks; load 8.19 / 7.22 / 7.50
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":121.62,"render":701.03,"edit/restart":540.65,"sample/restart":51.6,"request/render":745.27,"panic":204.62,"replace":629.55,"ordinary play":717.71,"newer request":85.83,"cancel/restart":42.16,"preparation/launch":1198.3}
+GATE FAILED: preroll 0/96000/32 peak 1281.05 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1281.05 us (render, callback 1103, rows 22->22), gate 1000 us; prefix 84.08 us, initialization 641.32 us, render 1281.05 us, launch 630.69 us; 3217 warm-up callbacks; load 8.02 / 7.20 / 7.49
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":111.4,"render":727.18,"edit/restart":611.51,"sample/restart":46.21,"request/render":769.48,"panic":204.57,"replace":659.74,"ordinary play":647.7,"newer request":78.45,"cancel/restart":40.92,"preparation/launch":1281.05}
+Preroll timing final load averages: 8.02, 7.20, 7.49
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.178444000000013,"peakKind":"ordinary play","phasePeaks":{"prefix":0.11964000000000397,"initialization":0.6472779999999148,"render":1.7579150000000254,"launch":0.6586180000001605},"callbackPeaks":{"request":0.1017699999999877,"render":0.7158079999999245,"edit/restart":1.1995670000000018,"sample/restart":0.19690000000002783,"request/render":0.7148280000000113,"panic":0.2442790000000059,"replace":0.6035689999999931,"ordinary play":2.178444000000013,"newer request":0.08996999999999389,"cancel/restart":0.03882999999996173,"preparation/launch":1.7579150000000254},"load":[7.16,7,7.43]}
+    at runPrerollTests (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/preroll-wasm.mjs:148:26)
+    at preroll (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:74:6)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:82:2
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47
+M13 hidden preroll 48000/1: 32 voices + 32 steal tails asserted
+M13 hidden preroll 96000/1: 32 voices + 32 steal tails asserted
+Preroll timing host: load averages 8.02, 7.20, 7.49; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1590.11 us (render, callback 351, rows 4->4), gate 2000 us; prefix 305.71 us, initialization 610.05 us, render 1590.11 us, launch 592.39 us; 420 warm-up callbacks; load 8.02 / 7.20 / 7.49
+Preroll callback peaks 48000 Hz / 16 rows (us): {"request":366.55,"render":607.01,"edit/restart":730.29,"sample/restart":318.92,"request/render":658.89,"panic":190.28,"replace":558.93,"ordinary play":629.25,"newer request":335.84,"cancel/restart":24.51,"preparation/launch":1590.11}
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1644.73 us (render, callback 625, rows 8->8), gate 2000 us; prefix 257.79 us, initialization 612.25 us, render 1644.73 us, launch 820.56 us; 822 warm-up callbacks; load 7.86 / 7.18 / 7.48
+Preroll callback peaks 48000 Hz / 32 rows (us): {"request":341.99,"render":605.69,"edit/restart":746.12,"sample/restart":271.03,"request/render":732.77,"panic":174.68,"replace":659.81,"ordinary play":655.56,"newer request":294.27,"cancel/restart":23.9,"preparation/launch":1644.73}
+GATE FAILED: preroll 1/96000/16 peak 1127.57 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1127.57 us (request/render), gate 1000 us; prefix 491.60 us, initialization 899.62 us, render 1030.51 us, launch 570.21 us; 1610 warm-up callbacks; load 7.86 / 7.18 / 7.48
+Preroll callback peaks 96000 Hz / 16 rows (us): {"request":407.39,"render":587.28,"edit/restart":880.78,"sample/restart":459.69,"request/render":1127.57,"panic":310.66,"replace":595.2,"ordinary play":650.04,"newer request":518.03,"cancel/restart":53.53,"preparation/launch":1030.51}
+GATE FAILED: preroll 1/96000/32 peak 1172.36 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 1172.36 us (render, callback 2038, rows 12->12), gate 1000 us; prefix 310.11 us, initialization 651.82 us, render 1172.36 us, launch 704.54 us; 3217 warm-up callbacks; load 7.39 / 7.09 / 7.45
+Preroll callback peaks 96000 Hz / 32 rows (us): {"request":377.15,"render":617.44,"edit/restart":760.78,"sample/restart":304.68,"request/render":743.72,"panic":197.96,"replace":584.81,"ordinary play":651.47,"newer request":322.78,"cancel/restart":42.27,"preparation/launch":1172.36}
+Preroll timing final load averages: 7.39, 7.09, 7.45
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+AssertionError [ERR_ASSERTION]: preroll callback deadline: {"sr":96000,"rows":16,"calls":1610,"preparationMs":2145.3333333333335,"peakMs":1.1275669999995444,"peakKind":"request/render","phasePeaks":{"prefix":0.49159899999904155,"initialization":0.8996170000009442,"render":1.030507999999827,"launch":0.5702089999995223},"callbackPeaks":{"request":0.4073889999999665,"render":0.5872790000012174,"edit/restart":0.8807769999984885,"sample/restart":0.45968900000116264,"request/render":1.1275669999995444,"panic":0.31065900000066904,"replace":0.5951989999994112,"ordinary play":0.6500379999997676,"newer request":0.5180290000007517,"cancel/restart":0.053529999999227584,"preparation/launch":1.030507999999827},"load":[7.86,7.18,7.48]}
+    at runPrerollTests (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/preroll-wasm.mjs:148:26)
+    at preroll (file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:74:6)
+    at file:///home/thl/.cache/dub-techno-sep/wt-m13/engine/tests/m13-wasm.mjs:82:2
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
+    at node:internal/main/run_main_module:33:47
+{
+  "results": [
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "kick",
+      "meanUs": 839.2422470000016,
+      "peakUs": 2338.044000000025,
+      "editMeanUs": 0.10408000000177253,
+      "load": [
+        7.78,
+        7.04,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "sub",
+      "meanUs": 895.927183000005,
+      "peakUs": 2672.892000000047,
+      "editMeanUs": 0.3804790000046978,
+      "load": [
+        7.78,
+        7.04,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "ramp",
+      "meanUs": 904.0459770000061,
+      "peakUs": 2882.632000000285,
+      "editMeanUs": 420.405890999999,
+      "load": [
+        7.78,
+        7.04,
+        7.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "meanUs": 910.3631150000065,
+      "peakUs": 2566.802999999709,
+      "editMeanUs": 0.13925900000049296,
+      "load": [
+        7.56,
+        7.01,
+        7.49
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed-ramp",
+      "meanUs": 874.0365839999886,
+      "peakUs": 3286.8310000003476,
+      "editMeanUs": 421.5625050000199,
+      "load": [
+        7.56,
+        7.01,
+        7.49
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "kick",
+      "meanUs": 875.440093000012,
+      "peakUs": 2523.9929999988817,
+      "editMeanUs": 0.11378900000272552,
+      "load": [
+        7.25,
+        6.96,
+        7.47
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "sub",
+      "meanUs": 905.7014700000655,
+      "peakUs": 1268.647000000783,
+      "editMeanUs": 0.10895000005984912,
+      "load": [
+        7.25,
+        6.96,
+        7.47
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "ramp",
+      "meanUs": 940.8981299999796,
+      "peakUs": 1393.685999999434,
+      "editMeanUs": 444.17274499994164,
+      "load": [
+        7.39,
+        6.99,
+        7.48
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "meanUs": 940.2973880000063,
+      "peakUs": 1264.7759999999835,
+      "editMeanUs": 0.03604000000996166,
+      "load": [
+        7.39,
+        6.99,
+        7.48
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed-ramp",
+      "meanUs": 921.2481270000135,
+      "peakUs": 1289.9469999974826,
+      "editMeanUs": 457.4914179999287,
+      "load": [
+        7.39,
+        6.99,
+        7.48
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 2.178444000000013,
+      "peakKind": "ordinary play",
+      "phasePeaks": {
+        "prefix": 0.11964000000000397,
+        "initialization": 0.6472779999999148,
+        "render": 1.7579150000000254,
+        "launch": 0.6586180000001605
+      },
+      "callbackPeaks": {
+        "request": 0.1017699999999877,
+        "render": 0.7158079999999245,
+        "edit/restart": 1.1995670000000018,
+        "sample/restart": 0.19690000000002783,
+        "request/render": 0.7148280000000113,
+        "panic": 0.2442790000000059,
+        "replace": 0.6035689999999931,
+        "ordinary play": 2.178444000000013,
+        "newer request": 0.08996999999999389,
+        "cancel/restart": 0.03882999999996173,
+        "preparation/launch": 1.7579150000000254
+      },
+      "load": [
+        7.16,
+        7,
+        7.43
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 2.947232999999869,
+      "peakKind": "render, callback 305, rows 21->21",
+      "phasePeaks": {
+        "prefix": 0.08707000000003973,
+        "initialization": 0.8675570000000334,
+        "render": 2.947232999999869,
+        "launch": 0.6131179999997585
+      },
+      "callbackPeaks": {
+        "request": 0.08062999999992826,
+        "render": 0.703038000000106,
+        "edit/restart": 0.530819000000065,
+        "sample/restart": 0.04375000000027285,
+        "request/render": 0.8153779999997823,
+        "panic": 0.192569000000276,
+        "replace": 0.6042279999996936,
+        "ordinary play": 0.6657780000000457,
+        "newer request": 0.0945200000001023,
+        "cancel/restart": 0.02514000000019223,
+        "preparation/launch": 2.947232999999869
+      },
+      "load": [
+        8.19,
+        7.22,
+        7.5
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 1.1982969999999113,
+      "peakKind": "render, callback 1551, rows 1->1",
+      "phasePeaks": {
+        "prefix": 0.09227999999984604,
+        "initialization": 0.7005279999998493,
+        "render": 1.1982969999999113,
+        "launch": 0.785968000000139
+      },
+      "callbackPeaks": {
+        "request": 0.12161999999989348,
+        "render": 0.7010279999999511,
+        "edit/restart": 0.5406490000000304,
+        "sample/restart": 0.051599999999780266,
+        "request/render": 0.7452680000001237,
+        "panic": 0.20461999999997715,
+        "replace": 0.6295479999998861,
+        "ordinary play": 0.7177090000000135,
+        "newer request": 0.0858299999999872,
+        "cancel/restart": 0.042159000000083324,
+        "preparation/launch": 1.1982969999999113
+      },
+      "load": [
+        8.19,
+        7.22,
+        7.5
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 1.2810470000003988,
+      "peakKind": "render, callback 1103, rows 22->22",
+      "phasePeaks": {
+        "prefix": 0.08408000000054017,
+        "initialization": 0.6413190000002942,
+        "render": 1.2810470000003988,
+        "launch": 0.6306880000011006
+      },
+      "callbackPeaks": {
+        "request": 0.1114000000006854,
+        "render": 0.7271780000000945,
+        "edit/restart": 0.611507999999958,
+        "sample/restart": 0.046209999999518914,
+        "request/render": 0.7694780000001629,
+        "panic": 0.20456899999953748,
+        "replace": 0.6597389999997176,
+        "ordinary play": 0.6476979999997639,
+        "newer request": 0.07844999999997526,
+        "cancel/restart": 0.04091900000003079,
+        "preparation/launch": 1.2810470000003988
+      },
+      "load": [
+        8.02,
+        7.2,
+        7.49
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.5901149999990594,
+      "peakKind": "render, callback 351, rows 4->4",
+      "phasePeaks": {
+        "prefix": 0.3057090000002063,
+        "initialization": 0.6100480000004609,
+        "render": 1.5901149999990594,
+        "launch": 0.5923879999991186
+      },
+      "callbackPeaks": {
+        "request": 0.36654899999848567,
+        "render": 0.6070079999990412,
+        "edit/restart": 0.7302880000006553,
+        "sample/restart": 0.3189199999997072,
+        "request/render": 0.6588879999999335,
+        "panic": 0.19027900000037334,
+        "replace": 0.5589280000003782,
+        "ordinary play": 0.6292479999992793,
+        "newer request": 0.33583899999939604,
+        "cancel/restart": 0.024510000001100707,
+        "preparation/launch": 1.5901149999990594
+      },
+      "load": [
+        8.02,
+        7.2,
+        7.49
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.6447259999986272,
+      "peakKind": "render, callback 625, rows 8->8",
+      "phasePeaks": {
+        "prefix": 0.2577899999996589,
+        "initialization": 0.6122479999994539,
+        "render": 1.6447259999986272,
+        "launch": 0.820557999999437
+      },
+      "callbackPeaks": {
+        "request": 0.34198900000046706,
+        "render": 0.6056879999996454,
+        "edit/restart": 0.7461180000009335,
+        "sample/restart": 0.2710289999995439,
+        "request/render": 0.7327690000001894,
+        "panic": 0.17468000000008033,
+        "replace": 0.6598079999985202,
+        "ordinary play": 0.6555580000003829,
+        "newer request": 0.2942700000003242,
+        "cancel/restart": 0.02389999999832071,
+        "preparation/launch": 1.6447259999986272
+      },
+      "load": [
+        7.86,
+        7.18,
+        7.48
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 1.1275669999995444,
+      "peakKind": "request/render",
+      "phasePeaks": {
+        "prefix": 0.49159899999904155,
+        "initialization": 0.8996170000009442,
+        "render": 1.030507999999827,
+        "launch": 0.5702089999995223
+      },
+      "callbackPeaks": {
+        "request": 0.4073889999999665,
+        "render": 0.5872790000012174,
+        "edit/restart": 0.8807769999984885,
+        "sample/restart": 0.45968900000116264,
+        "request/render": 1.1275669999995444,
+        "panic": 0.31065900000066904,
+        "replace": 0.5951989999994112,
+        "ordinary play": 0.6500379999997676,
+        "newer request": 0.5180290000007517,
+        "cancel/restart": 0.053529999999227584,
+        "preparation/launch": 1.030507999999827
+      },
+      "load": [
+        7.86,
+        7.18,
+        7.48
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 1.1723569999994652,
+      "peakKind": "render, callback 2038, rows 12->12",
+      "phasePeaks": {
+        "prefix": 0.3101090000000113,
+        "initialization": 0.6518179999984568,
+        "render": 1.1723569999994652,
+        "launch": 0.7045390000021143
+      },
+      "callbackPeaks": {
+        "request": 0.3771489999999176,
+        "render": 0.6174379999993107,
+        "edit/restart": 0.7607779999998456,
+        "sample/restart": 0.30467899999894144,
+        "request/render": 0.743717999999717,
+        "panic": 0.19796000000133063,
+        "replace": 0.5848079999996116,
+        "ordinary play": 0.6514680000000226,
+        "newer request": 0.3227790000000823,
+        "cancel/restart": 0.04226999999991676,
+        "preparation/launch": 1.1723569999994652
+      },
+      "load": [
+        7.39,
+        7.09,
+        7.45
+      ]
+    }
+  ],
+  "failures": [
+    "preroll 0/48000/16 peak 2178.44 us",
+    "preroll 0/48000/32 peak 2947.23 us",
+    "preroll 0/96000/16 peak 1198.30 us",
+    "preroll 0/96000/32 peak 1281.05 us",
+    "preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":2.178444000000013,\"peakKind\":\"ordinary play\",\"phasePeaks\":{\"prefix\":0.11964000000000397,\"initialization\":0.6472779999999148,\"render\":1.7579150000000254,\"launch\":0.6586180000001605},\"callbackPeaks\":{\"request\":0.1017699999999877,\"render\":0.7158079999999245,\"edit/restart\":1.1995670000000018,\"sample/restart\":0.19690000000002783,\"request/render\":0.7148280000000113,\"panic\":0.2442790000000059,\"replace\":0.6035689999999931,\"ordinary play\":2.178444000000013,\"newer request\":0.08996999999999389,\"cancel/restart\":0.03882999999996173,\"preparation/launch\":1.7579150000000254},\"load\":[7.16,7,7.43]}",
+    "preroll 1/96000/16 peak 1127.57 us",
+    "preroll 1/96000/32 peak 1172.36 us",
+    "preroll callback deadline: {\"sr\":96000,\"rows\":16,\"calls\":1610,\"preparationMs\":2145.3333333333335,\"peakMs\":1.1275669999995444,\"peakKind\":\"request/render\",\"phasePeaks\":{\"prefix\":0.49159899999904155,\"initialization\":0.8996170000009442,\"render\":1.030507999999827,\"launch\":0.5702089999995223},\"callbackPeaks\":{\"request\":0.4073889999999665,\"render\":0.5872790000012174,\"edit/restart\":0.8807769999984885,\"sample/restart\":0.45968900000116264,\"request/render\":1.1275669999995444,\"panic\":0.31065900000066904,\"replace\":0.5951989999994112,\"ordinary play\":0.6500379999997676,\"newer request\":0.5180290000007517,\"cancel/restart\":0.053529999999227584,\"preparation/launch\":1.030507999999827},\"load\":[7.86,7.18,7.48]}"
+  ]
+}
+M13 completed-matrix exit code: 1
+ 21:20:24 up 8 days, 13:55,  1 user,  load average: 7.39, 7.09, 7.45
+
+--- final static checks ---
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+cargo fmt --check: PASS
+git diff --check -- .: PASS
+node --check tests/m13-goldens.mjs: PASS
+node --check tests/m13-wasm.mjs: PASS

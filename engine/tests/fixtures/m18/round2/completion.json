@@ -1,0 +1,43 @@
+{
+  "observations": 4018,
+  "retainedWorkloads": 196,
+  "ordinaryRetained": {
+    "count": 189,
+    "medianM17": 1.0060715380221579,
+    "medianR1": 0.9767122663402219,
+    "round1MedianM17": 1.0283857213952845,
+    "missM17": 69,
+    "minM17": 0.9070634158716137,
+    "maxM17": 1.0942627067117705
+  },
+  "newMedianOrPeakGates": {
+    "48000": {
+      "count": 111,
+      "miss": 13
+    },
+    "96000": {
+      "count": 12,
+      "miss": 4
+    }
+  },
+  "servicePeakGates": {
+    "service": {
+      "count": 24,
+      "miss": 4
+    },
+    "prefix": {
+      "count": 12,
+      "miss": 6
+    },
+    "preroll": {
+      "count": 8,
+      "miss": 8
+    }
+  },
+  "loadMin": 3.25,
+  "loadMax": 35.52,
+  "testsPassed": 424,
+  "retainedFixturesUnchanged": 126,
+  "sourceUnchanged": true,
+  "uptimeAfter": "02:29:30 up  3:28,  1 user,  load average: 5.05, 5.61, 6.50"
+}

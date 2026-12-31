@@ -1,0 +1,1514 @@
+[
+  {
+    "path": "profile-m17-0-0.json",
+    "sha256": "0fc03450f99d21323a335c9d99260acc0d39d14a620aee0c49879ab1d3c1b077",
+    "samples": 17749,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 5550,
+        "percent": 31.269367288297932
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3136,
+        "percent": 17.668601047946364
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1714,
+        "percent": 9.656882077863541
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1362,
+        "percent": 7.673671756155277
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1312,
+        "percent": 7.391965744548989
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 854,
+        "percent": 4.811538678235394
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 817,
+        "percent": 4.6030762296467405
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 793,
+        "percent": 4.467857344075723
+      },
+      {
+        "function": "tanhf",
+        "samples": 454,
+        "percent": 2.557890585385092
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 421,
+        "percent": 2.371964617724942
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 283,
+        "percent": 1.5944560256915883
+      },
+      {
+        "function": "exp2f",
+        "samples": 231,
+        "percent": 1.301481773621049
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 122,
+        "percent": 0.6873626683193419
+      },
+      {
+        "function": "",
+        "samples": 98,
+        "percent": 0.5521437827483239
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 96,
+        "percent": 0.5408755422840723
+      },
+      {
+        "function": "sinf",
+        "samples": 93,
+        "percent": 0.5239731815876951
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 77,
+        "percent": 0.43382725787368304
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 65,
+        "percent": 0.36621781508817397
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 41,
+        "percent": 0.2309989295171559
+      },
+      {
+        "function": "exp",
+        "samples": 32,
+        "percent": 0.18029184742802412
+      }
+    ]
+  },
+  {
+    "path": "profile-r1-0-0.json",
+    "sha256": "33b70ac39dc21a7f1dae8f6fa909f7399703a583771c870e8be45ce4613a3914",
+    "samples": 18128,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 5970,
+        "percent": 32.93248014121801
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3218,
+        "percent": 17.75154457193292
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1717,
+        "percent": 9.471535745807591
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1358,
+        "percent": 7.491173874669021
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1335,
+        "percent": 7.364298323036187
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 925,
+        "percent": 5.102603706972639
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 769,
+        "percent": 4.2420564872021185
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 735,
+        "percent": 4.0545013239187995
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 442,
+        "percent": 2.438217122683142
+      },
+      {
+        "function": "tanhf",
+        "samples": 421,
+        "percent": 2.3223742277140333
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 278,
+        "percent": 1.533539276257723
+      },
+      {
+        "function": "exp2f",
+        "samples": 194,
+        "percent": 1.0701676963812887
+      },
+      {
+        "function": "sinf",
+        "samples": 105,
+        "percent": 0.5792144748455428
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 105,
+        "percent": 0.5792144748455428
+      },
+      {
+        "function": "",
+        "samples": 78,
+        "percent": 0.43027360988526037
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 74,
+        "percent": 0.4082082965578111
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 69,
+        "percent": 0.38062665489849956
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 66,
+        "percent": 0.3640776699029126
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 60,
+        "percent": 0.33097969991173876
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4expf4expf",
+        "samples": 28,
+        "percent": 0.15445719329214475
+      }
+    ]
+  },
+  {
+    "path": "profile-r1-0-1.json",
+    "sha256": "8ea0dc27036a97aadea9870118041a82182796ee9f10a6dd8d95fac8896fdbd2",
+    "samples": 21531,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 8331,
+        "percent": 38.69304723422043
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3216,
+        "percent": 14.936603037480841
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1712,
+        "percent": 7.951325995076866
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1398,
+        "percent": 6.492963633830291
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1385,
+        "percent": 6.432585574288235
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 895,
+        "percent": 4.1567971761646
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 835,
+        "percent": 3.87812920904742
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 763,
+        "percent": 3.5437276485068043
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine7insertsNtB4_6EqPath7process",
+        "samples": 593,
+        "percent": 2.754168408341461
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 459,
+        "percent": 2.131809948446426
+      },
+      {
+        "function": "tanhf",
+        "samples": 402,
+        "percent": 1.8670753796851052
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 289,
+        "percent": 1.342250708281083
+      },
+      {
+        "function": "_RINvXs2J_NtNtCs4NIexwV1FGX_4core5slice4iterINtB7_4IterNtNtCsiMztLFaCZcI_17dubtracker_engine7inserts4SlotENtNtNtNtBb_4iter6traits8iterator8Iterator3allNvMs0_BS_BQ_7is_idleEBU_",
+        "samples": 231,
+        "percent": 1.0728716734011425
+      },
+      {
+        "function": "exp2f",
+        "samples": 219,
+        "percent": 1.0171380799777066
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 107,
+        "percent": 0.4969578746923041
+      },
+      {
+        "function": "",
+        "samples": 101,
+        "percent": 0.46909107798058614
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 84,
+        "percent": 0.39013515396405185
+      },
+      {
+        "function": "sinf",
+        "samples": 79,
+        "percent": 0.3669128233709535
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 78,
+        "percent": 0.36226835725233386
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 61,
+        "percent": 0.2833124332357995
+      }
+    ]
+  },
+  {
+    "path": "profile-r1-0-4.json",
+    "sha256": "def9f7aad3f12b74ab3c77db8405acb9fe2b51c0d810e2738cad32d6f0a2f6f3",
+    "samples": 22576,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 9591,
+        "percent": 42.48316796598157
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 2835,
+        "percent": 12.557583274273565
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine7insertsNtB4_6EqPath7process",
+        "samples": 2200,
+        "percent": 9.744861800141743
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1368,
+        "percent": 6.0595322466335935
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1357,
+        "percent": 6.010807937632885
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1307,
+        "percent": 5.789333805811482
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 653,
+        "percent": 2.8924521615875265
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 624,
+        "percent": 2.7639971651311126
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 617,
+        "percent": 2.7329907866761163
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 437,
+        "percent": 1.9356839121190645
+      },
+      {
+        "function": "tanhf",
+        "samples": 355,
+        "percent": 1.572466335931963
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 207,
+        "percent": 0.9169029057406095
+      },
+      {
+        "function": "exp2f",
+        "samples": 184,
+        "percent": 0.815024805102764
+      },
+      {
+        "function": "_RINvXs2J_NtNtCs4NIexwV1FGX_4core5slice4iterINtB7_4IterNtNtCsiMztLFaCZcI_17dubtracker_engine7inserts4SlotENtNtNtNtBb_4iter6traits8iterator8Iterator3allNvMs0_BS_BQ_7is_idleEBU_",
+        "samples": 179,
+        "percent": 0.7928773919206237
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 94,
+        "percent": 0.4163713678242381
+      },
+      {
+        "function": "sinf",
+        "samples": 87,
+        "percent": 0.3853649893692417
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 71,
+        "percent": 0.31449326718639264
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 61,
+        "percent": 0.270198440822112
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 51,
+        "percent": 0.22590361445783133
+      },
+      {
+        "function": "",
+        "samples": 51,
+        "percent": 0.22590361445783133
+      }
+    ]
+  },
+  {
+    "path": "profile-m17-2-0.json",
+    "sha256": "129495b9aaad7d80bc1f815221b317d2ff025d52548d484507fff5e4d3f9f528",
+    "samples": 15031,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 4733,
+        "percent": 31.48825760095802
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 2835,
+        "percent": 18.861020557514472
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1306,
+        "percent": 8.688709999334709
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1301,
+        "percent": 8.655445412813519
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1269,
+        "percent": 8.442552059077906
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 615,
+        "percent": 4.091544142106313
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 614,
+        "percent": 4.0848912248020754
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 485,
+        "percent": 3.2266648925553856
+      },
+      {
+        "function": "tanhf",
+        "samples": 425,
+        "percent": 2.827489854301111
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 403,
+        "percent": 2.6811256736078772
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 217,
+        "percent": 1.443683055019626
+      },
+      {
+        "function": "exp2f",
+        "samples": 216,
+        "percent": 1.4370301377153882
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 104,
+        "percent": 0.6919033996407424
+      },
+      {
+        "function": "sinf",
+        "samples": 80,
+        "percent": 0.5322333843390327
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 71,
+        "percent": 0.4723571286008915
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 56,
+        "percent": 0.37256336903732284
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 54,
+        "percent": 0.35925753442884706
+      },
+      {
+        "function": "",
+        "samples": 46,
+        "percent": 0.3060341959949438
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 45,
+        "percent": 0.29938127869070585
+      },
+      {
+        "function": "exp",
+        "samples": 29,
+        "percent": 0.19293460182289934
+      }
+    ]
+  },
+  {
+    "path": "profile-r1-2-0.json",
+    "sha256": "278de57e3e00561e2b452f173948e44af036ff845608a976c1cc75f1e4a0e3e2",
+    "samples": 18367,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 6654,
+        "percent": 36.228017640333206
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 2996,
+        "percent": 16.31186366853596
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1630,
+        "percent": 8.87461207600588
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1383,
+        "percent": 7.529808896390265
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1342,
+        "percent": 7.306582457668645
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 894,
+        "percent": 4.867425273588501
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 681,
+        "percent": 3.7077367016932543
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 618,
+        "percent": 3.364730222681984
+      },
+      {
+        "function": "tanhf",
+        "samples": 442,
+        "percent": 2.4064899003647846
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 432,
+        "percent": 2.3520444275058527
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 293,
+        "percent": 1.5952523547667012
+      },
+      {
+        "function": "exp2f",
+        "samples": 161,
+        "percent": 0.8765721130288017
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 110,
+        "percent": 0.5989002014482496
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB4_5Param7advance",
+        "samples": 108,
+        "percent": 0.5880111068764632
+      },
+      {
+        "function": "sinf",
+        "samples": 93,
+        "percent": 0.5063428975880655
+      },
+      {
+        "function": "",
+        "samples": 80,
+        "percent": 0.43556378287145425
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 80,
+        "percent": 0.43556378287145425
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 76,
+        "percent": 0.41378559372788154
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 59,
+        "percent": 0.3212282898676975
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 38,
+        "percent": 0.20689279686394077
+      }
+    ]
+  },
+  {
+    "path": "profile-r1-2-1.json",
+    "sha256": "ffed27afeabc0f8f4cb3fb02b95fec79c35f615d0ed5211666071c50c9babf56",
+    "samples": 22694,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 9440,
+        "percent": 41.59689785846479
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3229,
+        "percent": 14.22843042213801
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1658,
+        "percent": 7.305895831497312
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1412,
+        "percent": 6.221908874592403
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1386,
+        "percent": 6.107341147439852
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 893,
+        "percent": 3.9349607825857054
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 804,
+        "percent": 3.5427866396404335
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 742,
+        "percent": 3.269586674892042
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine7insertsNtB4_6EqPath7process",
+        "samples": 593,
+        "percent": 2.6130254692870363
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 461,
+        "percent": 2.031373931435622
+      },
+      {
+        "function": "tanhf",
+        "samples": 447,
+        "percent": 1.9696836168150171
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 279,
+        "percent": 1.2293998413677625
+      },
+      {
+        "function": "_RINvXs2J_NtNtCs4NIexwV1FGX_4core5slice4iterINtB7_4IterNtNtCsiMztLFaCZcI_17dubtracker_engine7inserts4SlotENtNtNtNtBb_4iter6traits8iterator8Iterator3allNvMs0_BS_BQ_7is_idleEBU_",
+        "samples": 221,
+        "percent": 0.9738256807966863
+      },
+      {
+        "function": "exp2f",
+        "samples": 172,
+        "percent": 0.7579095796245704
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 155,
+        "percent": 0.6829999118709791
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB4_5Param7advance",
+        "samples": 133,
+        "percent": 0.5860579888957433
+      },
+      {
+        "function": "sinf",
+        "samples": 111,
+        "percent": 0.4891160659205076
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 85,
+        "percent": 0.3745483387679563
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 79,
+        "percent": 0.3481096325019829
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 73,
+        "percent": 0.3216709262360095
+      }
+    ]
+  },
+  {
+    "path": "profile-r1-2-4.json",
+    "sha256": "c115fed724019cfa2b1811cea0c30fd66a01e422c4c743b186dec1ebbcbb65e6",
+    "samples": 27064,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 12278,
+        "percent": 45.366538575229086
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3258,
+        "percent": 12.038131835648832
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine7insertsNtB4_6EqPath7process",
+        "samples": 2485,
+        "percent": 9.181939107301211
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 1548,
+        "percent": 5.71977534732486
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1409,
+        "percent": 5.206177948566361
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1356,
+        "percent": 5.010345846881466
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 832,
+        "percent": 3.0741945019213714
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 783,
+        "percent": 2.8931421814957137
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 721,
+        "percent": 2.664055571977535
+      },
+      {
+        "function": "tanhf",
+        "samples": 462,
+        "percent": 1.7070647354419155
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 434,
+        "percent": 1.603606266627254
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 272,
+        "percent": 1.0050251256281406
+      },
+      {
+        "function": "exp2f",
+        "samples": 179,
+        "percent": 0.661395211350872
+      },
+      {
+        "function": "_RINvXs2J_NtNtCs4NIexwV1FGX_4core5slice4iterINtB7_4IterNtNtCsiMztLFaCZcI_17dubtracker_engine7inserts4SlotENtNtNtNtBb_4iter6traits8iterator8Iterator3allNvMs0_BS_BQ_7is_idleEBU_",
+        "samples": 177,
+        "percent": 0.6540053207212533
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 128,
+        "percent": 0.4729530002955956
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB4_5Param7advance",
+        "samples": 106,
+        "percent": 0.39166420336979013
+      },
+      {
+        "function": "sinf",
+        "samples": 97,
+        "percent": 0.35840969553650603
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 89,
+        "percent": 0.32885013301803134
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 68,
+        "percent": 0.25125628140703515
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 68,
+        "percent": 0.25125628140703515
+      }
+    ]
+  },
+  {
+    "path": "o-empty/profile-m17-0-0.json",
+    "sha256": "6add63f0a70b32880d32c61c8617c89e9f91dad38fd330d80d40ec4e2a99b0a3",
+    "samples": 10026,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 4253,
+        "percent": 42.4197087572312
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 2529,
+        "percent": 25.224416517055655
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 1127,
+        "percent": 11.240773987632156
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 760,
+        "percent": 7.580291242768801
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 260,
+        "percent": 2.593257530420906
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 204,
+        "percent": 2.0347097546379413
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 185,
+        "percent": 1.8452024735687214
+      },
+      {
+        "function": "tanhf",
+        "samples": 172,
+        "percent": 1.7155395970476761
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 118,
+        "percent": 1.1769399561141034
+      },
+      {
+        "function": "_RNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB5_6Params12sample_lanes",
+        "samples": 98,
+        "percent": 0.9774586076201875
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 64,
+        "percent": 0.6383403151805306
+      },
+      {
+        "function": "",
+        "samples": 53,
+        "percent": 0.528625573508877
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4expf4expf",
+        "samples": 41,
+        "percent": 0.4089367644125274
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine9schedulerNtB5_5Queue7pop_due",
+        "samples": 27,
+        "percent": 0.26929982046678635
+      },
+      {
+        "function": "sinf",
+        "samples": 26,
+        "percent": 0.25932575304209055
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4tanf4tanf",
+        "samples": 16,
+        "percent": 0.15958507879513265
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3tan3tan",
+        "samples": 16,
+        "percent": 0.15958507879513265
+      },
+      {
+        "function": "log10",
+        "samples": 14,
+        "percent": 0.13963694394574108
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5expm15expm1",
+        "samples": 11,
+        "percent": 0.1097147416716537
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4cosf4cosf",
+        "samples": 11,
+        "percent": 0.1097147416716537
+      }
+    ]
+  },
+  {
+    "path": "o-empty/profile-r1-0-0.json",
+    "sha256": "d3213fb4fca01fb0c5fd6fbb3e2d660e228a0b84914db9712c5993eef80141f5",
+    "samples": 9732,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 4250,
+        "percent": 43.67036580353473
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 2363,
+        "percent": 24.28072338676531
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 1131,
+        "percent": 11.621454993834773
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 695,
+        "percent": 7.141389231401562
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 214,
+        "percent": 2.198931360460337
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 214,
+        "percent": 2.198931360460337
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 203,
+        "percent": 2.0859021783806
+      },
+      {
+        "function": "tanhf",
+        "samples": 161,
+        "percent": 1.6543362104397863
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 121,
+        "percent": 1.2433210028771065
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 89,
+        "percent": 0.9145088368269626
+      },
+      {
+        "function": "_RNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB5_6Params12sample_lanes",
+        "samples": 49,
+        "percent": 0.5034936292642828
+      },
+      {
+        "function": "",
+        "samples": 48,
+        "percent": 0.4932182490752158
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine9schedulerNtB5_5Queue7pop_due",
+        "samples": 34,
+        "percent": 0.3493629264282778
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4expf4expf",
+        "samples": 33,
+        "percent": 0.33908754623921084
+      },
+      {
+        "function": "sinf",
+        "samples": 26,
+        "percent": 0.2671598849157419
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5expm15expm1",
+        "samples": 19,
+        "percent": 0.1952322235922729
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3tan3tan",
+        "samples": 14,
+        "percent": 0.14385532264693793
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 10,
+        "percent": 0.10275380189066996
+      },
+      {
+        "function": "now",
+        "samples": 9,
+        "percent": 0.09247842170160296
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4cosf4cosf",
+        "samples": 8,
+        "percent": 0.08220304151253596
+      }
+    ]
+  },
+  {
+    "path": "o-empty/profile-r2-0-0.json",
+    "sha256": "ecda5713187e6104c94682ea158c247b6af101e4ca453942f894bad0443db200",
+    "samples": 9649,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 3950,
+        "percent": 40.9368846512592
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 1130,
+        "percent": 11.711058140739974
+      },
+      {
+        "function": "_RINvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB5_6Engine12sample_innerKb0_KB1c_EB7_",
+        "samples": 1055,
+        "percent": 10.933775520779355
+      },
+      {
+        "function": "_RNvMs8_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Tape7process",
+        "samples": 870,
+        "percent": 9.016478391543165
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 726,
+        "percent": 7.5240957612187795
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine7limiterNtB2_7Limiter7process",
+        "samples": 498,
+        "percent": 5.161156596538501
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine4glueNtB2_4Glue7process",
+        "samples": 447,
+        "percent": 4.632604414965281
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 209,
+        "percent": 2.166027567623588
+      },
+      {
+        "function": "tanhf",
+        "samples": 178,
+        "percent": 1.8447507513731993
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine5clock",
+        "samples": 113,
+        "percent": 1.1711058140739974
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine7process",
+        "samples": 63,
+        "percent": 0.6529174007669188
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 58,
+        "percent": 0.601098559436211
+      },
+      {
+        "function": "_RNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB5_6Params12sample_lanes",
+        "samples": 55,
+        "percent": 0.5700072546377863
+      },
+      {
+        "function": "",
+        "samples": 54,
+        "percent": 0.5596434863716447
+      },
+      {
+        "function": "_RNvMs9_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_5Plate7process",
+        "samples": 54,
+        "percent": 0.5596434863716447
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine9schedulerNtB5_5Queue7pop_due",
+        "samples": 37,
+        "percent": 0.3834594258472381
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4expf4expf",
+        "samples": 23,
+        "percent": 0.2383666701212561
+      },
+      {
+        "function": "sinf",
+        "samples": 16,
+        "percent": 0.1658202922582651
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3tan3tan",
+        "samples": 15,
+        "percent": 0.15545652399212354
+      },
+      {
+        "function": "_RNvMs8_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Tape9configure",
+        "samples": 15,
+        "percent": 0.15545652399212354
+      }
+    ]
+  },
+  {
+    "path": "p-lanes/profile-m17-0-0.json",
+    "sha256": "c0dcd576a0b1ba555ec9f2c170c5e3ea888d8cba3a1031448501562d5b998457",
+    "samples": 24894,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 9177,
+        "percent": 36.86430465172331
+      },
+      {
+        "function": "_RNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB5_6Params12sample_lanes",
+        "samples": 5094,
+        "percent": 20.462762111352134
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3334,
+        "percent": 13.39278541013899
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1722,
+        "percent": 6.917329476982405
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1590,
+        "percent": 6.3870812243914195
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 647,
+        "percent": 2.59901984413915
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 627,
+        "percent": 2.5186791998071825
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 599,
+        "percent": 2.406202297742428
+      },
+      {
+        "function": "tanhf",
+        "samples": 504,
+        "percent": 2.0245842371655822
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 429,
+        "percent": 1.7233068209207039
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 239,
+        "percent": 0.9600706997670121
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 238,
+        "percent": 0.9560536675504138
+      },
+      {
+        "function": "exp2f",
+        "samples": 143,
+        "percent": 0.5744356069735679
+      },
+      {
+        "function": "sinf",
+        "samples": 84,
+        "percent": 0.3374307061942637
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 81,
+        "percent": 0.32537960954446854
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4tanf4tanf",
+        "samples": 67,
+        "percent": 0.26914115851209125
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_3Svf14configure_pair",
+        "samples": 60,
+        "percent": 0.24102193299590263
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 53,
+        "percent": 0.212902707479714
+      },
+      {
+        "function": "exp",
+        "samples": 34,
+        "percent": 0.13657909536434482
+      },
+      {
+        "function": "exp2",
+        "samples": 30,
+        "percent": 0.12051096649795132
+      }
+    ]
+  },
+  {
+    "path": "p-lanes/profile-r1-0-0.json",
+    "sha256": "325c6590ab4e64640b0b41a692c580732d1718f7eb2bf37385f0be8f9c2ac867",
+    "samples": 25557,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB4_6Engine6sample",
+        "samples": 10079,
+        "percent": 39.4373361505654
+      },
+      {
+        "function": "_RNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB5_6Params12sample_lanes",
+        "samples": 4852,
+        "percent": 18.98501389051923
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3307,
+        "percent": 12.93970340806824
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1727,
+        "percent": 6.7574441444614
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1603,
+        "percent": 6.2722541769378255
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 719,
+        "percent": 2.813319247172986
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 654,
+        "percent": 2.558985796454983
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 612,
+        "percent": 2.3946472590679657
+      },
+      {
+        "function": "tanhf",
+        "samples": 476,
+        "percent": 1.8625034237195288
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 442,
+        "percent": 1.7294674648824198
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener7prepare",
+        "samples": 235,
+        "percent": 0.9195132449035489
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 188,
+        "percent": 0.7356105959228392
+      },
+      {
+        "function": "exp2f",
+        "samples": 117,
+        "percent": 0.4578002112924052
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 108,
+        "percent": 0.42258481042375867
+      },
+      {
+        "function": "sinf",
+        "samples": 74,
+        "percent": 0.28954885158664945
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4tanf4tanf",
+        "samples": 63,
+        "percent": 0.2465078060805259
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 57,
+        "percent": 0.22303087216809483
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_3Svf14configure_pair",
+        "samples": 54,
+        "percent": 0.21129240521187934
+      },
+      {
+        "function": "_RNvMs5_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_10ReturnTone7process",
+        "samples": 32,
+        "percent": 0.1252103141996322
+      },
+      {
+        "function": "exp2",
+        "samples": 31,
+        "percent": 0.12129749188089368
+      }
+    ]
+  },
+  {
+    "path": "p-lanes/profile-r2-0-0.json",
+    "sha256": "f338c22c1f9295d82073b189af070434301444ac1a28856c74bda1541d8221f0",
+    "samples": 25869,
+    "intervalUs": 100,
+    "selfSamples": [
+      {
+        "function": "_RINvMs_NtCsiMztLFaCZcI_17dubtracker_engine6engineNtB5_6Engine12sample_innerKb0_KB1c_EB7_",
+        "samples": 8725,
+        "percent": 33.72762766245313
+      },
+      {
+        "function": "_RNCNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB7_6Params12sample_lanes0B9_",
+        "samples": 5236,
+        "percent": 20.240442228149522
+      },
+      {
+        "function": "_RNvMs_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB4_5Voice16sample_with_pool",
+        "samples": 3350,
+        "percent": 12.949862770110943
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4sinf4sinf",
+        "samples": 1662,
+        "percent": 6.424678186246086
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math6expm1f6expm1f",
+        "samples": 1630,
+        "percent": 6.300978004561444
+      },
+      {
+        "function": "_RNvMs1_NtCsiMztLFaCZcI_17dubtracker_engine5voiceNtB5_6Voices21render_samples_cached",
+        "samples": 688,
+        "percent": 2.6595539062198
+      },
+      {
+        "function": "_RNvMs4_NtCsiMztLFaCZcI_17dubtracker_engine6paramsNtB5_6Params12sample_lanes",
+        "samples": 679,
+        "percent": 2.6247632301209944
+      },
+      {
+        "function": "_RNvMs6_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_4Line4read",
+        "samples": 642,
+        "percent": 2.481734895048127
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine7shapingNtB5_9SyncedLfo12wave_shifted",
+        "samples": 591,
+        "percent": 2.284587730488229
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4exp24exp2",
+        "samples": 590,
+        "percent": 2.280722099810584
+      },
+      {
+        "function": "tanhf",
+        "samples": 460,
+        "percent": 1.7781901117167265
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3exp3exp",
+        "samples": 449,
+        "percent": 1.735668174262631
+      },
+      {
+        "function": "_RNvMNtCsiMztLFaCZcI_17dubtracker_engine5widthNtB2_7Widener14prepare_legacy",
+        "samples": 253,
+        "percent": 0.9780045614441997
+      },
+      {
+        "function": "_RNvMsa_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_9PlateTank10calibrated",
+        "samples": 225,
+        "percent": 0.869766902470138
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math3pow3pow",
+        "samples": 103,
+        "percent": 0.39815995979744095
+      },
+      {
+        "function": "exp2f",
+        "samples": 101,
+        "percent": 0.39042869844215083
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math4tanf4tanf",
+        "samples": 79,
+        "percent": 0.30538482353395957
+      },
+      {
+        "function": "sinf",
+        "samples": 60,
+        "percent": 0.23193784065870346
+      },
+      {
+        "function": "_RNvNtNtNtCs4WfqS6F5PNm_17compiler_builtins4math9libm_math5log105log10",
+        "samples": 59,
+        "percent": 0.2280722099810584
+      },
+      {
+        "function": "_RNvMs0_NtCsiMztLFaCZcI_17dubtracker_engine3dspNtB5_3Svf14configure_pair",
+        "samples": 50,
+        "percent": 0.1932815338822529
+      }
+    ]
+  }
+]

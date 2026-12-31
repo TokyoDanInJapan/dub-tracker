@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dubtracker",
+  "compatibility_date": "2026-12-01",
+  // The app is files only, so there is no Worker script. Its headers are in web/public/_headers.
+  // Cloudflare allows 25 MiB a file, which is the limit for a demo set.
+  "assets": { "directory": "../dist" },
+  // Cloudflare makes the DNS record and the certificate for this name on the first deploy.
+  "routes": [{ "pattern": "dubtracker.hebberd.com", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false
+}

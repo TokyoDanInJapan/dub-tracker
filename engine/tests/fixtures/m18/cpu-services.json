@@ -1,0 +1,370 @@
+[
+  {
+    "label": "service/48000/1/same-type",
+    "bytes": 64972,
+    "peakUs": 378.37899999999536,
+    "meanUs": 162.1817400000012,
+    "pass": true,
+    "before": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/1/type-edit",
+    "bytes": 64972,
+    "peakUs": 272.3890000000324,
+    "meanUs": 153.13856000000268,
+    "pass": true,
+    "before": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/1/invalid-final",
+    "bytes": 64972,
+    "peakUs": 161.15899999999783,
+    "meanUs": 120.2470499999998,
+    "pass": true,
+    "before": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/1/maximum-small-maximum",
+    "bytes": 64972,
+    "peakUs": 220.5500000000029,
+    "meanUs": 164.03769999999506,
+    "pass": true,
+    "before": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/16/same-type",
+    "bytes": 965572,
+    "peakUs": 814.2080000000078,
+    "meanUs": 645.7850599999952,
+    "pass": true,
+    "before": "20:27:11 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/16/type-edit",
+    "bytes": 965572,
+    "peakUs": 864.5480000000134,
+    "meanUs": 711.4589299999991,
+    "pass": true,
+    "before": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/16/invalid-final",
+    "bytes": 965572,
+    "peakUs": 700.747999999976,
+    "meanUs": 568.1998499999976,
+    "pass": true,
+    "before": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/16/maximum-small-maximum",
+    "bytes": 965572,
+    "peakUs": 860.0779999999304,
+    "meanUs": 643.214010000004,
+    "pass": true,
+    "before": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/64/same-type",
+    "bytes": 3847492,
+    "peakUs": 2062.255999999934,
+    "meanUs": 1739.577659999991,
+    "pass": true,
+    "before": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/64/type-edit",
+    "bytes": 3847492,
+    "peakUs": 2153.6960000000818,
+    "meanUs": 1822.9001400000072,
+    "pass": true,
+    "before": "20:27:12 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62"
+  },
+  {
+    "label": "service/48000/64/invalid-final",
+    "bytes": 3847492,
+    "peakUs": 1896.1159999998927,
+    "meanUs": 1554.0735599999991,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.77, 12.76, 11.62",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/48000/64/maximum-small-maximum",
+    "bytes": 3847492,
+    "peakUs": 2239.6459999999934,
+    "meanUs": 1665.8563199999987,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/1/same-type",
+    "bytes": 64972,
+    "peakUs": 201.72999999977037,
+    "meanUs": 156.05932000004486,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/1/type-edit",
+    "bytes": 64972,
+    "peakUs": 203.5289999998895,
+    "meanUs": 164.33415999999397,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/1/invalid-final",
+    "bytes": 64972,
+    "peakUs": 169.20900000013717,
+    "meanUs": 135.52480999997897,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/1/maximum-small-maximum",
+    "bytes": 64972,
+    "peakUs": 218.51999999989857,
+    "meanUs": 157.09568999999647,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/16/same-type",
+    "bytes": 965572,
+    "peakUs": 841.4279999997234,
+    "meanUs": 643.7190800000237,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/16/type-edit",
+    "bytes": 965572,
+    "peakUs": 862.9579999997077,
+    "meanUs": 663.9012399999955,
+    "pass": true,
+    "before": "20:27:13 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/16/invalid-final",
+    "bytes": 965572,
+    "peakUs": 728.5389999997278,
+    "meanUs": 593.3835399999906,
+    "pass": true,
+    "before": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/16/maximum-small-maximum",
+    "bytes": 965572,
+    "peakUs": 1099.6279999999388,
+    "meanUs": 741.150060000004,
+    "pass": true,
+    "before": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/64/same-type",
+    "bytes": 3847492,
+    "peakUs": 2201.774999999998,
+    "meanUs": 1744.3110000000024,
+    "pass": false,
+    "before": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/64/type-edit",
+    "bytes": 3847492,
+    "peakUs": 2387.4150000001464,
+    "meanUs": 1942.893809999996,
+    "pass": false,
+    "before": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/64/invalid-final",
+    "bytes": 3847492,
+    "peakUs": 1832.166000000143,
+    "meanUs": 1435.011319999994,
+    "pass": false,
+    "before": "20:27:14 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:15 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "service/96000/64/maximum-small-maximum",
+    "bytes": 3847492,
+    "peakUs": 2259.8650000004454,
+    "meanUs": 1526.5631999999553,
+    "pass": false,
+    "before": "20:27:15 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:15 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/16/64/512/0",
+    "peakUs": 856.1180000006061,
+    "totalMs": 19.028878000000077,
+    "pass": true,
+    "before": "20:27:15 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:15 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/16/64/512/1",
+    "peakUs": 1119.1979999994146,
+    "totalMs": 21.912561999999525,
+    "pass": false,
+    "before": "20:27:15 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:16 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/16/8/4096/0",
+    "peakUs": 777.8379999999743,
+    "totalMs": 11.747114000000693,
+    "pass": true,
+    "before": "20:27:16 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:16 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/16/8/4096/1",
+    "peakUs": 881.4879999999903,
+    "totalMs": 14.742417000000387,
+    "pass": true,
+    "before": "20:27:16 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:16 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/16/64/0/0",
+    "peakUs": 754.2190000003757,
+    "totalMs": 14.437727999999879,
+    "pass": true,
+    "before": "20:27:16 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:17 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/16/64/0/1",
+    "peakUs": 784.708000000137,
+    "totalMs": 16.659512999999606,
+    "pass": true,
+    "before": "20:27:17 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:17 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/32/64/512/0",
+    "peakUs": 1048.1879999997545,
+    "totalMs": 17.67019100000016,
+    "pass": false,
+    "before": "20:27:17 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:17 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63"
+  },
+  {
+    "label": "prefix/32/64/512/1",
+    "peakUs": 1094.227000000501,
+    "totalMs": 22.044011000000864,
+    "pass": false,
+    "before": "20:27:17 up 11 days, 13:02,  4 users,  load average: 14.62, 12.76, 11.63",
+    "after": "20:27:18 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60"
+  },
+  {
+    "label": "prefix/32/8/4096/0",
+    "peakUs": 1062.127000000146,
+    "totalMs": 12.595600999999988,
+    "pass": false,
+    "before": "20:27:18 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60",
+    "after": "20:27:18 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60"
+  },
+  {
+    "label": "prefix/32/8/4096/1",
+    "peakUs": 1059.1780000004292,
+    "totalMs": 16.0363440000001,
+    "pass": false,
+    "before": "20:27:18 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60",
+    "after": "20:27:19 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60"
+  },
+  {
+    "label": "prefix/32/64/0/0",
+    "peakUs": 1418.5859999997774,
+    "totalMs": 21.593941000000086,
+    "pass": false,
+    "before": "20:27:19 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60",
+    "after": "20:27:19 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60"
+  },
+  {
+    "label": "prefix/32/64/0/1",
+    "peakUs": 1032.3069999994914,
+    "totalMs": 19.14680799999951,
+    "pass": false,
+    "before": "20:27:19 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60",
+    "after": "20:27:19 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60"
+  },
+  {
+    "label": "preroll/16/48000/16",
+    "peakUs": 26270.85100000113,
+    "pass": false,
+    "before": "20:27:19 up 11 days, 13:02,  4 users,  load average: 13.93, 12.65, 11.60",
+    "after": "20:27:40 up 11 days, 13:02,  4 users,  load average: 12.85, 12.47, 11.56"
+  },
+  {
+    "label": "preroll/16/48000/32",
+    "peakUs": 3621.2019999948097,
+    "pass": false,
+    "before": "20:27:40 up 11 days, 13:02,  4 users,  load average: 12.85, 12.47, 11.56",
+    "after": "20:28:20 up 11 days, 13:03,  4 users,  load average: 10.46, 11.89, 11.41"
+  },
+  {
+    "label": "preroll/16/96000/16",
+    "peakUs": 2046.7249999928754,
+    "pass": false,
+    "before": "20:28:20 up 11 days, 13:03,  4 users,  load average: 10.46, 11.89, 11.41",
+    "after": "20:29:00 up 11 days, 13:04,  4 users,  load average: 10.28, 11.62, 11.33"
+  },
+  {
+    "label": "preroll/16/96000/32",
+    "peakUs": 5062.489000003552,
+    "pass": false,
+    "before": "20:29:00 up 11 days, 13:04,  4 users,  load average: 10.28, 11.62, 11.33",
+    "after": "20:30:21 up 11 days, 13:05,  4 users,  load average: 11.51, 11.92, 11.47"
+  },
+  {
+    "label": "preroll/32/48000/16",
+    "peakUs": 4086.760999984108,
+    "pass": false,
+    "before": "20:30:21 up 11 days, 13:05,  4 users,  load average: 11.51, 11.92, 11.47",
+    "after": "20:30:43 up 11 days, 13:05,  4 users,  load average: 9.89, 11.48, 11.34"
+  },
+  {
+    "label": "preroll/32/48000/32",
+    "peakUs": 4029.3910000182223,
+    "pass": false,
+    "before": "20:30:43 up 11 days, 13:05,  4 users,  load average: 9.89, 11.48, 11.34",
+    "after": "20:31:27 up 11 days, 13:06,  4 users,  load average: 10.99, 11.60, 11.39"
+  },
+  {
+    "label": "preroll/32/96000/16",
+    "peakUs": 2435.9849999891594,
+    "pass": false,
+    "before": "20:31:27 up 11 days, 13:06,  4 users,  load average: 10.99, 11.60, 11.39",
+    "after": "20:32:10 up 11 days, 13:07,  4 users,  load average: 9.23, 10.97, 11.18"
+  },
+  {
+    "label": "preroll/32/96000/32",
+    "peakUs": 2190.9860000014305,
+    "pass": false,
+    "before": "20:32:10 up 11 days, 13:07,  4 users,  load average: 9.23, 10.97, 11.18",
+    "after": "20:33:35 up 11 days, 13:08,  4 users,  load average: 9.45, 10.54, 11.00"
+  }
+]

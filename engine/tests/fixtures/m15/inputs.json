@@ -1,0 +1,23 @@
+{
+  "commit": "f496c58",
+  "source_sha256": {
+    "demos.ts": "a296a29ce360b050b2b954cb9e889000e91a669ca80cdabba568e69ab7a30808",
+    "demo.ts": "fc13cee2b99eb2cbb41fd6d329fbbacd88482eac6e1b15a6f884a22afcc8755c",
+    "demoHalflight.ts": "62edb57e64999c20c1e297c808617910674586ba85c19717ad242867ec89af08",
+    "demoLowDrift.ts": "ed5ef9f5905b231af5dbeff79d2c4fc41cf0b3274ac53f969d1effaaf883bb7c",
+    "demoPaleHarbour.ts": "2e3063ac7218c648647b732947e3b2863e8a3483c137b66dc1beed3804c66483",
+    "demoUndertow.ts": "c4157841dc0fec33266869db8f1170d92d6df97393923cc2789059970554976e"
+  },
+  "blob_sha256": {
+    "deep-station.dubt": "8c4d74c126c94036dd62c2515880d1a400061cc6b1b430c342fe70c605fc8028",
+    "undertow.dubt": "e93e2f56219867023c5dc4701256b413b54d21caf04f947fe6406bbd4e1d0a64",
+    "low-drift.dubt": "dccf5aa5e83776d5d5497146882c6e00a0662b56aff525971a40b47ec34291ba",
+    "halflight.dubt": "4524936238ca0b0603725ac1ae4fd0493565c4cf9b43043b328ebc8bbd37136e",
+    "pale-harbour.dubt": "67f8eaabee40004cc639ed05bd181d96ba4a5a1dff112925eda474210d4e2811",
+    "sweep.dubt": "6a075b981ddb0e6d48df9c5f6da263858b1f222da711a33de575af4a476605d8"
+  },
+  "baseline_wasm": "2518889be5f5a55e1ec5f7f17a2ab10f95a646d2935e1a67639da70e50b81f51",
+  "baseline_bench_wasm": "cf9d20035920f41f3545a218f6c07227fa2eea6b4c56c0c96ff715d9a845dff2",
+  "capture_complete": true,
+  "baseline_contract_sha256": "07323a06173f1075fb3c62de2e2299bf07080d4df288cbf314079d8d826a1405"
+}

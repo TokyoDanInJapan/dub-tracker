@@ -1,0 +1,29 @@
+{
+  "padding": {
+    "cases": 112,
+    "relativeMisses": 49,
+    "absoluteMissCases": 56,
+    "pcmPass": true
+  },
+  "starts": {
+    "cases": 24,
+    "relativeMisses": 16,
+    "prefixMisses": 24,
+    "hiddenMisses": 16,
+    "controlLaunchMisses": 3,
+    "pcmPass": true
+  },
+  "high": {
+    "cases": 32,
+    "repeatMedianRange": [
+      0.7700472707342062,
+      1.2437567376101557
+    ],
+    "absoluteMissCases": 29,
+    "pcmPass": true
+  },
+  "service": {
+    "cases": 36,
+    "misses": 18
+  }
+}

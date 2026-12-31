@@ -1,0 +1,17 @@
+Captured 2026-11-15, before any M10 behavior edits.
+Baseline repository HEAD: 956d3df220723a81fd259fafa1b01691332ab164.
+Baseline: all engine/src files as found at task start, with the previous version 8
+contract from HEAD:engine/src/contract.rs in an isolated engine/target/m10-baseline
+build. The user's regenerated engine/src/contract.rs was never edited.
+Baseline cargo build --release --target wasm32-unknown-unknown.
+
+m10-goldens.ts --capture takes all three current web/src/model/demo*.ts songs,
+encodes their existing music, sets the header to v8 and zeros the newly assigned
+reserved parameter words. Full song plus 2 seconds (transport continues/wraps),
+48 kHz, 128-frame blocks; SHA-256 includes each block's left then right f32le.
+The .dubt files are frozen inputs; verification does not re-encode web demos.
+
+v8-lfo-lanes extends the prior v7 fixture with old-range pattern lfoTarget lanes
+on channels 0..7 and a v8 song lfoTarget lane on channel 15. The native reference
+is 144000 stereo frames, interleaved f32le, captured by baseline tests/capture.rs.
+The existing m9/v1..v6 and song-lanes/v7 PCM fixtures cover earlier versions.

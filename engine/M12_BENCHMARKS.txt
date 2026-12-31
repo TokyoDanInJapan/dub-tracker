@@ -1,0 +1,2894 @@
+M12 benchmark record. All gates are unchanged. Failed attempts are retained.
+
+Earlier interrupted run: target/m12-bench.log
+host load [ 6.1, 8.01, 9.31 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":180.499999999995,"totalMs":3.6853869999999986,"latencyMs":88,"launchUs":595.9100000000035,"load":[6.1,8.01,9.31]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":249.89999999999668,"totalMs":3.5610269999999957,"latencyMs":88,"launchUs":481.0190000000034,"load":[6.1,8.01,9.31]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":157.64999999998963,"totalMs":3.8461569999999767,"latencyMs":88,"launchUs":648.7999999999943,"load":[6.1,8.01,9.31]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":510.5789999999786,"totalMs":9.530641000000003,"latencyMs":88,"launchUs":463.46900000000346,"load":[6.1,8.01,9.31]}
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":163.65000000001828,"totalMs":3.338436999999999,"latencyMs":88,"launchUs":302.62899999999604,"load":[6.1,8.01,9.31]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":918.7050770000001,"load":[6.1,8.01,9.31]}
+GATE FAILED: audio 0/5/0 mean 918.71 us
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":1457.646718,"load":[6.1,8.01,9.31]}
+GATE FAILED: audio 0/5/1 mean 1457.65 us
+Preroll timing host: load averages 7.45, 8.26, 9.38; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 9263.04 us (render, callback 4, rows 16->16), gate 2000 us; prefix 259.56 us, initialization 6309.42 us, render 9263.04 us, launch 925.35 us; 420 warm-up callbacks; load 7.45 / 8.26 / 9.38
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 2256.77 us (render, callback 291, rows 22->22), gate 2000 us; prefix 93.61 us, initialization 933.08 us, render 2256.77 us, launch 897.53 us; 822 warm-up callbacks; load 7.45 / 8.26 / 9.38
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1053.63 us (ordinary play), gate 1000 us; prefix 166.87 us, initialization 1041.86 us, render 1036.14 us, launch 533.54 us; 1610 warm-up callbacks; load 7.66 / 8.29 / 9.38
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 847.13 us (render, callback 836, rows 24->24), gate 1000 us; prefix 119.44 us, initialization 646.19 us, render 847.13 us, launch 562.61 us; 3217 warm-up callbacks; load 7.66 / 8.29 / 9.38
+Preroll timing final load averages: 7.66, 8.29, 9.38
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":9.263041000000158,"peakKind":"render, callback 4, rows 16->16","phasePeaks":{"prefix":0.2595599999995102,"initialization":6.3094240000000354,"render":9.263041000000158,"launch":0.9253490000000966}}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":973.31000000122,"totalMs":16.863154000000577,"latencyMs":88,"launchUs":503.49999999889405,"load":[8.8,8.52,9.45]}
+GATE FAILED: preparation 1/dense peak 973.31 us
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":759.1990000000806,"totalMs":16.397994000000836,"latencyMs":88,"launchUs":473.29899999931513,"load":[8.8,8.52,9.45]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":766.5990000004967,"totalMs":17.814313000000766,"latencyMs":88,"launchUs":654.328999999052,"load":[8.8,8.52,9.45]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":1120.1190000010683,"totalMs":22.40074900000036,"latencyMs":88,"launchUs":448.2090000001335,"load":[8.8,8.52,9.45]}
+GATE FAILED: preparation 1/unique peak 1120.12 us
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":130.83999999980733,"totalMs":3.7752959999997984,"latencyMs":88,"launchUs":615.8390000000509,"load":[8.8,8.52,9.45]}
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":908.0535760000002,"load":[8.8,8.52,9.45]}
+GATE FAILED: audio 1/5/0 mean 908.05 us
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":916.3560959999995,"load":[8.8,8.52,9.45]}
+GATE FAILED: audio 1/5/1 mean 916.36 us
+Preroll timing host: load averages 8.80, 8.52, 9.45; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1210.64 us (render, callback 272, rows 6->6), gate 2000 us; prefix 405.58 us, initialization 559.53 us, render 1210.64 us, launch 539.09 us; 420 warm-up callbacks; load 8.74 / 8.51 / 9.44
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1471.63 us (render, callback 165, rows 27->27), gate 2000 us; prefix 374.87 us, initialization 579.60 us, render 1471.63 us, launch 560.92 us; 822 warm-up callbacks; load 8.74 / 8.51 / 9.44
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 982.47 us (edit/restart), gate 1000 us; prefix 407.96 us, initialization 561.72 us, render 833.77 us, launch 538.95 us; 1610 warm-up callbacks; load 8.74 / 8.51 / 9.44
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 912.06 us (render, callback 157, rows 31->31), gate 1000 us; prefix 357.75 us, initialization 628.86 us, render 912.06 us, launch 595.26 us; 3217 warm-up callbacks; load 8.68 / 8.50 / 9.44
+Preroll timing final load averages: 8.68, 8.50, 9.44
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+host load [ 8.68, 8.5, 9.44 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 180.499999999995,
+      "totalMs": 3.6853869999999986,
+      "latencyMs": 88,
+      "launchUs": 595.9100000000035,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 249.89999999999668,
+      "totalMs": 3.5610269999999957,
+      "latencyMs": 88,
+      "launchUs": 481.0190000000034,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 157.64999999998963,
+      "totalMs": 3.8461569999999767,
+      "latencyMs": 88,
+      "launchUs": 648.7999999999943,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 510.5789999999786,
+      "totalMs": 9.530641000000003,
+      "latencyMs": 88,
+      "launchUs": 463.46900000000346,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 163.65000000001828,
+      "totalMs": 3.338436999999999,
+      "latencyMs": 88,
+      "launchUs": 302.62899999999604,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 918.7050770000001,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 1457.646718,
+      "load": [
+        6.1,
+        8.01,
+        9.31
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 973.31000000122,
+      "totalMs": 16.863154000000577,
+      "latencyMs": 88,
+      "launchUs": 503.49999999889405,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 759.1990000000806,
+      "totalMs": 16.397994000000836,
+      "latencyMs": 88,
+      "launchUs": 473.29899999931513,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 766.5990000004967,
+      "totalMs": 17.814313000000766,
+      "latencyMs": 88,
+      "launchUs": 654.328999999052,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 1120.1190000010683,
+      "totalMs": 22.40074900000036,
+      "latencyMs": 88,
+      "launchUs": 448.2090000001335,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 130.83999999980733,
+      "totalMs": 3.7752959999997984,
+      "latencyMs": 88,
+      "launchUs": 615.8390000000509,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 908.0535760000002,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 916.3560959999995,
+      "load": [
+        8.8,
+        8.52,
+        9.45
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/5/0 mean 918.71 us",
+    "audio 0/5/1 mean 1457.65 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":9.263041000000158,\"peakKind\":\"render, callback 4, rows 16->16\",\"phasePeaks\":{\"prefix\":0.2595599999995102,\"initialization\":6.3094240000000354,\"render\":9.263041000000158,\"launch\":0.9253490000000966}}",
+    "preparation 1/dense peak 973.31 us",
+    "preparation 1/unique peak 1120.12 us",
+    "audio 1/5/0 mean 908.05 us",
+    "audio 1/5/1 mean 916.36 us"
+  ]
+}
+
+Earlier interrupted run: target/m12-resumed-bench.log
+host load [ 6.49, 1.91, 0.69 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":247.82999999999333,"totalMs":7.370787000000007,"latencyMs":88.764118,"launchUs":764.1179999999963,"load":[6.49,1.91,0.69]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":320.5790000000093,"totalMs":6.591818999999987,"latencyMs":88.68539899999999,"launchUs":685.3989999999897,"load":[6.49,1.91,0.69]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":197.48000000001298,"totalMs":6.543417999999974,"latencyMs":88.69923799999998,"launchUs":699.2379999999798,"load":[6.49,1.91,0.69]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":452.4390000000267,"totalMs":14.587174000000005,"latencyMs":88.69845900000001,"launchUs":698.4590000000139,"load":[6.49,1.91,0.69]}
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":187.72999999998774,"totalMs":6.402648999999997,"latencyMs":88.44408999999996,"launchUs":444.0899999999601,"load":[6.49,1.91,0.69]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":1259.474047,"load":[6.49,1.91,0.69]}
+GATE FAILED: audio 0/5/0 mean 1259.47 us
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":1085.84574,"load":[6.49,1.91,0.69]}
+GATE FAILED: audio 0/5/1 mean 1085.85 us
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":894.132486,"load":[6.49,1.91,0.69]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":906.828023,"load":[7.41,2.18,0.78]}
+GATE FAILED: audio 0/7/0 mean 906.83 us
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":1170.6829159999998,"load":[7.41,2.18,0.78]}
+GATE FAILED: audio 0/8/0 mean 1170.68 us
+preroll 48000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 7.41, 2.18, 0.78; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1792.99 us (render, callback 112, rows 13->13), gate 2000 us; prefix 187.00 us, initialization 993.69 us, render 1792.99 us, launch 898.08 us; 420 warm-up callbacks; load 7.41 / 2.18 / 0.78
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1979.87 us (render, callback 671, rows 6->6), gate 2000 us; prefix 87.66 us, initialization 1000.60 us, render 1979.87 us, launch 903.13 us; 822 warm-up callbacks; load 7.86 / 2.36 / 0.85
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 10815.59 us (render, callback 40, rows 16->16), gate 1000 us; prefix 2178.40 us, initialization 1016.02 us, render 10815.59 us, launch 905.38 us; 1610 warm-up callbacks; load 10.03 / 2.90 / 1.03
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 16509.92 us (render, callback 2299, rows 10->10), gate 1000 us; prefix 134.78 us, initialization 1022.80 us, render 16509.92 us, launch 4680.89 us; 3217 warm-up callbacks; load 11.71 / 3.37 / 1.19
+Preroll timing final load averages: 11.71, 3.37, 1.19
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":96000,"rows":16,"calls":1610,"preparationMs":2145.3333333333335,"peakMs":10.815590000000157,"peakKind":"render, callback 40, rows 16->16","phasePeaks":{"prefix":2.1783959999993385,"initialization":1.0160180000002583,"render":10.815590000000157,"launch":0.9053779999994731}}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":2820.9849999984726,"totalMs":46.69139599999835,"latencyMs":89.65701499999341,"launchUs":588.2080000010319,"load":[13.1,3.79,1.34]}
+GATE FAILED: preparation 1/dense peak 2820.98 us
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":4106.5529999978025,"totalMs":27.715578999999707,"latencyMs":89.98759533332971,"launchUs":585.6789999998,"load":[13.1,3.79,1.34]}
+GATE FAILED: preparation 1/conditions peak 4106.55 us
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":2792.365000001155,"totalMs":27.045071000000462,"latencyMs":89.0080373333379,"launchUs":893.8290000005509,"load":[13.1,3.79,1.34]}
+GATE FAILED: preparation 1/transitions peak 2792.37 us
+{"kind":"preparation","on":1,"variant":"unique","peakUs":3043.923999997787,"totalMs":38.704140000001644,"latencyMs":89.29082466666902,"launchUs":901.4590000006137,"load":[13.1,3.79,1.34]}
+GATE FAILED: preparation 1/unique peak 3043.92 us
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":1639.5469999988563,"totalMs":8.667833999999857,"latencyMs":88.92245800000092,"launchUs":922.4580000009155,"load":[13.1,3.79,1.34]}
+GATE FAILED: preparation 1/restore96 peak 1639.55 us
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":1632.349588000001,"load":[14.61,4.26,1.51]}
+GATE FAILED: audio 1/5/0 mean 1632.35 us
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":1830.6016290000007,"load":[14.61,4.26,1.51]}
+GATE FAILED: audio 1/5/1 mean 1830.60 us
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":1322.9957869999998,"load":[14.61,4.26,1.51]}
+GATE FAILED: audio 1/mixed/1 mean 1323.00 us
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":2262.291756999999,"load":[15.76,4.67,1.66]}
+GATE FAILED: audio 1/7/0 mean 2262.29 us
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":3096.919157000004,"load":[15.76,4.67,1.66]}
+GATE FAILED: audio 1/8/0 mean 3096.92 us
+preroll 48000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 15.76, 4.67, 1.66; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 6055.63 us (render, callback 351, rows 4->4), gate 2000 us; prefix 614.45 us, initialization 2913.35 us, render 6055.63 us, launch 3008.20 us; 420 warm-up callbacks; load 16.82 / 5.08 / 1.80
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 4682.69 us (render, callback 412, rows 17->17), gate 2000 us; prefix 498.09 us, initialization 885.04 us, render 4682.69 us, launch 885.98 us; 822 warm-up callbacks; load 16.82 / 5.08 / 1.80
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 4816.61 us (render, callback 626, rows 10->10), gate 1000 us; prefix 606.01 us, initialization 1113.05 us, render 4816.61 us, launch 2697.25 us; 1610 warm-up callbacks; load 17.88 / 5.49 / 1.95
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 11825.44 us (render, callback 1049, rows 22->22), gate 1000 us; prefix 503.14 us, initialization 911.33 us, render 11825.44 us, launch 868.96 us; 3217 warm-up callbacks; load 19.18 / 6.18 / 2.22
+Preroll timing final load averages: 19.18, 6.18, 2.22
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":6.055629000002227,"peakKind":"render, callback 351, rows 4->4","phasePeaks":{"prefix":0.6144480000002659,"initialization":2.913345000000845,"render":6.055629000002227,"launch":3.0082039999979315}}
+host load [ 19.18, 6.18, 2.22 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 247.82999999999333,
+      "totalMs": 7.370787000000007,
+      "latencyMs": 88.764118,
+      "launchUs": 764.1179999999963,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 320.5790000000093,
+      "totalMs": 6.591818999999987,
+      "latencyMs": 88.68539899999999,
+      "launchUs": 685.3989999999897,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 197.48000000001298,
+      "totalMs": 6.543417999999974,
+      "latencyMs": 88.69923799999998,
+      "launchUs": 699.2379999999798,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 452.4390000000267,
+      "totalMs": 14.587174000000005,
+      "latencyMs": 88.69845900000001,
+      "launchUs": 698.4590000000139,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 187.72999999998774,
+      "totalMs": 6.402648999999997,
+      "latencyMs": 88.44408999999996,
+      "launchUs": 444.0899999999601,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 1259.474047,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 1085.84574,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 894.132486,
+      "load": [
+        6.49,
+        1.91,
+        0.69
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 906.828023,
+      "load": [
+        7.41,
+        2.18,
+        0.78
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 1170.6829159999998,
+      "load": [
+        7.41,
+        2.18,
+        0.78
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 2820.9849999984726,
+      "totalMs": 46.69139599999835,
+      "latencyMs": 89.65701499999341,
+      "launchUs": 588.2080000010319,
+      "load": [
+        13.1,
+        3.79,
+        1.34
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 4106.5529999978025,
+      "totalMs": 27.715578999999707,
+      "latencyMs": 89.98759533332971,
+      "launchUs": 585.6789999998,
+      "load": [
+        13.1,
+        3.79,
+        1.34
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 2792.365000001155,
+      "totalMs": 27.045071000000462,
+      "latencyMs": 89.0080373333379,
+      "launchUs": 893.8290000005509,
+      "load": [
+        13.1,
+        3.79,
+        1.34
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 3043.923999997787,
+      "totalMs": 38.704140000001644,
+      "latencyMs": 89.29082466666902,
+      "launchUs": 901.4590000006137,
+      "load": [
+        13.1,
+        3.79,
+        1.34
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 1639.5469999988563,
+      "totalMs": 8.667833999999857,
+      "latencyMs": 88.92245800000092,
+      "launchUs": 922.4580000009155,
+      "load": [
+        13.1,
+        3.79,
+        1.34
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 1632.349588000001,
+      "load": [
+        14.61,
+        4.26,
+        1.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 1830.6016290000007,
+      "load": [
+        14.61,
+        4.26,
+        1.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 1322.9957869999998,
+      "load": [
+        14.61,
+        4.26,
+        1.51
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 2262.291756999999,
+      "load": [
+        15.76,
+        4.67,
+        1.66
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 3096.919157000004,
+      "load": [
+        15.76,
+        4.67,
+        1.66
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/5/0 mean 1259.47 us",
+    "audio 0/5/1 mean 1085.85 us",
+    "audio 0/7/0 mean 906.83 us",
+    "audio 0/8/0 mean 1170.68 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":96000,\"rows\":16,\"calls\":1610,\"preparationMs\":2145.3333333333335,\"peakMs\":10.815590000000157,\"peakKind\":\"render, callback 40, rows 16->16\",\"phasePeaks\":{\"prefix\":2.1783959999993385,\"initialization\":1.0160180000002583,\"render\":10.815590000000157,\"launch\":0.9053779999994731}}",
+    "preparation 1/dense peak 2820.98 us",
+    "preparation 1/conditions peak 4106.55 us",
+    "preparation 1/transitions peak 2792.37 us",
+    "preparation 1/unique peak 3043.92 us",
+    "preparation 1/restore96 peak 1639.55 us",
+    "audio 1/5/0 mean 1632.35 us",
+    "audio 1/5/1 mean 1830.60 us",
+    "audio 1/mixed/1 mean 1323.00 us",
+    "audio 1/7/0 mean 2262.29 us",
+    "audio 1/8/0 mean 3096.92 us",
+    "preroll on=1: preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":6.055629000002227,\"peakKind\":\"render, callback 351, rows 4->4\",\"phasePeaks\":{\"prefix\":0.6144480000002659,\"initialization\":2.913345000000845,\"render\":6.055629000002227,\"launch\":3.0082039999979315}}"
+  ]
+}
+
+
+Continuation matrix: final
+ 07:44:42 up 19 min,  1 user,  load average: 13.33, 14.84, 8.33
+host load [ 13.33, 14.84, 8.33 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":266.1999999999978,"totalMs":6.729877999999999,"latencyMs":88.76621899999999,"launchUs":766.2189999999924,"load":[13.33,14.84,8.33]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":193.99900000001935,"totalMs":6.606978000000026,"latencyMs":88.668669,"launchUs":668.6689999999942,"load":[13.33,14.84,8.33]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":195.83900000000654,"totalMs":6.472307999999998,"latencyMs":88.638689,"launchUs":638.6889999999994,"load":[13.33,14.84,8.33]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":463.86000000001104,"totalMs":9.506483000000003,"latencyMs":88.475079,"launchUs":475.0789999999938,"load":[13.33,14.84,8.33]}
+non-preroll launch, noteChase 0: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":114.66000000001486,"totalMs":3.507673000000011,"latencyMs":88.59170899999998,"launchUs":591.7089999999803,"load":[13.33,14.84,8.33]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":891.307742,"load":[13.33,14.84,8.33]}
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":903.8665370000001,"load":[13.06,14.76,8.34]}
+GATE FAILED: audio 0/5/1 mean 903.87 us
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":767.9386639999998,"load":[13.06,14.76,8.34]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":1195.7226580000006,"load":[13.06,14.76,8.34]}
+GATE FAILED: audio 0/7/0 mean 1195.72 us
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":951.1292239999993,"load":[13.06,14.76,8.34]}
+GATE FAILED: audio 0/8/0 mean 951.13 us
+preroll 48000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 13.06, 14.76, 8.34; 16 logical CPUs
+GATE FAILED: preroll 0/48000/16 peak 2672.50 us
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2672.50 us (render, callback 5, rows 16->16), gate 2000 us; prefix 120.83 us, initialization 628.94 us, render 2672.50 us, launch 541.19 us; 420 warm-up callbacks; load 13.06 / 14.76 / 8.34
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1683.85 us (render, callback 50, rows 32->32), gate 2000 us; prefix 90.65 us, initialization 959.44 us, render 1683.85 us, launch 553.86 us; 822 warm-up callbacks; load 12.82 / 14.68 / 8.34
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 782.51 us (render, callback 404, rows 12->12), gate 1000 us; prefix 88.31 us, initialization 610.27 us, render 782.51 us, launch 509.57 us; 1610 warm-up callbacks; load 12.82 / 14.68 / 8.34
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 759.80 us (render, callback 2744, rows 6->6), gate 1000 us; prefix 80.93 us, initialization 611.22 us, render 759.80 us, launch 536.86 us; 3217 warm-up callbacks; load 12.03 / 14.48 / 8.32
+Preroll timing final load averages: 12.03, 14.48, 8.32
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.6725049999995463,"peakKind":"render, callback 5, rows 16->16","phasePeaks":{"prefix":0.12083000000075117,"initialization":0.6289390000001731,"render":2.6725049999995463,"launch":0.5411889999995765},"load":[13.06,14.76,8.34]}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":392.69899999999325,"totalMs":12.188057000001209,"latencyMs":88.26202900000135,"launchUs":262.0290000013483,"load":[12.03,14.48,8.32]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":380.4789999994682,"totalMs":12.13547699999981,"latencyMs":88.29110899999978,"launchUs":291.10899999977846,"load":[12.03,14.48,8.32]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":460.4689999996481,"totalMs":13.949743999999555,"latencyMs":88.50383899999906,"launchUs":503.83899999906134,"load":[12.03,14.48,8.32]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":555.7389999994484,"totalMs":17.498827999999776,"latencyMs":88.25709000000097,"launchUs":257.0900000009715,"load":[12.03,14.48,8.32]}
+non-preroll launch, noteChase 1: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":111.10999999982596,"totalMs":3.6305330000013782,"latencyMs":88.57208900000114,"launchUs":572.0890000011423,"load":[12.03,14.48,8.32]}
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":878.7078810000003,"load":[12.03,14.48,8.32]}
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":889.8846690000009,"load":[12.03,14.48,8.32]}
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":754.5413879999978,"load":[11.31,14.29,8.29]}
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":826.8476029999983,"load":[11.31,14.29,8.29]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":938.7172140000002,"load":[11.31,14.29,8.29]}
+GATE FAILED: audio 1/8/0 mean 938.72 us
+preroll 48000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 11.31, 14.29, 8.29; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1041.37 us (render, callback 100, rows 14->14), gate 2000 us; prefix 331.81 us, initialization 550.59 us, render 1041.37 us, launch 529.16 us; 420 warm-up callbacks; load 11.31 / 14.29 / 8.29
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1705.84 us (render, callback 265, rows 23->23), gate 2000 us; prefix 275.41 us, initialization 552.11 us, render 1705.84 us, launch 542.67 us; 822 warm-up callbacks; load 11.31 / 14.29 / 8.29
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 686.19 us (edit/restart), gate 1000 us; prefix 317.53 us, initialization 544.73 us, render 636.47 us, launch 522.85 us; 1610 warm-up callbacks; load 10.56 / 14.09 / 8.25
+GATE FAILED: preroll 1/96000/32 peak 3192.64 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 3192.64 us (render, callback 214, rows 30->30), gate 1000 us; prefix 273.08 us, initialization 542.25 us, render 3192.64 us, launch 531.81 us; 3217 warm-up callbacks; load 10.56 / 14.09 / 8.25
+Preroll timing final load averages: 10.56, 14.09, 8.25
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":96000,"rows":32,"calls":3217,"preparationMs":4288,"peakMs":3.192643999998836,"peakKind":"render, callback 214, rows 30->30","phasePeaks":{"prefix":0.27307999999902677,"initialization":0.5422489999982645,"render":3.192643999998836,"launch":0.5318090000000666},"load":[10.56,14.09,8.25]}
+host load [ 9.96, 13.9, 8.22 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 266.1999999999978,
+      "totalMs": 6.729877999999999,
+      "latencyMs": 88.76621899999999,
+      "launchUs": 766.2189999999924,
+      "load": [
+        13.33,
+        14.84,
+        8.33
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 193.99900000001935,
+      "totalMs": 6.606978000000026,
+      "latencyMs": 88.668669,
+      "launchUs": 668.6689999999942,
+      "load": [
+        13.33,
+        14.84,
+        8.33
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 195.83900000000654,
+      "totalMs": 6.472307999999998,
+      "latencyMs": 88.638689,
+      "launchUs": 638.6889999999994,
+      "load": [
+        13.33,
+        14.84,
+        8.33
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 463.86000000001104,
+      "totalMs": 9.506483000000003,
+      "latencyMs": 88.475079,
+      "launchUs": 475.0789999999938,
+      "load": [
+        13.33,
+        14.84,
+        8.33
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 114.66000000001486,
+      "totalMs": 3.507673000000011,
+      "latencyMs": 88.59170899999998,
+      "launchUs": 591.7089999999803,
+      "load": [
+        13.33,
+        14.84,
+        8.33
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 891.307742,
+      "load": [
+        13.33,
+        14.84,
+        8.33
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 903.8665370000001,
+      "load": [
+        13.06,
+        14.76,
+        8.34
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 767.9386639999998,
+      "load": [
+        13.06,
+        14.76,
+        8.34
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 1195.7226580000006,
+      "load": [
+        13.06,
+        14.76,
+        8.34
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 951.1292239999993,
+      "load": [
+        13.06,
+        14.76,
+        8.34
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 2.6725049999995463,
+      "peakKind": "render, callback 5, rows 16->16",
+      "phasePeaks": {
+        "prefix": 0.12083000000075117,
+        "initialization": 0.6289390000001731,
+        "render": 2.6725049999995463,
+        "launch": 0.5411889999995765
+      },
+      "load": [
+        13.06,
+        14.76,
+        8.34
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.6838469999993322,
+      "peakKind": "render, callback 50, rows 32->32",
+      "phasePeaks": {
+        "prefix": 0.0906489999997575,
+        "initialization": 0.9594390000002022,
+        "render": 1.6838469999993322,
+        "launch": 0.5538589999996475
+      },
+      "load": [
+        12.82,
+        14.68,
+        8.34
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.782509000000573,
+      "peakKind": "render, callback 404, rows 12->12",
+      "phasePeaks": {
+        "prefix": 0.08830999999918276,
+        "initialization": 0.6102689999988797,
+        "render": 0.782509000000573,
+        "launch": 0.5095689999998285
+      },
+      "load": [
+        12.82,
+        14.68,
+        8.34
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.7597980000009557,
+      "peakKind": "render, callback 2744, rows 6->6",
+      "phasePeaks": {
+        "prefix": 0.08093000000008033,
+        "initialization": 0.6112189999985276,
+        "render": 0.7597980000009557,
+        "launch": 0.5368589999998221
+      },
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 392.69899999999325,
+      "totalMs": 12.188057000001209,
+      "latencyMs": 88.26202900000135,
+      "launchUs": 262.0290000013483,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 380.4789999994682,
+      "totalMs": 12.13547699999981,
+      "latencyMs": 88.29110899999978,
+      "launchUs": 291.10899999977846,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 460.4689999996481,
+      "totalMs": 13.949743999999555,
+      "latencyMs": 88.50383899999906,
+      "launchUs": 503.83899999906134,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 555.7389999994484,
+      "totalMs": 17.498827999999776,
+      "latencyMs": 88.25709000000097,
+      "launchUs": 257.0900000009715,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 111.10999999982596,
+      "totalMs": 3.6305330000013782,
+      "latencyMs": 88.57208900000114,
+      "launchUs": 572.0890000011423,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 878.7078810000003,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 889.8846690000009,
+      "load": [
+        12.03,
+        14.48,
+        8.32
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 754.5413879999978,
+      "load": [
+        11.31,
+        14.29,
+        8.29
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 826.8476029999983,
+      "load": [
+        11.31,
+        14.29,
+        8.29
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 938.7172140000002,
+      "load": [
+        11.31,
+        14.29,
+        8.29
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.0413680000019667,
+      "peakKind": "render, callback 100, rows 14->14",
+      "phasePeaks": {
+        "prefix": 0.331808999999339,
+        "initialization": 0.5505889999985811,
+        "render": 1.0413680000019667,
+        "launch": 0.5291590000015276
+      },
+      "load": [
+        11.31,
+        14.29,
+        8.29
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.7058370000013383,
+      "peakKind": "render, callback 265, rows 23->23",
+      "phasePeaks": {
+        "prefix": 0.2754099999983737,
+        "initialization": 0.5521090000002005,
+        "render": 1.7058370000013383,
+        "launch": 0.5426689999985683
+      },
+      "load": [
+        11.31,
+        14.29,
+        8.29
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.686189000000013,
+      "peakKind": "edit/restart",
+      "phasePeaks": {
+        "prefix": 0.31752899999992223,
+        "initialization": 0.544729000001098,
+        "render": 0.6364690000009432,
+        "launch": 0.5228489999972226
+      },
+      "load": [
+        10.56,
+        14.09,
+        8.25
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 3.192643999998836,
+      "peakKind": "render, callback 214, rows 30->30",
+      "phasePeaks": {
+        "prefix": 0.27307999999902677,
+        "initialization": 0.5422489999982645,
+        "render": 3.192643999998836,
+        "launch": 0.5318090000000666
+      },
+      "load": [
+        10.56,
+        14.09,
+        8.25
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/5/1 mean 903.87 us",
+    "audio 0/7/0 mean 1195.72 us",
+    "audio 0/8/0 mean 951.13 us",
+    "preroll 0/48000/16 peak 2672.50 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":2.6725049999995463,\"peakKind\":\"render, callback 5, rows 16->16\",\"phasePeaks\":{\"prefix\":0.12083000000075117,\"initialization\":0.6289390000001731,\"render\":2.6725049999995463,\"launch\":0.5411889999995765},\"load\":[13.06,14.76,8.34]}",
+    "audio 1/8/0 mean 938.72 us",
+    "preroll 1/96000/32 peak 3192.64 us",
+    "preroll on=1: preroll callback deadline: {\"sr\":96000,\"rows\":32,\"calls\":3217,\"preparationMs\":4288,\"peakMs\":3.192643999998836,\"peakKind\":\"render, callback 214, rows 30->30\",\"phasePeaks\":{\"prefix\":0.27307999999902677,\"initialization\":0.5422489999982645,\"render\":3.192643999998836,\"launch\":0.5318090000000666},\"load\":[10.56,14.09,8.25]}"
+  ]
+}
+ 07:45:09 up 20 min,  1 user,  load average: 9.96, 13.90, 8.22
+
+Continuation matrix: compiled
+ 07:45:16 up 20 min,  1 user,  load average: 9.24, 13.69, 8.19
+host load [ 9.24, 13.69, 8.19 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":166.0489999999868,"totalMs":4.5194720000000075,"latencyMs":88.518169,"launchUs":518.1690000000003,"load":[9.24,13.69,8.19]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":166.5399999999977,"totalMs":4.297232000000008,"latencyMs":88.543229,"launchUs":543.2289999999966,"load":[9.24,13.69,8.19]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":92.96000000000504,"totalMs":3.1585839999999905,"latencyMs":88.39819,"launchUs":398.1899999999996,"load":[9.24,13.69,8.19]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":268.44900000003236,"totalMs":8.477983999999992,"latencyMs":88.38909899999999,"launchUs":389.0989999999874,"load":[9.24,13.69,8.19]}
+non-preroll launch, noteChase 0: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":91.36900000004289,"totalMs":3.2607439999999883,"latencyMs":88.56275900000003,"launchUs":562.7590000000282,"load":[9.24,13.69,8.19]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":888.8017519999999,"load":[9.24,13.69,8.19]}
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":889.0505289999999,"load":[9.24,13.69,8.19]}
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":761.772089,"load":[8.74,13.51,8.16]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":830.5896070000003,"load":[8.74,13.51,8.16]}
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":931.236586,"load":[8.74,13.51,8.16]}
+GATE FAILED: audio 0/8/0 mean 931.24 us
+preroll 48000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 8.74, 13.51, 8.16; 16 logical CPUs
+GATE FAILED: preroll 0/48000/16 peak 2584.88 us
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2584.88 us (render, callback 393, rows 2->2), gate 2000 us; prefix 112.42 us, initialization 637.49 us, render 2584.88 us, launch 565.81 us; 420 warm-up callbacks; load 8.74 / 13.51 / 8.16
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1377.79 us (render, callback 185, rows 26->26), gate 2000 us; prefix 62.23 us, initialization 642.29 us, render 1377.79 us, launch 574.20 us; 822 warm-up callbacks; load 8.44 / 13.37 / 8.14
+GATE FAILED: preroll 0/96000/16 peak 2176.94 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 2176.94 us (render, callback 1256, rows 4->4), gate 1000 us; prefix 91.58 us, initialization 639.67 us, render 2176.94 us, launch 534.16 us; 1610 warm-up callbacks; load 8.44 / 13.37 / 8.14
+GATE FAILED: preroll 0/96000/32 peak 2018.31 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 2018.31 us (render, callback 967, rows 23->23), gate 1000 us; prefix 87.79 us, initialization 645.75 us, render 2018.31 us, launch 565.90 us; 3217 warm-up callbacks; load 8.44 / 13.37 / 8.14
+Preroll timing final load averages: 8.44, 13.37, 8.14
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.5848750000004657,"peakKind":"render, callback 393, rows 2->2","phasePeaks":{"prefix":0.11242000000038388,"initialization":0.6374890000006417,"render":2.5848750000004657,"launch":0.5658080000002883},"load":[8.74,13.51,8.16]}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":397.0399999998335,"totalMs":12.498366000001624,"latencyMs":88.4011589999991,"launchUs":401.15899999909743,"load":[8,13.2,8.11]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":405.7389999998122,"totalMs":12.317605999998705,"latencyMs":88.33054900000025,"launchUs":330.54900000024645,"load":[8,13.2,8.11]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":446.9790000002831,"totalMs":13.97833300000093,"latencyMs":88.53096900000128,"launchUs":530.9690000012779,"load":[8,13.2,8.11]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":559.069000000818,"totalMs":17.55906700000014,"latencyMs":88.2703300000012,"launchUs":270.330000001195,"load":[8,13.2,8.11]}
+non-preroll launch, noteChase 1: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":106.14999999961583,"totalMs":3.436272999999346,"latencyMs":88.61267899999984,"launchUs":612.6789999998437,"load":[8,13.2,8.11]}
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":883.861621,"load":[8,13.2,8.11]}
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":894.0372000000007,"load":[8,13.2,8.11]}
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":781.7927229999987,"load":[8,13.2,8.11]}
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":811.4744350000001,"load":[7.68,13.05,8.09]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":929.2156189999987,"load":[7.68,13.05,8.09]}
+GATE FAILED: audio 1/8/0 mean 929.22 us
+preroll 48000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 7.68, 13.05, 8.09; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1142.15 us (render, callback 179, rows 10->10), gate 2000 us; prefix 330.28 us, initialization 572.42 us, render 1142.15 us, launch 579.46 us; 420 warm-up callbacks; load 7.68 / 13.05 / 8.09
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1321.66 us (render, callback 78, rows 30->30), gate 2000 us; prefix 279.43 us, initialization 568.34 us, render 1321.66 us, launch 565.99 us; 822 warm-up callbacks; load 7.68 / 13.05 / 8.09
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 800.64 us (edit/restart), gate 1000 us; prefix 327.16 us, initialization 570.16 us, render 665.97 us, launch 541.42 us; 1610 warm-up callbacks; load 7.39 / 12.90 / 8.07
+GATE FAILED: preroll 1/96000/32 peak 2302.36 us
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 2302.36 us (render, callback 2224, rows 10->10), gate 1000 us; prefix 281.84 us, initialization 566.99 us, render 2302.36 us, launch 555.12 us; 3217 warm-up callbacks; load 7.39 / 12.90 / 8.07
+Preroll timing final load averages: 7.39, 12.90, 8.07
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":96000,"rows":32,"calls":3217,"preparationMs":4288,"peakMs":2.3023560000001453,"peakKind":"render, callback 2224, rows 10->10","phasePeaks":{"prefix":0.2818389999993087,"initialization":0.5669889999990119,"render":2.3023560000001453,"launch":0.555119000000559},"load":[7.39,12.9,8.07]}
+host load [ 7.39, 12.9, 8.07 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 166.0489999999868,
+      "totalMs": 4.5194720000000075,
+      "latencyMs": 88.518169,
+      "launchUs": 518.1690000000003,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 166.5399999999977,
+      "totalMs": 4.297232000000008,
+      "latencyMs": 88.543229,
+      "launchUs": 543.2289999999966,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 92.96000000000504,
+      "totalMs": 3.1585839999999905,
+      "latencyMs": 88.39819,
+      "launchUs": 398.1899999999996,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 268.44900000003236,
+      "totalMs": 8.477983999999992,
+      "latencyMs": 88.38909899999999,
+      "launchUs": 389.0989999999874,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 91.36900000004289,
+      "totalMs": 3.2607439999999883,
+      "latencyMs": 88.56275900000003,
+      "launchUs": 562.7590000000282,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 888.8017519999999,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 889.0505289999999,
+      "load": [
+        9.24,
+        13.69,
+        8.19
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 761.772089,
+      "load": [
+        8.74,
+        13.51,
+        8.16
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 830.5896070000003,
+      "load": [
+        8.74,
+        13.51,
+        8.16
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 931.236586,
+      "load": [
+        8.74,
+        13.51,
+        8.16
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 2.5848750000004657,
+      "peakKind": "render, callback 393, rows 2->2",
+      "phasePeaks": {
+        "prefix": 0.11242000000038388,
+        "initialization": 0.6374890000006417,
+        "render": 2.5848750000004657,
+        "launch": 0.5658080000002883
+      },
+      "load": [
+        8.74,
+        13.51,
+        8.16
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.3777879999997822,
+      "peakKind": "render, callback 185, rows 26->26",
+      "phasePeaks": {
+        "prefix": 0.062229999999544816,
+        "initialization": 0.6422880000000077,
+        "render": 1.3777879999997822,
+        "launch": 0.5741989999996804
+      },
+      "load": [
+        8.44,
+        13.37,
+        8.14
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 2.1769359999998414,
+      "peakKind": "render, callback 1256, rows 4->4",
+      "phasePeaks": {
+        "prefix": 0.09158000000024913,
+        "initialization": 0.6396690000001399,
+        "render": 2.1769359999998414,
+        "launch": 0.5341589999989083
+      },
+      "load": [
+        8.44,
+        13.37,
+        8.14
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 2.0183059999999386,
+      "peakKind": "render, callback 967, rows 23->23",
+      "phasePeaks": {
+        "prefix": 0.08779000000140513,
+        "initialization": 0.6457489999993413,
+        "render": 2.0183059999999386,
+        "launch": 0.5658989999992627
+      },
+      "load": [
+        8.44,
+        13.37,
+        8.14
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 397.0399999998335,
+      "totalMs": 12.498366000001624,
+      "latencyMs": 88.4011589999991,
+      "launchUs": 401.15899999909743,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 405.7389999998122,
+      "totalMs": 12.317605999998705,
+      "latencyMs": 88.33054900000025,
+      "launchUs": 330.54900000024645,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 446.9790000002831,
+      "totalMs": 13.97833300000093,
+      "latencyMs": 88.53096900000128,
+      "launchUs": 530.9690000012779,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 559.069000000818,
+      "totalMs": 17.55906700000014,
+      "latencyMs": 88.2703300000012,
+      "launchUs": 270.330000001195,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 106.14999999961583,
+      "totalMs": 3.436272999999346,
+      "latencyMs": 88.61267899999984,
+      "launchUs": 612.6789999998437,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 883.861621,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 894.0372000000007,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 781.7927229999987,
+      "load": [
+        8,
+        13.2,
+        8.11
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 811.4744350000001,
+      "load": [
+        7.68,
+        13.05,
+        8.09
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 929.2156189999987,
+      "load": [
+        7.68,
+        13.05,
+        8.09
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.142147999998997,
+      "peakKind": "render, callback 179, rows 10->10",
+      "phasePeaks": {
+        "prefix": 0.3302799999983108,
+        "initialization": 0.5724190000000817,
+        "render": 1.142147999998997,
+        "launch": 0.5794590000004973
+      },
+      "load": [
+        7.68,
+        13.05,
+        8.09
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.321657000000414,
+      "peakKind": "render, callback 78, rows 30->30",
+      "phasePeaks": {
+        "prefix": 0.27942999999868334,
+        "initialization": 0.5683380000009493,
+        "render": 1.321657000000414,
+        "launch": 0.5659889999988081
+      },
+      "load": [
+        7.68,
+        13.05,
+        8.09
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.8006380000006175,
+      "peakKind": "edit/restart",
+      "phasePeaks": {
+        "prefix": 0.3271600000007311,
+        "initialization": 0.5701580000022659,
+        "render": 0.6659689999978582,
+        "launch": 0.5414190000010421
+      },
+      "load": [
+        7.39,
+        12.9,
+        8.07
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 2.3023560000001453,
+      "peakKind": "render, callback 2224, rows 10->10",
+      "phasePeaks": {
+        "prefix": 0.2818389999993087,
+        "initialization": 0.5669889999990119,
+        "render": 2.3023560000001453,
+        "launch": 0.555119000000559
+      },
+      "load": [
+        7.39,
+        12.9,
+        8.07
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/8/0 mean 931.24 us",
+    "preroll 0/48000/16 peak 2584.88 us",
+    "preroll 0/96000/16 peak 2176.94 us",
+    "preroll 0/96000/32 peak 2018.31 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":2.5848750000004657,\"peakKind\":\"render, callback 393, rows 2->2\",\"phasePeaks\":{\"prefix\":0.11242000000038388,\"initialization\":0.6374890000006417,\"render\":2.5848750000004657,\"launch\":0.5658080000002883},\"load\":[8.74,13.51,8.16]}",
+    "audio 1/8/0 mean 929.22 us",
+    "preroll 1/96000/32 peak 2302.36 us",
+    "preroll on=1: preroll callback deadline: {\"sr\":96000,\"rows\":32,\"calls\":3217,\"preparationMs\":4288,\"peakMs\":2.3023560000001453,\"peakKind\":\"render, callback 2224, rows 10->10\",\"phasePeaks\":{\"prefix\":0.2818389999993087,\"initialization\":0.5669889999990119,\"render\":2.3023560000001453,\"launch\":0.555119000000559},\"load\":[7.39,12.9,8.07]}"
+  ]
+}
+ 07:45:43 up 20 min,  1 user,  load average: 7.39, 12.90, 8.07
+
+Continuation matrix: acceptance
+ 07:56:42 up 31 min,  1 user,  load average: 2.40, 3.69, 5.25
+host load [ 2.4, 3.69, 5.25 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":141.21000000000095,"totalMs":3.228402999999986,"latencyMs":88.397989,"launchUs":397.9889999999955,"load":[2.4,3.69,5.25]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":138.80000000000337,"totalMs":3.2122929999999883,"latencyMs":88.40458900000002,"launchUs":404.58900000001563,"load":[2.4,3.69,5.25]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":153.96899999998936,"totalMs":3.3336229999999887,"latencyMs":88.398649,"launchUs":398.649000000006,"load":[2.4,3.69,5.25]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":343.0190000000266,"totalMs":8.816810000000004,"latencyMs":88.46900899999997,"launchUs":469.00899999997137,"load":[2.4,3.69,5.25]}
+non-preroll launch, noteChase 0: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":141.399999999976,"totalMs":3.4499420000000214,"latencyMs":88.60625899999997,"launchUs":606.2589999999659,"load":[2.4,3.69,5.25]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":870.405587,"load":[2.4,3.69,5.25]}
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":888.0252769999997,"load":[2.44,3.68,5.24]}
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":757.9669249999997,"load":[2.44,3.68,5.24]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":809.6866660000001,"load":[2.44,3.68,5.24]}
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":928.0328950000003,"load":[2.44,3.68,5.24]}
+GATE FAILED: audio 0/8/0 mean 928.03 us
+preroll 48000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 2.44, 3.68, 5.24; 16 logical CPUs
+GATE FAILED: preroll 0/48000/16 peak 2634.05 us
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2634.05 us (render, callback 393, rows 2->2), gate 2000 us; prefix 117.57 us, initialization 642.34 us, render 2634.05 us, launch 560.94 us; 420 warm-up callbacks; load 2.44 / 3.68 / 5.24
+GATE FAILED: preroll 0/48000/32 peak 2256.04 us
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 2256.04 us (render, callback 10, rows 32->32), gate 2000 us; prefix 49.93 us, initialization 629.75 us, render 2256.04 us, launch 573.98 us; 822 warm-up callbacks; load 2.97 / 3.77 / 5.26
+GATE FAILED: preroll 0/96000/16 peak 1107.71 us
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 1107.71 us (render, callback 837, rows 8->8), gate 1000 us; prefix 90.91 us, initialization 638.14 us, render 1107.71 us, launch 526.70 us; 1610 warm-up callbacks; load 2.97 / 3.77 / 5.26
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 847.38 us (render, callback 203, rows 30->30), gate 1000 us; prefix 83.30 us, initialization 642.33 us, render 847.38 us, launch 562.50 us; 3217 warm-up callbacks; load 2.97 / 3.77 / 5.26
+Preroll timing final load averages: 2.97, 3.77, 5.26
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":2.6340540000001056,"peakKind":"render, callback 393, rows 2->2","phasePeaks":{"prefix":0.11757000000034168,"initialization":0.6423389999999927,"render":2.6340540000001056,"launch":0.5609389999999621},"load":[2.44,3.68,5.24]}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":394.5190000013099,"totalMs":11.957542000000103,"latencyMs":88.26519899999948,"launchUs":265.19899999948393,"load":[2.97,3.75,5.24]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":371.0289999999077,"totalMs":11.761203000000023,"latencyMs":88.29016899999988,"launchUs":290.168999999878,"load":[2.97,3.75,5.24]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":432.0590000006632,"totalMs":13.67743899999914,"latencyMs":88.5204790000007,"launchUs":520.4790000007051,"load":[2.97,3.75,5.24]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":568.8190000000759,"totalMs":17.28269999999975,"latencyMs":88.26039899999887,"launchUs":260.39899999886984,"load":[2.97,3.75,5.24]}
+non-preroll launch, noteChase 1: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":162.68899999886344,"totalMs":3.7347810000010213,"latencyMs":88.61765899999955,"launchUs":617.6589999995485,"load":[2.97,3.75,5.24]}
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":872.3858909999999,"load":[2.97,3.75,5.24]}
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":891.7592669999995,"load":[2.97,3.75,5.24]}
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":762.4515130000018,"load":[2.97,3.75,5.24]}
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":800.7745350000005,"load":[3.05,3.76,5.24]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":920.6069900000002,"load":[3.05,3.76,5.24]}
+GATE FAILED: audio 1/8/0 mean 920.61 us
+preroll 48000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 3.05, 3.76, 5.24; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1112.13 us (render, callback 100, rows 14->14), gate 2000 us; prefix 301.49 us, initialization 566.95 us, render 1112.13 us, launch 548.36 us; 420 warm-up callbacks; load 3.05 / 3.76 / 5.24
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1140.03 us (render, callback 470, rows 15->14), gate 2000 us; prefix 253.58 us, initialization 568.65 us, render 1140.03 us, launch 563.12 us; 822 warm-up callbacks; load 3.05 / 3.76 / 5.24
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 745.60 us (edit/restart), gate 1000 us; prefix 293.45 us, initialization 569.07 us, render 621.98 us, launch 535.30 us; 1610 warm-up callbacks; load 3.05 / 3.74 / 5.23
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 705.32 us (edit/restart), gate 1000 us; prefix 255.55 us, initialization 558.88 us, render 650.63 us, launch 550.86 us; 3217 warm-up callbacks; load 3.05 / 3.74 / 5.23
+Preroll timing final load averages: 3.05, 3.74, 5.23
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+host load [ 3.05, 3.74, 5.23 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 141.21000000000095,
+      "totalMs": 3.228402999999986,
+      "latencyMs": 88.397989,
+      "launchUs": 397.9889999999955,
+      "load": [
+        2.4,
+        3.69,
+        5.25
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 138.80000000000337,
+      "totalMs": 3.2122929999999883,
+      "latencyMs": 88.40458900000002,
+      "launchUs": 404.58900000001563,
+      "load": [
+        2.4,
+        3.69,
+        5.25
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 153.96899999998936,
+      "totalMs": 3.3336229999999887,
+      "latencyMs": 88.398649,
+      "launchUs": 398.649000000006,
+      "load": [
+        2.4,
+        3.69,
+        5.25
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 343.0190000000266,
+      "totalMs": 8.816810000000004,
+      "latencyMs": 88.46900899999997,
+      "launchUs": 469.00899999997137,
+      "load": [
+        2.4,
+        3.69,
+        5.25
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 141.399999999976,
+      "totalMs": 3.4499420000000214,
+      "latencyMs": 88.60625899999997,
+      "launchUs": 606.2589999999659,
+      "load": [
+        2.4,
+        3.69,
+        5.25
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 870.405587,
+      "load": [
+        2.4,
+        3.69,
+        5.25
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 888.0252769999997,
+      "load": [
+        2.44,
+        3.68,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 757.9669249999997,
+      "load": [
+        2.44,
+        3.68,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 809.6866660000001,
+      "load": [
+        2.44,
+        3.68,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 928.0328950000003,
+      "load": [
+        2.44,
+        3.68,
+        5.24
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 2.6340540000001056,
+      "peakKind": "render, callback 393, rows 2->2",
+      "phasePeaks": {
+        "prefix": 0.11757000000034168,
+        "initialization": 0.6423389999999927,
+        "render": 2.6340540000001056,
+        "launch": 0.5609389999999621
+      },
+      "load": [
+        2.44,
+        3.68,
+        5.24
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 2.256035000000338,
+      "peakKind": "render, callback 10, rows 32->32",
+      "phasePeaks": {
+        "prefix": 0.04993000000013126,
+        "initialization": 0.6297489999997197,
+        "render": 2.256035000000338,
+        "launch": 0.5739789999997811
+      },
+      "load": [
+        2.97,
+        3.77,
+        5.26
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 1.107706999999209,
+      "peakKind": "render, callback 837, rows 8->8",
+      "phasePeaks": {
+        "prefix": 0.09091000000080385,
+        "initialization": 0.6381380000002537,
+        "render": 1.107706999999209,
+        "launch": 0.5266979999996693
+      },
+      "load": [
+        2.97,
+        3.77,
+        5.26
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.8473780000003899,
+      "peakKind": "render, callback 203, rows 30->30",
+      "phasePeaks": {
+        "prefix": 0.08330000000023574,
+        "initialization": 0.6423279999999068,
+        "render": 0.8473780000003899,
+        "launch": 0.5624989999996615
+      },
+      "load": [
+        2.97,
+        3.77,
+        5.26
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 394.5190000013099,
+      "totalMs": 11.957542000000103,
+      "latencyMs": 88.26519899999948,
+      "launchUs": 265.19899999948393,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 371.0289999999077,
+      "totalMs": 11.761203000000023,
+      "latencyMs": 88.29016899999988,
+      "launchUs": 290.168999999878,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 432.0590000006632,
+      "totalMs": 13.67743899999914,
+      "latencyMs": 88.5204790000007,
+      "launchUs": 520.4790000007051,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 568.8190000000759,
+      "totalMs": 17.28269999999975,
+      "latencyMs": 88.26039899999887,
+      "launchUs": 260.39899999886984,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 162.68899999886344,
+      "totalMs": 3.7347810000010213,
+      "latencyMs": 88.61765899999955,
+      "launchUs": 617.6589999995485,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 872.3858909999999,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 891.7592669999995,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 762.4515130000018,
+      "load": [
+        2.97,
+        3.75,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 800.7745350000005,
+      "load": [
+        3.05,
+        3.76,
+        5.24
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 920.6069900000002,
+      "load": [
+        3.05,
+        3.76,
+        5.24
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.1121280000006664,
+      "peakKind": "render, callback 100, rows 14->14",
+      "phasePeaks": {
+        "prefix": 0.3014900000016496,
+        "initialization": 0.5669479999996838,
+        "render": 1.1121280000006664,
+        "launch": 0.548359000000346
+      },
+      "load": [
+        3.05,
+        3.76,
+        5.24
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.1400270000012824,
+      "peakKind": "render, callback 470, rows 15->14",
+      "phasePeaks": {
+        "prefix": 0.2535790000001725,
+        "initialization": 0.5686490000007325,
+        "render": 1.1400270000012824,
+        "launch": 0.5631189999985509
+      },
+      "load": [
+        3.05,
+        3.76,
+        5.24
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.7455979999976989,
+      "peakKind": "edit/restart",
+      "phasePeaks": {
+        "prefix": 0.29344900000069174,
+        "initialization": 0.5690690000010363,
+        "render": 0.621977999999217,
+        "launch": 0.5352989999992133
+      },
+      "load": [
+        3.05,
+        3.74,
+        5.23
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.7053180000002612,
+      "peakKind": "edit/restart",
+      "phasePeaks": {
+        "prefix": 0.2555499999980384,
+        "initialization": 0.5588790000001609,
+        "render": 0.6506289999997534,
+        "launch": 0.5508589999990363
+      },
+      "load": [
+        3.05,
+        3.74,
+        5.23
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/8/0 mean 928.03 us",
+    "preroll 0/48000/16 peak 2634.05 us",
+    "preroll 0/48000/32 peak 2256.04 us",
+    "preroll 0/96000/16 peak 1107.71 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":2.6340540000001056,\"peakKind\":\"render, callback 393, rows 2->2\",\"phasePeaks\":{\"prefix\":0.11757000000034168,\"initialization\":0.6423389999999927,\"render\":2.6340540000001056,\"launch\":0.5609389999999621},\"load\":[2.44,3.68,5.24]}",
+    "audio 1/8/0 mean 920.61 us"
+  ]
+}
+ 07:57:08 up 32 min,  1 user,  load average: 3.05, 3.74, 5.23
+
+Diagnostic only (intermediate builds, not final acceptance): m12-head-audio
+host load [ 3.07, 9.91, 7.47 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":928.024916,"load":[3.14,9.81,7.45]}
+GATE FAILED: audio 0/8/0 mean 928.02 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio
+host load [ 2.35, 8.27, 7.07 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":918.7246090000001,"load":[2.35,8.27,7.07]}
+GATE FAILED: audio 0/8/0 mean 918.72 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio-sort
+host load [ 2.41, 7.14, 6.76 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":914.964404,"load":[2.41,7.14,6.76]}
+GATE FAILED: audio 0/8/0 mean 914.96 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio-envelope
+host load [ 2.84, 6.35, 6.51 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":922.5462479999999,"load":[2.84,6.35,6.51]}
+GATE FAILED: audio 0/8/0 mean 922.55 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio-fade
+host load [ 2.8, 5.44, 6.18 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":912.7063699999999,"load":[2.8,5.44,6.18]}
+GATE FAILED: audio 0/8/0 mean 912.71 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-affinity-audio
+host load [ 2.68, 5.33, 6.13 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":915.8229899999999,"load":[2.68,5.33,6.13]}
+GATE FAILED: audio 0/8/0 mean 915.82 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio-residual
+host load [ 2.6, 4.94, 5.96 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":905.317702,"load":[2.63,4.91,5.94]}
+GATE FAILED: audio 0/8/0 mean 905.32 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio-layout
+host load [ 2.68, 4.45, 5.71 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":923.9383839999999,"load":[2.68,4.45,5.71]}
+GATE FAILED: audio 0/8/0 mean 923.94 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-audio-pan
+host load [ 2.36, 3.93, 5.42 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":913.537364,"load":[2.41,3.91,5.4]}
+GATE FAILED: audio 0/8/0 mean 913.54 us
+
+Diagnostic only (intermediate builds, not final acceptance): m12-optimized-stab-pan
+host load [ 2.52, 3.87, 5.36 ]
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":883.5293120000001,"load":[2.52,3.87,5.36]}
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":890.8092240000001,"load":[2.56,3.85,5.35]}
+
+
+17 November 2026 follow-up: instantaneous-frequency fade and lower-load rerun
+Gates, harness, warm-up and rows/callback unchanged. No affinity. No concurrent agent tests/builds.
+HEAD archive: 106 tracked engine files match 87789285faef0963ac930a8c8c94a704eb36bf4f.
+
+node --no-liftoff tests/m12-wasm.mjs
+ 08:43:36 up  1:18,  1 user,  load average: 1.03, 1.87, 2.63
+host load [ 1.03, 1.87, 2.63 ]
+{"kind":"preparation","on":0,"variant":"dense","peakUs":91.9099999999844,"totalMs":3.0760620000000074,"latencyMs":88.375069,"launchUs":375.0689999999963,"load":[1.03,1.87,2.63]}
+{"kind":"preparation","on":0,"variant":"conditions","peakUs":87.0700000000113,"totalMs":3.0924819999999897,"latencyMs":88.38400899999999,"launchUs":384.00899999999183,"load":[1.03,1.87,2.63]}
+{"kind":"preparation","on":0,"variant":"transitions","peakUs":86.79999999998245,"totalMs":3.0730819999999994,"latencyMs":88.37306899999999,"launchUs":373.0689999999868,"load":[1.03,1.87,2.63]}
+{"kind":"preparation","on":0,"variant":"unique","peakUs":264.3789999999626,"totalMs":8.425497000000007,"latencyMs":88.37636900000001,"launchUs":376.36900000001106,"load":[1.03,1.87,2.63]}
+non-preroll launch, noteChase 0: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":0,"variant":"restore96","peakUs":86.52000000000726,"totalMs":3.246481000000017,"latencyMs":88.55577899999997,"launchUs":555.7789999999727,"load":[1.03,1.87,2.63]}
+{"kind":"audio","on":0,"voice":5,"slope":0,"meanUs":861.4853700000001,"load":[1.03,1.87,2.63]}
+{"kind":"audio","on":0,"voice":5,"slope":1,"meanUs":881.439867,"load":[1.03,1.87,2.63]}
+{"kind":"audio","on":0,"voice":"mixed","slope":1,"meanUs":760.0641430000001,"load":[1.03,1.87,2.63]}
+{"kind":"audio","on":0,"voice":7,"slope":0,"meanUs":792.1081880000002,"load":[1.03,1.86,2.62]}
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":915.4076280000004,"load":[1.03,1.86,2.62]}
+GATE FAILED: audio 0/8/0 mean 915.41 us
+preroll 48000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 0: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 1.03, 1.86, 2.62; 16 logical CPUs
+GATE FAILED: preroll 0/48000/16 peak 3447.58 us
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 3447.58 us (render, callback 393, rows 2->2), gate 2000 us; prefix 100.57 us, initialization 629.34 us, render 3447.58 us, launch 552.23 us; 420 warm-up callbacks; load 1.03 / 1.86 / 2.62
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1179.65 us (render, callback 502, rows 14->14), gate 2000 us; prefix 48.81 us, initialization 624.58 us, render 1179.65 us, launch 565.68 us; 822 warm-up callbacks; load 1.03 / 1.86 / 2.62
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 692.23 us (render, callback 236, rows 14->14), gate 1000 us; prefix 72.77 us, initialization 631.88 us, render 692.23 us, launch 520.36 us; 1610 warm-up callbacks; load 1.03 / 1.84 / 2.61
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 752.27 us (render, callback 720, rows 26->26), gate 1000 us; prefix 72.72 us, initialization 633.95 us, render 752.27 us, launch 549.74 us; 3217 warm-up callbacks; load 1.03 / 1.84 / 2.61
+Preroll timing final load averages: 1.03, 1.84, 2.61
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+preroll callback deadline: {"sr":48000,"rows":16,"calls":420,"preparationMs":1117.3333333333333,"peakMs":3.447581000000355,"peakKind":"render, callback 393, rows 2->2","phasePeaks":{"prefix":0.10056999999960681,"initialization":0.6293390000000727,"render":3.447581000000355,"launch":0.5522289999998975},"load":[1.03,1.86,2.62]}
+{"kind":"preparation","on":1,"variant":"dense","peakUs":374.37900000077207,"totalMs":11.882017999998425,"latencyMs":88.26064900000165,"launchUs":260.64900000164926,"load":[1.03,1.84,2.61]}
+{"kind":"preparation","on":1,"variant":"conditions","peakUs":373.449000000619,"totalMs":11.851608000000851,"latencyMs":88.28481999999894,"launchUs":284.8199999989447,"load":[1.03,1.84,2.61]}
+{"kind":"preparation","on":1,"variant":"transitions","peakUs":422.66899999958696,"totalMs":13.39515399999982,"latencyMs":88.51344900000004,"launchUs":513.4490000000369,"load":[1.03,1.84,2.61]}
+{"kind":"preparation","on":1,"variant":"unique","peakUs":546.2889999998879,"totalMs":17.259643999999753,"latencyMs":88.25904900000023,"launchUs":259.0490000002319,"load":[1.03,1.84,2.61]}
+non-preroll launch, noteChase 1: 32 voices + 32 steal tails asserted inside launch sample
+{"kind":"preparation","on":1,"variant":"restore96","peakUs":104.18899999967834,"totalMs":3.4297809999989113,"latencyMs":88.59166799999912,"launchUs":591.6679999991175,"load":[1.02,1.83,2.6]}
+96-member restoration: 32 voices + 32 steal tails asserted at launch
+{"kind":"audio","on":1,"voice":5,"slope":0,"meanUs":866.0296969999999,"load":[1.02,1.83,2.6]}
+{"kind":"audio","on":1,"voice":5,"slope":1,"meanUs":880.5740989999995,"load":[1.02,1.83,2.6]}
+{"kind":"audio","on":1,"voice":"mixed","slope":1,"meanUs":757.2948680000009,"load":[1.02,1.83,2.6]}
+{"kind":"audio","on":1,"voice":7,"slope":0,"meanUs":795.0067989999989,"load":[1.02,1.83,2.6]}
+{"kind":"audio","on":1,"voice":8,"slope":0,"meanUs":918.2020410000005,"load":[1.02,1.83,2.6]}
+GATE FAILED: audio 1/8/0 mean 918.20 us
+preroll 48000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+preroll 96000 Hz, noteChase 1: full occupancy asserted inside hidden sample
+Preroll timing host: load averages 1.02, 1.83, 2.60; 16 logical CPUs
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 1384.55 us (render, callback 394, rows 2->2), gate 2000 us; prefix 297.27 us, initialization 564.48 us, render 1384.55 us, launch 551.30 us; 420 warm-up callbacks; load 1.02 / 1.82 / 2.59
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1149.02 us (render, callback 82, rows 30->30), gate 2000 us; prefix 254.26 us, initialization 564.63 us, render 1149.02 us, launch 555.66 us; 822 warm-up callbacks; load 1.02 / 1.82 / 2.59
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 735.72 us (edit/restart), gate 1000 us; prefix 296.34 us, initialization 561.08 us, render 650.11 us, launch 531.19 us; 1610 warm-up callbacks; load 1.02 / 1.82 / 2.59
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 707.85 us (render, callback 341, rows 29->29), gate 1000 us; prefix 251.97 us, initialization 560.13 us, render 707.85 us, launch 546.22 us; 3217 warm-up callbacks; load 1.02 / 1.80 / 2.58
+Preroll timing final load averages: 1.02, 1.80, 2.58
+Preroll: 24 PCM/status SHA-256 comparisons to pre-change ABI-4 slice 5 passed
+host load [ 1.02, 1.8, 2.58 ]
+{
+  "results": [
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "dense",
+      "peakUs": 91.9099999999844,
+      "totalMs": 3.0760620000000074,
+      "latencyMs": 88.375069,
+      "launchUs": 375.0689999999963,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "conditions",
+      "peakUs": 87.0700000000113,
+      "totalMs": 3.0924819999999897,
+      "latencyMs": 88.38400899999999,
+      "launchUs": 384.00899999999183,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "transitions",
+      "peakUs": 86.79999999998245,
+      "totalMs": 3.0730819999999994,
+      "latencyMs": 88.37306899999999,
+      "launchUs": 373.0689999999868,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "unique",
+      "peakUs": 264.3789999999626,
+      "totalMs": 8.425497000000007,
+      "latencyMs": 88.37636900000001,
+      "launchUs": 376.36900000001106,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 0,
+      "variant": "restore96",
+      "peakUs": 86.52000000000726,
+      "totalMs": 3.246481000000017,
+      "latencyMs": 88.55577899999997,
+      "launchUs": 555.7789999999727,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 861.4853700000001,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 881.439867,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 760.0641430000001,
+      "load": [
+        1.03,
+        1.87,
+        2.63
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 792.1081880000002,
+      "load": [
+        1.03,
+        1.86,
+        2.62
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 915.4076280000004,
+      "load": [
+        1.03,
+        1.86,
+        2.62
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 3.447581000000355,
+      "peakKind": "render, callback 393, rows 2->2",
+      "phasePeaks": {
+        "prefix": 0.10056999999960681,
+        "initialization": 0.6293390000000727,
+        "render": 3.447581000000355,
+        "launch": 0.5522289999998975
+      },
+      "load": [
+        1.03,
+        1.86,
+        2.62
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.1796469999999317,
+      "peakKind": "render, callback 502, rows 14->14",
+      "phasePeaks": {
+        "prefix": 0.0488100000002305,
+        "initialization": 0.6245789999993576,
+        "render": 1.1796469999999317,
+        "launch": 0.5656789999993634
+      },
+      "load": [
+        1.03,
+        1.86,
+        2.62
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.6922279999998864,
+      "peakKind": "render, callback 236, rows 14->14",
+      "phasePeaks": {
+        "prefix": 0.07277000000067346,
+        "initialization": 0.6318780000001425,
+        "render": 0.6922279999998864,
+        "launch": 0.5203590000000986
+      },
+      "load": [
+        1.03,
+        1.84,
+        2.61
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.7522679999983666,
+      "peakKind": "render, callback 720, rows 26->26",
+      "phasePeaks": {
+        "prefix": 0.07272000000011758,
+        "initialization": 0.6339489999991201,
+        "render": 0.7522679999983666,
+        "launch": 0.5497379999997065
+      },
+      "load": [
+        1.03,
+        1.84,
+        2.61
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "dense",
+      "peakUs": 374.37900000077207,
+      "totalMs": 11.882017999998425,
+      "latencyMs": 88.26064900000165,
+      "launchUs": 260.64900000164926,
+      "load": [
+        1.03,
+        1.84,
+        2.61
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "conditions",
+      "peakUs": 373.449000000619,
+      "totalMs": 11.851608000000851,
+      "latencyMs": 88.28481999999894,
+      "launchUs": 284.8199999989447,
+      "load": [
+        1.03,
+        1.84,
+        2.61
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "transitions",
+      "peakUs": 422.66899999958696,
+      "totalMs": 13.39515399999982,
+      "latencyMs": 88.51344900000004,
+      "launchUs": 513.4490000000369,
+      "load": [
+        1.03,
+        1.84,
+        2.61
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "unique",
+      "peakUs": 546.2889999998879,
+      "totalMs": 17.259643999999753,
+      "latencyMs": 88.25904900000023,
+      "launchUs": 259.0490000002319,
+      "load": [
+        1.03,
+        1.84,
+        2.61
+      ]
+    },
+    {
+      "kind": "preparation",
+      "on": 1,
+      "variant": "restore96",
+      "peakUs": 104.18899999967834,
+      "totalMs": 3.4297809999989113,
+      "latencyMs": 88.59166799999912,
+      "launchUs": 591.6679999991175,
+      "load": [
+        1.02,
+        1.83,
+        2.6
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 0,
+      "meanUs": 866.0296969999999,
+      "load": [
+        1.02,
+        1.83,
+        2.6
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 5,
+      "slope": 1,
+      "meanUs": 880.5740989999995,
+      "load": [
+        1.02,
+        1.83,
+        2.6
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": "mixed",
+      "slope": 1,
+      "meanUs": 757.2948680000009,
+      "load": [
+        1.02,
+        1.83,
+        2.6
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 7,
+      "slope": 0,
+      "meanUs": 795.0067989999989,
+      "load": [
+        1.02,
+        1.83,
+        2.6
+      ]
+    },
+    {
+      "kind": "audio",
+      "on": 1,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 918.2020410000005,
+      "load": [
+        1.02,
+        1.83,
+        2.6
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 1.3845460000011371,
+      "peakKind": "render, callback 394, rows 2->2",
+      "phasePeaks": {
+        "prefix": 0.29726899999877787,
+        "initialization": 0.5644780000002356,
+        "render": 1.3845460000011371,
+        "launch": 0.5512989999988349
+      },
+      "load": [
+        1.02,
+        1.82,
+        2.59
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.1490169999997306,
+      "peakKind": "render, callback 82, rows 30->30",
+      "phasePeaks": {
+        "prefix": 0.2542590000011842,
+        "initialization": 0.5646280000000843,
+        "render": 1.1490169999997306,
+        "launch": 0.5556590000014694
+      },
+      "load": [
+        1.02,
+        1.82,
+        2.59
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.7357179999999062,
+      "peakKind": "edit/restart",
+      "phasePeaks": {
+        "prefix": 0.2963389999968058,
+        "initialization": 0.5610779999988154,
+        "render": 0.6501080000016373,
+        "launch": 0.5311890000011772
+      },
+      "load": [
+        1.02,
+        1.82,
+        2.59
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 1,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.7078480000018317,
+      "peakKind": "render, callback 341, rows 29->29",
+      "phasePeaks": {
+        "prefix": 0.2519690000008268,
+        "initialization": 0.5601289999976871,
+        "render": 0.7078480000018317,
+        "launch": 0.5462189999998373
+      },
+      "load": [
+        1.02,
+        1.8,
+        2.58
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/8/0 mean 915.41 us",
+    "preroll 0/48000/16 peak 3447.58 us",
+    "preroll on=0: preroll callback deadline: {\"sr\":48000,\"rows\":16,\"calls\":420,\"preparationMs\":1117.3333333333333,\"peakMs\":3.447581000000355,\"peakKind\":\"render, callback 393, rows 2->2\",\"phasePeaks\":{\"prefix\":0.10056999999960681,\"initialization\":0.6293390000000727,\"render\":3.447581000000355,\"launch\":0.5522289999998975},\"load\":[1.03,1.86,2.62]}",
+    "audio 1/8/0 mean 918.20 us"
+  ]
+}
+ 08:44:02 up  1:19,  1 user,  load average: 1.02, 1.80, 2.58
+
+initial HEAD adapter; rejected before timing
+ 08:44:08 up  1:19,  1 user,  load average: 0.94, 1.77, 2.57
+host load [ 0.94, 1.77, 2.57 ]
+node:internal/modules/esm/module_job:702
+    return this.module.evaluateSync();
+                       ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+-12 !== 0
+
+    at load (file:///home/thl/Git/dub-techno/engine/target/m12-followup-head-audio.mjs:20:82)
+    at instance (file:///home/thl/Git/dub-techno/engine/target/m12-followup-head-audio.mjs:20:122)
+    at audio (file:///home/thl/Git/dub-techno/engine/target/m12-followup-head-audio.mjs:60:21)
+    at file:///home/thl/Git/dub-techno/engine/target/m12-followup-head-audio.mjs:91:1
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at node:internal/modules/esm/loader:383:11
+    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
+    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: -12,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.12.0
+ 08:44:08 up  1:19,  1 user,  load average: 0.94, 1.77, 2.57
+
+node --no-liftoff target/m12-followup-head-audio.mjs
+ 08:44:22 up  1:19,  1 user,  load average: 0.80, 1.70, 2.53
+host load [ 0.8, 1.7, 2.53 ]
+{"kind":"audio","on":0,"voice":8,"slope":0,"meanUs":921.0534429999999,"load":[0.8,1.7,2.53]}
+GATE FAILED: audio 0/8/0 mean 921.05 us
+{
+  "results": [
+    {
+      "kind": "audio",
+      "on": 0,
+      "voice": 8,
+      "slope": 0,
+      "meanUs": 921.0534429999999,
+      "load": [
+        0.8,
+        1.7,
+        2.53
+      ]
+    }
+  ],
+  "failures": [
+    "audio 0/8/0 mean 921.05 us"
+  ]
+}
+ 08:44:23 up  1:19,  1 user,  load average: 0.80, 1.70, 2.53
+
+node --no-liftoff target/m12-followup-head-preroll.mjs
+ 08:44:33 up  1:19,  1 user,  load average: 0.67, 1.64, 2.51
+host load [ 0.67, 1.64, 2.51 ]
+Preroll timing host: load averages 0.67, 1.64, 2.51; 16 logical CPUs
+GATE FAILED: preroll 0/48000/16 peak 2562.59 us
+Preroll 48000 Hz, 1 bar(s): 419 preparation callbacks, 1117.333 ms; warmed callback peak 2562.59 us (sample/restart), gate 2000 us; prefix 106.99 us, initialization 619.42 us, render 1378.38 us, launch 535.88 us; 420 warm-up callbacks; load 0.67 / 1.64 / 2.51
+Preroll 48000 Hz, 2 bar(s): 821 preparation callbacks, 2189.333 ms; warmed callback peak 1326.77 us (render, callback 502, rows 14->14), gate 2000 us; prefix 50.11 us, initialization 608.16 us, render 1326.77 us, launch 560.75 us; 822 warm-up callbacks; load 0.70 / 1.63 / 2.50
+Preroll 96000 Hz, 1 bar(s): 1609 preparation callbacks, 2145.333 ms; warmed callback peak 686.80 us (request/render), gate 1000 us; prefix 74.74 us, initialization 648.76 us, render 618.89 us, launch 527.64 us; 1610 warm-up callbacks; load 0.70 / 1.63 / 2.50
+Preroll 96000 Hz, 2 bar(s): 3216 preparation callbacks, 4288.000 ms; warmed callback peak 693.47 us (request/render), gate 1000 us; prefix 82.23 us, initialization 655.97 us, render 688.70 us, launch 577.08 us; 3217 warm-up callbacks; load 1.53 / 1.79 / 2.54
+Preroll timing final load averages: 1.53, 1.79, 2.54
+Expected values to be strictly equal:
+
+-12 !== 0
+
+{
+  "results": [
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 16,
+      "calls": 420,
+      "preparationMs": 1117.3333333333333,
+      "peakMs": 2.5625929999999926,
+      "peakKind": "sample/restart",
+      "phasePeaks": {
+        "prefix": 0.10698999999999614,
+        "initialization": 0.619417999999996,
+        "render": 1.3783770000000004,
+        "launch": 0.5358790000000226
+      },
+      "load": [
+        0.67,
+        1.64,
+        2.51
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 48000,
+      "rows": 32,
+      "calls": 822,
+      "preparationMs": 2189.3333333333335,
+      "peakMs": 1.326767000000018,
+      "peakKind": "render, callback 502, rows 14->14",
+      "phasePeaks": {
+        "prefix": 0.050109999999904176,
+        "initialization": 0.6081580000000031,
+        "render": 1.326767000000018,
+        "launch": 0.5607479999998759
+      },
+      "load": [
+        0.7,
+        1.63,
+        2.5
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 16,
+      "calls": 1610,
+      "preparationMs": 2145.3333333333335,
+      "peakMs": 0.686797999999726,
+      "peakKind": "request/render",
+      "phasePeaks": {
+        "prefix": 0.07474000000001979,
+        "initialization": 0.6487580000002708,
+        "render": 0.6188889999998537,
+        "launch": 0.5276389999999083
+      },
+      "load": [
+        0.7,
+        1.63,
+        2.5
+      ]
+    },
+    {
+      "kind": "preroll",
+      "on": 0,
+      "sr": 96000,
+      "rows": 32,
+      "calls": 3217,
+      "preparationMs": 4288,
+      "peakMs": 0.6934680000003937,
+      "peakKind": "request/render",
+      "phasePeaks": {
+        "prefix": 0.08222999999998137,
+        "initialization": 0.6559680000000299,
+        "render": 0.6886979999999312,
+        "launch": 0.577078000000256
+      },
+      "load": [
+        1.53,
+        1.79,
+        2.54
+      ]
+    }
+  ],
+  "failures": [
+    "preroll 0/48000/16 peak 2562.59 us",
+    "preroll on=0: Expected values to be strictly equal:\n\n-12 !== 0\n"
+  ]
+}
+ 08:44:40 up  1:19,  1 user,  load average: 1.53, 1.79, 2.54
+
+HEAD preroll post-timing compatibility correction (no timing rerun):
+HEAD: all 24 PCM/status hashes pass using its archived contract. No timing rerun; original peaks retained.
+
+HEAD adapters: v10, global56=0; audio reserved slots (4,18),(5,35),(6,21)=0; membrane occupancy export; same initial stab previews and warm-up as M12.
+HEAD preroll: slope=0 (legacy), no unavailable peak-occupancy probe; same fixture/timing functions and gates.
+
+Follow-up final validation:
+Harmonic2 formula (both frequency paths, tune/glide, exact zero bypass, RNG): PASS.
+Harmonic2 spectral test: -13.12842 dB (gate -13 +/-1 dB), PASS.
+cargo test --offline: 322 passed (153 library, 169 integration); 0 failed, 0 ignored.
+test result: ok. 153 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.39s
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.68s
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.33s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.74s
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.07s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.31s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.44s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.67s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 78.71s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.94s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 91.93s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.40s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.23s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 36.83s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.35s
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.08s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.30s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.81s
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 38.85s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+cargo clippy --offline --all-targets --all-features -- -D warnings:
+    Checking dubtracker_engine v0.1.0 (/home/thl/Git/dub-techno/engine)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.28s
+cargo build --offline --release --target wasm32-unknown-unknown:
+    Finished `release` profile [optimized] target(s) in 0.01s
+cargo fmt --check and git diff --check -- .: PASS.
+Native compatibility: ten frozen hashes, neutral-v11 and partitions PASS.
+node --no-liftoff tests/m12-goldens.mjs: exit 0; 14 frozen hashes, 8 neutral-v11 hashes, 10 partition hashes PASS.
+{
+  name: 'v1',
+  frames: 393216,
+  sha256: '84461a7a18b0c88e467410c3f018feaeb815de021854b65227af3bd9e2d4b16c'
+}
+{
+  name: 'v2',
+  frames: 393216,
+  sha256: '91ec5f3ddfe14f6888e007b8555174ec22b075a4aeadb324b7d7104e2b8e83dc'
+}
+{
+  name: 'v3',
+  frames: 393216,
+  sha256: '10bab32a58b61c12acf361f9010128493ac0dbb787d5a711ac4b222e5b32b8a7'
+}
+{
+  name: 'v4',
+  frames: 393216,
+  sha256: '53d388c6345466cc58f8de4f549afd8f1e78e1c27e0d0d1e94f7a66fc54d118b'
+}
+{
+  name: 'v5',
+  frames: 393216,
+  sha256: '479ba755224e787f7435e9d6708bd7e30f6273a6c2f3116fb4ee7b4bd37e3978'
+}
+{
+  name: 'v6',
+  frames: 393216,
+  sha256: 'f6590331206f83490b0660dbb9f25cfd96b2643ed5fd18e5610ce89838a75dc5'
+}
+{
+  name: 'v7',
+  frames: 393216,
+  sha256: '86fce0a56623295247b21d2d0ecc18158d7891a5cedc89d6ea1c8c2ea7d1de27'
+}
+{
+  name: 'v8',
+  frames: 393216,
+  sha256: '06af994307f01b437645198b20d10e79cb3833578dca9af6bd73d6b85a005e51'
+}
+{
+  name: 'v9',
+  frames: 393216,
+  sha256: 'd419d7df3b3430073e1d53df7e1cf9f58b608f9ca358475a1844d7a8db281885'
+}
+{
+  name: 'v10',
+  frames: 393216,
+  sha256: '13f17bca0349c7f6d8ef57e3bd9e827e28ffc50021f0526bb1eb9ca11d1790ce'
+}
+{
+  name: 'deep-station',
+  frames: 23526509,
+  sha256: 'db139bc0afb8dfa5e488f7be51e8af4c6b319798e4f6c7a98a3eeba9a8e13935'
+}
+{
+  name: 'undertow',
+  frames: 21901715,
+  sha256: '6bf4ecc396218ddddf9045f902aa1ca7623521aeb2ed706dcbe04b350ccc5bef'
+}
+{
+  name: 'low-drift',
+  frames: 17606400,
+  sha256: '97e854e8b9b9e4801a638d50d3125ec1797f2bcfea65f1ca466042b141d81df1'
+}
+{
+  name: 'halflight',
+  frames: 14084572,
+  sha256: 'dcf1b68a4d1d4c67f28ed07f90ba338a3e8a7ab8e14b432b9e3c938fe3baaec7'
+}
+Production WASM: 352952 bytes, no imports, unchanged 22 dt_* exports, no benchmark exports.
+SHA-256 df8008ac83190220e9d830923f8eee18b390844f945d05c199423fde05048cbc

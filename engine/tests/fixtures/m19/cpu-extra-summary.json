@@ -1,0 +1,213 @@
+{
+  "retained": [
+    {
+      "family": "focused",
+      "cases": 6,
+      "relativeMisses": 0,
+      "worstMedianRatio": 1.0008289186974755,
+      "absoluteMissCases": 0,
+      "absoluteMissRuns": 0,
+      "aaCases": 6,
+      "aaLoad": [
+        5.25,
+        6.54
+      ],
+      "aaRatioRange": [
+        0.8737882025800068,
+        1.0166820367126066
+      ],
+      "aaMedianRange": [
+        0.9970813991920775,
+        1.0011297686348144
+      ],
+      "load": [
+        11.19,
+        19.42
+      ]
+    },
+    {
+      "family": "service",
+      "cases": 24,
+      "relativeMisses": 4,
+      "worstMedianRatio": 1.0652451554405657,
+      "absoluteMissCases": 5,
+      "absoluteMissRuns": 21,
+      "aaCases": 4,
+      "aaLoad": [
+        5.25,
+        5.47
+      ],
+      "aaRatioRange": [
+        0.7389656819261878,
+        1.2037389815844184
+      ],
+      "aaMedianRange": [
+        0.9617862960353744,
+        1.0570864404579148
+      ],
+      "load": [
+        8.86,
+        11.19
+      ]
+    },
+    {
+      "family": "prefix",
+      "cases": 12,
+      "relativeMisses": 5,
+      "worstMedianRatio": 2.779180994136001,
+      "absoluteMissCases": 12,
+      "absoluteMissRuns": 60,
+      "aaCases": 1,
+      "aaLoad": [
+        5.28,
+        5.41
+      ],
+      "aaRatioRange": [
+        0.7149976828396853,
+        1.3650547583738701
+      ],
+      "aaMedianRange": [
+        1.0527567758858605,
+        1.0527567758858605
+      ],
+      "load": [
+        8.86,
+        30.96
+      ]
+    },
+    {
+      "family": "preroll",
+      "cases": 8,
+      "relativeMisses": 3,
+      "worstMedianRatio": 5.200909938849705,
+      "absoluteMissCases": 8,
+      "absoluteMissRuns": 40,
+      "aaCases": 2,
+      "aaLoad": [
+        4.46,
+        8.41
+      ],
+      "aaRatioRange": [
+        0.1254630193939535,
+        25.42034677073109
+      ],
+      "aaMedianRange": [
+        1.0791499017796322,
+        2.175201624505875
+      ],
+      "load": [
+        3.2,
+        34.64
+      ]
+    }
+  ],
+  "aaGates": [
+    {
+      "family": "padding",
+      "metric": "meanUs",
+      "cases": 4,
+      "range": [
+        0.5186116497147809,
+        1.9279433812631614
+      ],
+      "medianRange": [
+        0.9527243209106591,
+        1.1618592608635188
+      ],
+      "load": [
+        8.11,
+        57.86
+      ]
+    },
+    {
+      "family": "starts",
+      "metric": "meanUs",
+      "cases": 4,
+      "range": [
+        0.8035908977095241,
+        1.2124528047905998
+      ],
+      "medianRange": [
+        0.9354637586701009,
+        1.048116038880771
+      ],
+      "load": [
+        4.1,
+        59.1
+      ]
+    },
+    {
+      "family": "starts",
+      "metric": "totalPreparationCpuUs",
+      "cases": 4,
+      "range": [
+        0.8035886889415287,
+        1.2124302965359974
+      ],
+      "medianRange": [
+        0.9354417554967331,
+        1.048121208353687
+      ],
+      "load": [
+        4.1,
+        59.1
+      ]
+    },
+    {
+      "family": "starts",
+      "metric": "prefixMeanUs",
+      "cases": 4,
+      "range": [
+        0.8353854508801795,
+        1.291592191564347
+      ],
+      "medianRange": [
+        0.9093826585699076,
+        1.0898425368407672
+      ],
+      "load": [
+        4.1,
+        59.1
+      ]
+    },
+    {
+      "family": "starts",
+      "metric": "hiddenMeanUs",
+      "cases": 4,
+      "range": [
+        0.8025832506063002,
+        1.2118765373065774
+      ],
+      "medianRange": [
+        0.9361524381029652,
+        1.0477113954160708
+      ],
+      "load": [
+        4.1,
+        59.1
+      ]
+    },
+    {
+      "family": "starts",
+      "metric": "wallMeanUs",
+      "cases": 4,
+      "range": [
+        0.8035715294287746,
+        1.212397961316335
+      ],
+      "medianRange": [
+        0.935355756278756,
+        1.0481793870491185
+      ],
+      "load": [
+        4.1,
+        59.1
+      ]
+    }
+  ],
+  "channelPadding": {
+    "cases": 7,
+    "missCases": 5,
+    "missRuns": 11
+  }
+}

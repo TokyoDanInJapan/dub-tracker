@@ -1,0 +1,146 @@
+# The checks a change must pass before it reaches main. The branch rule on GitHub requires the job "CI passed".
+# After a push to main passes them, the last job publishes the app that they built.
+# Rust's version comes from scripts/build-site.sh, so the checks and the live site use the same compiler.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+env:
+  # Compiles the many Rust test programs faster. It does not change what they test.
+  CARGO_PROFILE_RELEASE_LTO: "off"
+  CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "16"
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      # The same optimisation as the live site.
+      CARGO_PROFILE_RELEASE_LTO: "true"
+      CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 26 }
+      - run: npm ci
+      # Contract check, engine, type check and production app.
+      - run: bash scripts/build-site.sh
+      - name: Keep the app for the deploy job
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: site, path: dist, if-no-files-found: error, retention-days: 1 }
+
+  app-tests:
+    name: App tests (${{ matrix.part }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [web/src, tools]
+    env:
+      CARGO_PROFILE_RELEASE_LTO: "true"
+      CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 26 }
+      - run: npm ci
+      - run: bash scripts/build-site.sh
+      # The "budget" test times the loudness meter against the clock, so a shared machine can fail it by chance.
+      - run: node --test --test-skip-pattern='/^budget:/' '${{ matrix.part }}/**/*.test.ts'
+      - name: Loudness meter speed (for information, does not block)
+        if: matrix.part == 'web/src'
+        continue-on-error: true
+        run: node --test --test-name-pattern='/^budget:/' web/src/audio/meterCore.test.ts
+
+  engine-tests:
+    name: Engine tests (${{ matrix.part }})
+    runs-on: ubuntu-24.04
+    # The engine tests compare sound with recordings bit by bit, and the system's maths library affects the last bit.
+    # Debian 13's gives the recorded values. Ubuntu 24.04's does not. The digest keeps the library from changing.
+    container: rust:1.100.1-trixie@sha256:d8efef4176c256ac3b3a94cb964ce570e37906df5a818b4e8a0993a886b5932f
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Everything except the slow recordings below, five tests that read inputs which are not in the repository,
+          # and the "_cpu" tests, which time the engine against the clock. A shared machine can fail those by chance.
+          - part: main
+            args: >-
+              -- --skip _cpu --skip frozen_m13_ --skip frozen_m14_demos_and_drive_sweep
+              --skip m17_reported_cuts_match_existing_fresh_voice_oracle --skip accepted_m15_pcm
+              --skip head_m16_demos_pcm --skip head_m17_demos_pcm --skip frozen_m18_head_demos_and_features_pcm
+          - part: m13 recordings
+            args: --test m13_compat
+          - part: m14 recordings
+            args: --test m14_compat
+          - part: m15 recordings
+            args: --test m15_compat
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Install Rust
+        run: |
+          version=$(sed -n 's/^RUST_VERSION="\(.*\)"$/\1/p' scripts/build-site.sh)
+          test -n "$version"
+          rustup toolchain install "$version" --profile minimal
+          echo "RUSTUP_TOOLCHAIN=$version" >> "$GITHUB_ENV"
+      # Release mode: an unoptimised build overflows the default test stack.
+      - run: cargo test --release --locked --no-fail-fast --manifest-path engine/Cargo.toml ${{ matrix.args }}
+      - name: Engine speed (for information, does not block)
+        if: matrix.part == 'main'
+        continue-on-error: true
+        run: cargo test --release --locked --no-fail-fast --manifest-path engine/Cargo.toml --test '*' -- _cpu --test-threads=1 --nocapture
+
+  passed:
+    name: CI passed
+    if: always()
+    needs: [build, app-tests, engine-tests]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Every job must have succeeded
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "$RESULTS"
+          for result in $RESULTS; do test "$result" = success; done
+
+  deploy:
+    name: Deploy
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: passed
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    # The Cloudflare secrets are in this environment, and only main can use it.
+    environment: { name: production, url: "https://dubtracker.hebberd.com" }
+    concurrency: { group: deploy, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 26 }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: site, path: dist }
+      - run: npm ci --ignore-scripts
+        working-directory: deploy
+      - run: npm run deploy
+        working-directory: deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
